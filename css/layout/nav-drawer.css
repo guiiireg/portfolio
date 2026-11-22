@@ -58,8 +58,7 @@ body.nav-open .nav-drawer {
   border: 1px solid var(--color-drawer-border);
 }
 
-.nav-drawer .btn-contact-pill:hover,
-.nav-drawer .btn-contact-pill:focus {
+.nav-drawer .btn-contact-pill:is(:hover, :focus) {
   background-color: var(--color-accent-blue);
   border-color: var(--color-accent-blue);
   color: #ffffff;
@@ -73,8 +72,7 @@ body.nav-open .nav-drawer {
   padding: 0.55rem 1.25rem;
 }
 
-.nav-drawer .btn-menu-close:hover,
-.nav-drawer .btn-menu-close:focus {
+.nav-drawer .btn-menu-close:is(:hover, :focus) {
   background-color: #f1f5f9;
   color: #000000;
   transform: scale(1.02);
@@ -103,8 +101,7 @@ body.nav-open .nav-drawer {
     transform 0.2s ease;
 }
 
-.nav-links a:hover,
-.nav-links a:focus {
+.nav-links a:is(:hover, :focus) {
   color: var(--color-accent-cyan);
   transform: translateX(8px);
 }
@@ -137,8 +134,7 @@ body.nav-open .nav-drawer {
   transition: color 0.2s ease;
 }
 
-.drawer-email:hover,
-.drawer-email:focus {
+.drawer-email:is(:hover, :focus) {
   color: var(--color-accent-cyan);
 }
 
@@ -157,8 +153,7 @@ body.nav-open .nav-drawer {
   transition: color 0.2s ease;
 }
 
-.drawer-socials a:hover,
-.drawer-socials a:focus {
+.drawer-socials a:is(:hover, :focus) {
   color: var(--color-text-light);
   text-decoration: underline;
 }

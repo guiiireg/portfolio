@@ -110,14 +110,12 @@ body.intro-active > .site-header {
   transform: translateY(-12px);
 }
 
-body.intro-active .hero-content,
-body.intro-active .section-card {
+body.intro-active :is(.hero-content, .section-card) {
   opacity: 0;
   transform: translateY(18px);
 }
 
-body.intro-completed > .site-header,
-body:not(.intro-active) > .site-header {
+body:is(.intro-completed, :not(.intro-active)) > .site-header {
   opacity: 1;
   transform: none;
   transition:
@@ -125,10 +123,8 @@ body:not(.intro-active) > .site-header {
     transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-body.intro-completed .hero-content,
-body:not(.intro-active) .hero-content,
-body.intro-completed .section-card,
-body:not(.intro-active) .section-card {
+body:is(.intro-completed, :not(.intro-active))
+  :is(.hero-content, .section-card) {
   opacity: 1;
   transform: none;
   transition:
@@ -144,8 +140,7 @@ body:not(.intro-active) .section-card {
   }
 
   body.intro-active > .site-header,
-  body.intro-active .hero-content,
-  body.intro-active .section-card {
+  body.intro-active :is(.hero-content, .section-card) {
     opacity: 1;
     transform: none;
     transition: none;

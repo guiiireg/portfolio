@@ -24,8 +24,7 @@
   transition: transform 0.2s ease;
 }
 
-.header-logo:hover,
-.header-logo:focus {
+.header-logo:is(:hover, :focus) {
   transform: rotate(30deg);
 }
 
@@ -56,15 +55,13 @@
   color: #ffffff;
 }
 
-.btn-contact-pill:hover,
-.btn-contact-pill:focus {
+.btn-contact-pill:is(:hover, :focus) {
   background-color: var(--color-deep-steel);
   color: #ffffff;
   transform: translateY(-1px);
 }
 
-.btn-menu-toggle,
-.btn-menu-close {
+:is(.btn-menu-toggle, .btn-menu-close) {
   background-color: #ffffff;
   color: var(--color-navy);
   border: 1px solid var(--color-border);
@@ -79,10 +76,7 @@
     border-color 0.2s ease;
 }
 
-.btn-menu-toggle:hover,
-.btn-menu-toggle:focus,
-.btn-menu-close:hover,
-.btn-menu-close:focus {
+:is(.btn-menu-toggle, .btn-menu-close):is(:hover, :focus) {
   background-color: #e9ecf0;
   border-color: var(--color-slate-gray);
 }
