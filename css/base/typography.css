@@ -1,0 +1,115 @@
+h1 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+  color: var(--color-navy);
+  margin-top: 0;
+  margin-bottom: var(--spacing-md);
+}
+
+h2 {
+  font-size: 1.45rem;
+  color: var(--color-deep-steel);
+  border-bottom: 2px solid var(--color-slate-gray);
+  padding-bottom: 0.35rem;
+  margin-top: var(--spacing-xl);
+  margin-bottom: var(--spacing-md);
+}
+
+h3 {
+  font-size: 1.25rem;
+  color: var(--color-deep-steel);
+  margin-top: var(--spacing-lg);
+  margin-bottom: var(--spacing-sm);
+}
+
+h4 {
+  font-size: 1.05rem;
+  color: var(--color-steel);
+  margin-top: var(--spacing-md);
+  margin-bottom: 0.35rem;
+}
+
+p,
+ul,
+ol,
+dl {
+  margin-top: 0;
+  margin-bottom: var(--spacing-md);
+}
+
+a {
+  color: var(--color-deep-steel);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover,
+a:focus {
+  color: var(--color-navy);
+}
+
+code {
+  font-family: var(--font-family-mono);
+  font-size: 0.9em;
+  background-color: #e9ecf0;
+  color: var(--color-navy);
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+}
+
+figure {
+  margin: var(--spacing-lg) 0;
+  padding: var(--spacing-sm);
+  background-color: #f1f3f6;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  text-align: center;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 4px;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-top: var(--spacing-sm);
+  font-style: italic;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem var(--spacing-md);
+  background-color: var(--color-card-bg);
+  padding: var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  margin-bottom: var(--spacing-lg);
+}
+
+dt {
+  font-weight: 600;
+  color: var(--color-deep-steel);
+}
+
+dd {
+  margin: 0;
+  text-align: right;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: var(--color-slate-gray);
+  padding: 0.15rem 0.65rem;
+  border-radius: 12px;
+  justify-self: end;
+  align-self: center;
+}
+
+dd:empty {
+  display: none;
+}

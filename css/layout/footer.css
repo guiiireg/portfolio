@@ -1,0 +1,14 @@
+body > footer {
+  background-color: var(--color-navy);
+  color: #ffffff;
+  padding: var(--spacing-lg) var(--spacing-md);
+  margin-top: var(--spacing-xl);
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 3px solid var(--color-steel);
+}
+
+body > footer p {
+  margin: 0;
+  color: #d7dbe0;
+}

@@ -1,0 +1,21 @@
+@layer base, layout, components, pages;
+
+/* 1. Fondations */
+@import url('./base/variables.css') layer(base);
+@import url('./base/reset.css') layer(base);
+@import url('./base/typography.css') layer(base);
+
+/* 2. Structure commune */
+@import url('./layout/header.css') layer(layout);
+@import url('./layout/nav-drawer.css') layer(layout);
+@import url('./layout/main.css') layer(layout);
+@import url('./layout/footer.css') layer(layout);
+
+/* 3. Composants & animations */
+@import url('./components/intro.css') layer(components);
+@import url('./components/curtain.css') layer(components);
+@import url('./components/forms.css') layer(components);
+
+/* 4. Pages spécifiques */
+@import url('./pages/home.css') layer(pages);
+@import url('./pages/projects.css') layer(pages);
