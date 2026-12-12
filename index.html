@@ -122,7 +122,37 @@
         </article>
 
         <!-- Resume As Code project -->
-        <article id="resume-as-code"></article>
+        <article id="resume-as-code">
+          <h3>Resume as Code</h3>
+          <p>
+            Un système automatisé pour générer des CV pour permettre de produire
+            différentes versions ciblées et compatibles ATS.
+          </p>
+          <ul>
+            <li>Typst</li>
+            <li>YAML</li>
+            <li>GNU Make</li>
+            <li>Docker</li>
+            <li>GitHub Actions</li>
+          </ul>
+          <section class="case-study">
+            <h4>Défi technique</h4>
+            <p>
+              Le défi principal a été de maintenir plusieurs versions d'un CV,
+              parce qu'il y aura régulièrement des duplications et des
+              incohérences. Pour résoudre ce problème, j'ai séparé les données
+              du rendu graphique et automatisé la génération de 6 variantes. Un
+              pipeline CI/CD assure la compilation, validation et publication
+              des PDF lors de chaque release.
+            </p>
+          </section>
+          <footer>
+            <a href="https://github.com/guiiireg/CV/releases/tag/v1.2.0"
+              >Voir les CV</a
+            >
+            <a href="https://github.com/guiiireg/CV">GitHub</a>
+          </footer>
+        </article>
 
         <!-- Formum project -->
         <article id="forum"></article>
