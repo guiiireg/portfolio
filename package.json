@@ -1,0 +1,27 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "vercel dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guiiireg/portfolio.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/guiiireg/portfolio/issues"
+  },
+  "homepage": "https://github.com/guiiireg/portfolio#readme",
+  "private": true,
+  "dependencies": {
+    "nodemailer": "^10.6.6"
+  },
+  "devDependencies": {
+    "vercel": "^69.1.0"
+  }
+}
