@@ -1,41 +1,41 @@
-const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+document.addEventListener("DOMContentLoaded", () => {
+  const heroTitle = document.querySelector("#hero h1");
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
 
-function reveal(element, delay = 0) {
-  if (!motion.matches || element.matches(":focus-within")) return;
+  if (!heroTitle || prefersReducedMotion) {
+    document.body.classList.remove("intro-active");
+    document.body.classList.add("intro-done");
+    return;
+  }
 
-  element.animate(
-    [
-      { opacity: 0, transform: "translateY(12px)" },
-      { opacity: 1, transform: "translateY(0)" },
-    ],
-    {
-      duration: 540,
-      delay,
-      easing: "cubic-bezier(0.22, 1, 0.36, 1)",
-      fill: "backwards",
-    },
-  );
-}
+  const rect = heroTitle.getBoundingClientRect();
+  const deltaX = window.innerWidth / 2 - (rect.left + rect.width / 2);
+  const deltaY = window.innerHeight / 2 - (rect.top + rect.height / 2);
 
-if (motion.matches && Element.prototype.animate) {
-  document.querySelectorAll("#hero > *").forEach((element, index) => {
-    reveal(element, index * 65);
+  heroTitle.style.transform = `translate(${deltaX}px, ${deltaY + 20}px) scale(1.15)`;
+
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      heroTitle.style.transition =
+        "opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)";
+      heroTitle.style.opacity = "1";
+      heroTitle.style.transform = `translate(${deltaX}px, ${deltaY}px) scale(1.15)`;
+    });
   });
 
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        observer.unobserve(entry.target);
-        reveal(entry.target);
-      }
-    });
+  setTimeout(() => {
+    heroTitle.style.transition =
+      "transform 0.85s cubic-bezier(0.76, 0, 0.24, 1)";
+    heroTitle.style.transform = "translate(0, 0) scale(1)";
+  }, 1050);
 
-    document.querySelectorAll("main > section > h2, main article, #skills section")
-      .forEach((element) => {
-        if (element.getBoundingClientRect().top >= window.innerHeight) {
-          observer.observe(element);
-        }
-      });
-  }
-}
+  setTimeout(() => {
+    document.body.classList.remove("intro-active");
+    document.body.classList.add("intro-done");
+    heroTitle.style.transition = "";
+    heroTitle.style.transform = "";
+    heroTitle.style.opacity = "";
+  }, 1850);
+});
