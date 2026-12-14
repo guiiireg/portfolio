@@ -39,3 +39,11 @@ document.addEventListener("DOMContentLoaded", () => {
     heroTitle.style.opacity = "";
   }, 1850);
 });
+
+document.addEventListener("click", (event) => {
+  document.querySelectorAll(".tech-bubble[open]").forEach((bubble) => {
+    if (!bubble.contains(event.target)) {
+      bubble.removeAttribute("open");
+    }
+  });
+});
