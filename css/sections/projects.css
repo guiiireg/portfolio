@@ -102,3 +102,38 @@
 #projects article > ul {
   margin-top: auto;
 }
+
+#projects h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+#projects svg {
+  width: 2.5rem;
+  padding: var(--space-xs);
+  fill: none;
+  stroke: var(--color-primary);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  background: color-mix(in srgb, var(--color-primary) 10%, transparent);
+  border-radius: var(--radius-md);
+}
+
+#projects #code-quest {
+  background: linear-gradient(135deg, #192942, var(--color-surface) 70%);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #projects article {
+    transition:
+      border-color var(--transition-base),
+      translate var(--transition-base);
+  }
+
+  #projects article:hover {
+    translate: 0 -3px;
+    border-color: var(--color-primary);
+  }
+}
