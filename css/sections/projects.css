@@ -18,13 +18,11 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   transition:
-    border-color var(--transition-base),
-    transform var(--transition-base);
+    border-color var(--transition-base);
 }
 
-#projects article:hover {
+#projects article:focus-within {
   border-color: var(--color-primary);
-  transform: translateY(-2px);
 }
 
 #projects article > ul {
@@ -48,7 +46,8 @@
   border-top: 1px solid var(--color-border);
 }
 
-#projects .case-study h4 {
+#projects .case-study summary {
+  cursor: pointer;
   margin-bottom: var(--space-xs);
   color: var(--color-text);
   font-size: var(--text-sm);
@@ -59,7 +58,6 @@
 }
 
 #projects article footer {
-  margin-top: auto;
   padding-top: var(--space-sm);
   display: flex;
   flex-wrap: wrap;
@@ -91,4 +89,16 @@
   #projects article {
     padding: var(--space-md);
   }
+}
+
+#projects summary:hover {
+  color: var(--color-primary);
+}
+
+#projects article > p {
+  text-wrap: pretty;
+}
+
+#projects article > ul {
+  margin-top: auto;
 }
