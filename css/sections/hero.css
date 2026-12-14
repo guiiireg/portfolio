@@ -64,3 +64,26 @@
     max-width: 39ch;
   }
 }
+
+#hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 43%;
+  aspect-ratio: 1;
+  right: 0;
+  top: 50%;
+  translate: 0 -50%;
+  background:
+    url("../../assets/orbit.svg") center / contain no-repeat,
+    radial-gradient(closest-side, #3659ce40, transparent);
+}
+
+@media (max-width: 760px) {
+  #hero::before {
+    width: 13rem;
+    top: 0;
+    translate: 0;
+    opacity: 0.18;
+  }
+}
