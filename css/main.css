@@ -1,11 +1,13 @@
-@import "./base/reset.css";
 @import "./base/variables.css";
+@import "./base/reset.css";
 @import "./base/base.css";
 @import "./layout/layout.css";
 @import "./layout/header.css";
+@import "./components/form.css";
 @import "./sections/hero.css";
 @import "./sections/about.css";
 @import "./sections/github.css";
 @import "./sections/projects.css";
 @import "./sections/experiences.css";
 @import "./sections/skills.css";
+@import "./sections/contact.css";
