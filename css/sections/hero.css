@@ -1,24 +1,66 @@
 #hero {
-  min-height: calc(75vh - var(--header-height));
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  justify-items: start;
   gap: var(--space-md);
+  padding-block: clamp(4rem, 10vw, 8rem);
 }
 
 #hero h1 {
-  letter-spacing: -0.03em;
+  font-size: clamp(2.5rem, 7vw, 5.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.065em;
 }
 
 #hero p {
-  font-size: var(--text-xl);
-  color: var(--color-primary);
-  font-weight: var(--font-medium);
+  max-width: min(39ch, 52%);
+  font-size: var(--text-lg);
+  text-wrap: pretty;
 }
 
-@media (max-width: 640px) {
-  #hero {
-    min-height: auto;
-    padding-block: var(--space-3xl);
+#hero .role,
+#hero span {
+  color: var(--color-primary);
+}
+
+#hero .role {
+  font: var(--text-sm) var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.actions a {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  transition: background-color var(--transition-fast);
+}
+
+.actions a:first-child {
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+}
+
+.actions a:first-child:hover {
+  background: var(--color-primary-hover);
+}
+
+.actions a:last-child:hover {
+  background: var(--color-surface);
+}
+
+@media (max-width: 760px) {
+  #hero p {
+    max-width: 39ch;
   }
 }
