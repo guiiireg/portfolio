@@ -1,0 +1,29 @@
+#github-activity a {
+  display: block;
+  padding: var(--space-lg);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow-x: auto;
+  transition:
+    border-color var(--transition-base),
+    transform var(--transition-base);
+}
+
+#github-activity a:hover,
+#github-activity a:focus-visible {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+#github-activity img {
+  width: 100%;
+  min-width: 640px;
+  filter: invert(0.92) hue-rotate(180deg) brightness(1.1);
+}
+
+@media (max-width: 640px) {
+  #github-activity a {
+    padding: var(--space-md);
+  }
+}
