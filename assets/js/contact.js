@@ -1,37 +1,60 @@
-const form = document.querySelector("#contact-form");
-const status = document.querySelector("#contact-status");
-const button = form.querySelector('button[type="submit"]');
+const contactForm = document.getElementById("contact-form");
+const contactStatus = document.getElementById("contact-status");
 
-async function submit_message(event) {
-  event.preventDefault();
+if (contactForm && contactStatus) {
+  const submitButton = contactForm.querySelector('button[type="submit"]');
 
-  const data = Object.fromEntries(new FormData(form));
+  const setStatus = (state, message) => {
+    contactStatus.dataset.status = state;
+    contactStatus.textContent = message;
+  };
 
-  button.disabled = true;
-  status.textContent = "Envoi du message en cours...";
+  contactForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
 
-  try {
-    const response = await fetch(form.action, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(data),
-    });
-
-    const result = await response.json();
-
-    if (!response.ok) {
-      throw new Error(result.error);
+    if (submitButton) {
+      submitButton.disabled = true;
     }
 
-    status.textContent = result.message;
-    form.reset();
-  } catch (error) {
-    status.textContent = error.message || "Une erreur est survenue.";
-  } finally {
-    button.disabled = false;
-  }
-}
+    setStatus("loading", "Envoi du message en cours...");
 
-form.addEventListener("submit", submit_message);
+    try {
+      const formData = new FormData(contactForm);
+      const payload = Object.fromEntries(formData.entries());
+
+      const response = await fetch(contactForm.action, {
+        method: contactForm.method,
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(payload),
+      });
+
+      const data = await response.json().catch(() => ({}));
+
+      if (!response.ok) {
+        throw new Error(
+          data.error || "Une erreur est survenue lors de l'envoi.",
+        );
+      }
+
+      setStatus(
+        "success",
+        "Message envoyé avec succès. Merci pour votre contact !",
+      );
+      contactForm.reset();
+    } catch (error) {
+      setStatus(
+        "error",
+        error instanceof Error
+          ? error.message
+          : "Impossible d'envoyer le message pour le moment.",
+      );
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+      }
+    }
+  });
+}
