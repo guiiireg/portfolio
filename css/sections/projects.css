@@ -1,0 +1,94 @@
+#projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+  gap: var(--space-lg);
+}
+
+#projects > h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+#projects article {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  transition:
+    border-color var(--transition-base),
+    transform var(--transition-base);
+}
+
+#projects article:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+#projects article > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+#projects article > ul li {
+  padding: var(--space-2xs) var(--space-sm);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  color: var(--color-primary);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+#projects .case-study {
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--color-border);
+}
+
+#projects .case-study h4 {
+  margin-bottom: var(--space-xs);
+  color: var(--color-text);
+  font-size: var(--text-sm);
+}
+
+#projects .case-study p {
+  font-size: var(--text-sm);
+}
+
+#projects article footer {
+  margin-top: auto;
+  padding-top: var(--space-sm);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+#projects article footer a {
+  padding: var(--space-xs) var(--space-md);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+#projects article footer a:hover,
+#projects article footer a:focus-visible {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-primary-contrast);
+}
+
+@media (max-width: 640px) {
+  #projects article {
+    padding: var(--space-md);
+  }
+}
