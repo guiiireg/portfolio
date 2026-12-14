@@ -8,9 +8,13 @@
 }
 
 #hero h1 {
+  position: relative;
+  z-index: 200;
   font-size: clamp(2.5rem, 7vw, 5.75rem);
   line-height: 1.05;
   letter-spacing: -0.065em;
+  transform-origin: center center;
+  will-change: transform, opacity;
 }
 
 #hero p {
@@ -85,5 +89,46 @@
     top: 0;
     translate: 0;
     opacity: 0.18;
+  }
+}
+
+body.intro-active {
+  overflow: hidden;
+}
+
+body.intro-active #hero h1 {
+  opacity: 0;
+}
+
+body.intro-active header,
+body.intro-active main > section:not(#hero),
+body.intro-active #hero > *:not(h1),
+body.intro-active #hero::before,
+body.intro-active footer {
+  opacity: 0;
+  pointer-events: none;
+}
+
+body.intro-done header,
+body.intro-done main > section:not(#hero),
+body.intro-done #hero > *:not(h1),
+body.intro-done #hero::before,
+body.intro-done footer {
+  transition: opacity 0.7s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.intro-active {
+    overflow: auto;
+  }
+
+  body.intro-active #hero h1,
+  body.intro-active header,
+  body.intro-active main > section:not(#hero),
+  body.intro-active #hero > *:not(h1),
+  body.intro-active #hero::before,
+  body.intro-active footer {
+    opacity: 1;
+    pointer-events: auto;
   }
 }
