@@ -23,3 +23,17 @@ main > section:first-child {
     padding-block: var(--space-2xl);
   }
 }
+
+main {
+  counter-reset: chapter;
+}
+
+main > section > h2::before {
+  counter-increment: chapter;
+  content: counter(chapter, decimal-leading-zero) " / " / "";
+  color: var(--color-primary);
+  font: var(--text-sm) var(--font-mono);
+  letter-spacing: 0;
+  vertical-align: middle;
+  margin-right: var(--space-xs);
+}
