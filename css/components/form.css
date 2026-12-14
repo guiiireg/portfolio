@@ -1,0 +1,73 @@
+form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+form fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+form legend {
+  margin-bottom: var(--space-sm);
+  color: var(--color-text);
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+}
+
+form fieldset > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+form label {
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  font-size: var(--text-base);
+  transition: border-color var(--transition-fast);
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  outline: none;
+  border-color: var(--color-border-focus);
+}
+
+form > p {
+  font-size: var(--text-xs);
+}
+
+form button[type="submit"] {
+  align-self: flex-start;
+  padding: var(--space-sm) var(--space-xl);
+  background-color: var(--color-primary);
+  border-radius: var(--radius-md);
+  color: var(--color-primary-contrast);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  transition:
+    background-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+form button[type="submit"]:hover,
+form button[type="submit"]:focus-visible {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
