@@ -10,6 +10,7 @@
 }
 
 #projects article {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
@@ -18,14 +19,22 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   transition:
-    border-color var(--transition-base);
+    border-color var(--transition-base),
+    transform var(--transition-base);
 }
 
-#projects article:focus-within {
+#projects article:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+#projects article:has(.tech-bubble[open]) {
+  z-index: 20;
   border-color: var(--color-primary);
 }
 
 #projects article > ul {
+  margin-top: auto;
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-xs);
@@ -41,20 +50,82 @@
   font-size: var(--text-xs);
 }
 
-#projects .case-study {
-  padding-top: var(--space-md);
-  border-top: 1px solid var(--color-border);
+#projects .tech-bubble {
+  position: absolute;
+  left: -0.95rem;
+  top: 50%;
+  transform: translateY(-50%);
 }
 
-#projects .case-study summary {
+#projects .tech-bubble summary {
+  list-style: none;
+  width: 1.9rem;
+  height: 1.9rem;
+  display: grid;
+  place-items: center;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  color: var(--color-primary);
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  font-weight: var(--font-bold);
   cursor: pointer;
+  user-select: none;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+#projects .tech-bubble summary::-webkit-details-marker {
+  display: none;
+}
+
+#projects .tech-bubble summary:hover,
+#projects .tech-bubble[open] summary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-primary-contrast);
+}
+
+#projects .tech-bubble[open] summary {
+  transform: rotate(180deg);
+}
+
+#projects .bubble-content {
+  position: absolute;
+  left: calc(100% + var(--space-xs));
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(24rem, calc(100vw - 5rem));
+  padding: var(--space-md);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.75);
+  z-index: 30;
+}
+
+#projects .bubble-content::after {
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 6px solid transparent;
+  border-right-color: var(--color-primary);
+}
+
+#projects .bubble-content h4 {
   margin-bottom: var(--space-xs);
-  color: var(--color-text);
+  color: var(--color-primary);
   font-size: var(--text-sm);
 }
 
-#projects .case-study p {
-  font-size: var(--text-sm);
+#projects .bubble-content p {
+  font-size: var(--text-xs);
+  line-height: 1.55;
 }
 
 #projects article footer {
@@ -85,55 +156,28 @@
   color: var(--color-primary-contrast);
 }
 
+@media (max-width: 900px) {
+  #projects .tech-bubble {
+    left: 0.75rem;
+    top: auto;
+    bottom: 1rem;
+    transform: none;
+  }
+
+  #projects .bubble-content {
+    left: 0;
+    top: auto;
+    bottom: calc(100% + var(--space-xs));
+    transform: none;
+  }
+
+  #projects .bubble-content::after {
+    display: none;
+  }
+}
+
 @media (max-width: 640px) {
   #projects article {
     padding: var(--space-md);
-  }
-}
-
-#projects summary:hover {
-  color: var(--color-primary);
-}
-
-#projects article > p {
-  text-wrap: pretty;
-}
-
-#projects article > ul {
-  margin-top: auto;
-}
-
-#projects h3 {
-  display: flex;
-  align-items: center;
-  gap: var(--space-sm);
-}
-
-#projects svg {
-  width: 2.5rem;
-  padding: var(--space-xs);
-  fill: none;
-  stroke: var(--color-primary);
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  background: color-mix(in srgb, var(--color-primary) 10%, transparent);
-  border-radius: var(--radius-md);
-}
-
-#projects #code-quest {
-  background: linear-gradient(135deg, #192942, var(--color-surface) 70%);
-}
-
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  #projects article {
-    transition:
-      border-color var(--transition-base),
-      translate var(--transition-base);
-  }
-
-  #projects article:hover {
-    translate: 0 -3px;
-    border-color: var(--color-primary);
   }
 }
