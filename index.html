@@ -4,315 +4,29 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio | Guireg NAEL</title>
+    <link rel="stylesheet" href="css/main.css" />
     <script src="assets/js/contact.js" defer></script>
     <script src="assets/js/animations.js" defer></script>
-    <link rel="stylesheet" href="css/main.css" />
   </head>
   <body class="intro-active">
     <header>
       <nav>
-        <a class="brand" href="#hero" aria-label="Guireg Nael, accueil"
-          >GN<span>.</span></a
-        >
         <ul>
-          <li><a href="#projects">Projets</a></li>
-          <li><a href="#experiences">Parcours</a></li>
-          <li><a href="#skills">Compétences</a></li>
+          <li><a href="#hero">Accueil</a></li>
           <li><a href="#about">À propos</a></li>
-          <li><a href="#contact">Contact ↗</a></li>
+          <li><a href="#github-activity">Activité GitHub</a></li>
+          <li><a href="#projects">Projets</a></li>
+          <li><a href="#experiences">Expériences</a></li>
+          <li><a href="#skills">Compétences</a></li>
+          <li><a href="#contact">Me contacter</a></li>
         </ul>
       </nav>
     </header>
 
     <main>
       <section id="hero">
-        <p class="role">Développeur full-stack</p>
-        <h1>Guireg Nael<span>.</span></h1>
-        <p>
-          Je conçois des applications web, avec une spécialisation en back-end.
-        </p>
-        <div class="actions">
-          <a href="#projects">Voir mes projets ↓</a>
-          <a href="https://github.com/guiiireg">GitHub ↗</a>
-        </div>
-      </section>
-
-      <section id="projects">
-        <h2>Projets</h2>
-
-        <!-- Code Quest project -->
-        <article id="code-quest">
-          <h3>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                d="M4 5h16v9a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z M7 12h4m-2-2v4m6-3h.1m2 2h.1"
-              />
-            </svg>
-            Code Quest
-          </h3>
-          <p>
-            Plateforme d'apprentissage du développement informatique gamifiée
-            sous forme de jeu de rôle (RPG).
-          </p>
-          <ul>
-            <li>Angular</li>
-            <li>Java</li>
-            <li>Spring Boot</li>
-            <li>PostgreSQL</li>
-            <li>Docker</li>
-          </ul>
-          <details class="case-study">
-            <summary>Défi technique</summary>
-            <p>
-              L'enjeu majeur était de concevoir une plateforme capable d'évaluer
-              du code en temps réel tout en garantissant une progression
-              pédagogique fluide. Le projet a nécessité une séparation stricte
-              entre le front-end et le back-end via une API REST, l'intégration
-              d'un IDE en ligne, la sécurisation des exécutions ainsi qu'une
-              architecture modulaire adossée à une base de données
-              relationnelle.
-            </p>
-          </details>
-          <footer>
-            <a href="https://code-quest-bv1.pages.dev/">Démonstration</a>
-            <a href="https://github.com/guiiireg/code-quest">GitHub</a>
-          </footer>
-        </article>
-
-        <!-- Pongsh project -->
-        <article id="pongsh">
-          <h3>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M4 6l6 6-6 6m9 0h7" />
-            </svg>
-            PongSH
-          </h3>
-          <p>
-            Développement d'un shell UNIX en langage C visant à maîtriser les
-            appels système et à expérimenter le développement assisté par IA
-            avec validation rigoureuse du code.
-          </p>
-          <ul>
-            <li>C</li>
-            <li>POSIX</li>
-            <li>GNU Make</li>
-            <li>Unity</li>
-            <li>GitHub Actions</li>
-          </ul>
-          <details class="case-study">
-            <summary>Défi technique</summary>
-            <p>
-              Recréer un interpréteur de commandes m'a permis d'assimiler le
-              fonctionnement bas niveau des systèmes UNIX : gestion des
-              processus, parsing des entrées, codes de retour et variables
-              d'environnement. Pour garantir la fiabilité de chaque commande
-              implémentée, j'ai mis en place une suite de tests unitaires avec
-              le framework Unity.
-            </p>
-          </details>
-          <footer>
-            <a href="https://github.com/guiiireg/pongsh">GitHub</a>
-          </footer>
-        </article>
-
-        <!-- Resume As Code project -->
-        <article id="resume-as-code">
-          <h3>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 3h10l4 4v14H5Z M9 9h3m-3 4h6m-6 4h5" />
-            </svg>
-            Resume as Code
-          </h3>
-          <p>
-            Pipeline automatisé permettant de générer différentes versions
-            ciblées d'un CV optimisées pour les logiciels de recrutement (ATS).
-          </p>
-          <ul>
-            <li>Typst</li>
-            <li>YAML</li>
-            <li>GNU Make</li>
-            <li>Docker</li>
-            <li>GitHub Actions</li>
-          </ul>
-          <details class="case-study">
-            <summary>Défi technique</summary>
-            <p>
-              Maintenir plusieurs déclinaisons d'un même CV engendre souvent des
-              oublis et des incohérences. Pour y remédier, j'ai découplé les
-              données de la mise en page afin de générer automatiquement six
-              variantes à partir d'une source unique. Un pipeline CI/CD assure
-              ensuite la compilation, la validation et la publication des PDF à
-              chaque nouvelle release.
-            </p>
-          </details>
-          <footer>
-            <a href="https://github.com/guiiireg/CV/releases/tag/v1.2.0"
-              >Voir les CV</a
-            >
-            <a href="https://github.com/guiiireg/CV">GitHub</a>
-          </footer>
-        </article>
-
-        <!-- Forum project -->
-        <article id="forum">
-          <h3>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M3 4h18v13H9l-6 4Z M8 9h8m-8 4h5" />
-            </svg>
-            Forum
-          </h3>
-          <p>
-            Application web communautaire permettant de publier des discussions,
-            d'interagir entre membres et de classer les sujets par popularité.
-          </p>
-          <ul>
-            <li>JavaScript</li>
-            <li>Node.js</li>
-            <li>Express</li>
-            <li>SQLite</li>
-            <li>Docker</li>
-          </ul>
-          <details class="case-study">
-            <summary>Défi technique</summary>
-            <p>
-              La gestion des interactions utilisateurs et la fiabilisation du
-              système de vote ont représenté les principaux obstacles. Nous
-              avons adopté une architecture modulaire en séparant clairement les
-              routes, les services et la logique métier, tout en accordant une
-              attention particulière à la sécurité des données.
-            </p>
-          </details>
-          <footer>
-            <a href="https://github.com/guiiireg/forum">GitHub</a>
-          </footer>
-        </article>
-      </section>
-
-      <section id="experiences">
-        <h2>Expériences</h2>
-
-        <!-- n8n internship -->
-        <article id="n8n-internship">
-          <header>
-            <h3>Stagiaire en automatisation n8n</h3>
-            <p>
-              <time datetime="2025-11">Novembre 2025</time> –
-              <time datetime="2026-02">Février 2026</time>
-            </p>
-          </header>
-          <ul>
-            <li>
-              Conception et déploiement de workflows sur mesure avec n8n pour
-              automatiser les processus métiers de plusieurs clients et éliminer
-              leurs tâches répétitives.
-            </li>
-          </ul>
-        </article>
-
-        <!-- content creation -->
-        <article class="content-creation">
-          <header>
-            <h3>Créateur de contenu</h3>
-            <p>Twitch et YouTube</p>
-            <p>Depuis <time datetime="2026-02">février 2026</time></p>
-          </header>
-          <ul>
-            <li>
-              Développement en direct de sites web et de jeux vidéo sans
-              assistance de l'IA pour l'écriture du code, afin de renforcer mon
-              autonomie, ma logique et ma capacité de résolution de problèmes.
-            </li>
-          </ul>
-        </article>
-
-        <!-- DevFest volunteering -->
-        <article class="devfest">
-          <header>
-            <h3>Bénévole au DevFest Nantes</h3>
-            <p>
-              <time datetime="2023-10">Octobre 2023</time>
-            </p>
-          </header>
-          <ul>
-            <li>
-              Participation à l'organisation de l'événement, immersion au cœur
-              de la communauté tech nantaise et échanges enrichissants avec des
-              professionnels du secteur.
-            </li>
-          </ul>
-        </article>
-      </section>
-
-      <section id="skills">
-        <h2>Compétences</h2>
-
-        <!-- Backend skills -->
-        <section id="backend">
-          <h3>Back-end</h3>
-          <ul>
-            <li>Java</li>
-            <li>Spring Boot</li>
-            <li>JavaScript</li>
-            <li>Node.js</li>
-            <li>Express</li>
-            <li>PHP</li>
-            <li>Python</li>
-            <li>API REST</li>
-          </ul>
-        </section>
-
-        <!-- Database skills -->
-        <section id="database">
-          <h3>Bases de données</h3>
-          <ul>
-            <li>SQL</li>
-            <li>PostgreSQL</li>
-            <li>SQLite</li>
-          </ul>
-        </section>
-
-        <!-- Frontend skills -->
-        <section id="frontend">
-          <h3>Front-end</h3>
-          <ul>
-            <li>HTML5</li>
-            <li>CSS3</li>
-            <li>TypeScript</li>
-            <li>Angular</li>
-          </ul>
-        </section>
-
-        <!-- DevOps skills -->
-        <section id="devops">
-          <h3>DevOps et automatisation</h3>
-          <ul>
-            <li>Docker</li>
-            <li>GitHub Actions</li>
-            <li>CI/CD</li>
-            <li>n8n</li>
-          </ul>
-        </section>
-
-        <!-- System programming skills -->
-        <section id="system">
-          <h3>Programmation système</h3>
-          <ul>
-            <li>C</li>
-            <li>POSIX</li>
-            <li>GNU Make</li>
-          </ul>
-        </section>
-
-        <!-- Software engineering skills -->
-        <section id="software-engineering">
-          <h3>Qualité et architecture</h3>
-          <ul>
-            <li>POO</li>
-            <li>Architecture modulaire</li>
-            <li>Tests unitaires</li>
-            <li>Git / GitHub</li>
-          </ul>
-        </section>
+        <h1>Guireg NAEL</h1>
+        <p>Développeur full-stack spécialisé en back-end.</p>
       </section>
 
       <section id="about">
@@ -351,6 +65,261 @@
             alt="Graphique de contributions GitHub de Guireg NAEL"
           />
         </a>
+      </section>
+
+      <section id="projects">
+        <h2>Projets</h2>
+
+        <article id="code-quest">
+          <h3>Code Quest</h3>
+          <p>
+            Plateforme d'apprentissage du développement informatique gamifiée
+            sous forme de jeu de rôle (RPG).
+          </p>
+          <ul>
+            <li>Angular</li>
+            <li>Java</li>
+            <li>Spring Boot</li>
+            <li>PostgreSQL</li>
+            <li>Docker</li>
+          </ul>
+          <details class="tech-bubble">
+            <summary aria-label="Défi technique">‹</summary>
+            <div class="bubble-content">
+              <h4>Défi technique</h4>
+              <p>
+                L'enjeu majeur était de concevoir une plateforme capable
+                d'évaluer du code en temps réel tout en garantissant une
+                progression pédagogique fluide. Le projet a nécessité une
+                séparation stricte entre le front-end et le back-end via une API
+                REST, l'intégration d'un IDE en ligne, la sécurisation des
+                exécutions ainsi qu'une architecture modulaire adossée à une
+                base de données relationnelle.
+              </p>
+            </div>
+          </details>
+          <footer>
+            <a href="https://code-quest-bv1.pages.dev/">Démonstration</a>
+            <a href="https://github.com/guiiireg/code-quest">GitHub</a>
+          </footer>
+        </article>
+
+        <article id="pongsh">
+          <h3>PongSH</h3>
+          <p>
+            Développement d'un shell UNIX en langage C visant à maîtriser les
+            appels système et à expérimenter le développement assisté par IA
+            avec validation rigoureuse du code.
+          </p>
+          <ul>
+            <li>C</li>
+            <li>POSIX</li>
+            <li>GNU Make</li>
+            <li>Unity</li>
+            <li>GitHub Actions</li>
+          </ul>
+          <details class="tech-bubble">
+            <summary aria-label="Défi technique">‹</summary>
+            <div class="bubble-content">
+              <h4>Défi technique</h4>
+              <p>
+                Recréer un interpréteur de commandes m'a permis d'assimiler le
+                fonctionnement bas niveau des systèmes UNIX : gestion des
+                processus, parsing des entrées, codes de retour et variables
+                d'environnement. Pour garantir la fiabilité de chaque commande
+                implémentée, j'ai mis en place une suite de tests unitaires avec
+                le framework Unity.
+              </p>
+            </div>
+          </details>
+          <footer>
+            <a href="https://github.com/guiiireg/pongsh">GitHub</a>
+          </footer>
+        </article>
+
+        <article id="resume-as-code">
+          <h3>Resume as Code</h3>
+          <p>
+            Pipeline automatisé permettant de générer différentes versions
+            ciblées d'un CV optimisées pour les logiciels de recrutement (ATS).
+          </p>
+          <ul>
+            <li>Typst</li>
+            <li>YAML</li>
+            <li>GNU Make</li>
+            <li>Docker</li>
+            <li>GitHub Actions</li>
+          </ul>
+          <details class="tech-bubble">
+            <summary aria-label="Défi technique">‹</summary>
+            <div class="bubble-content">
+              <h4>Défi technique</h4>
+              <p>
+                Maintenir plusieurs déclinaisons d'un même CV engendre souvent
+                des oublis et des incohérences. Pour y remédier, j'ai découplé
+                les données de la mise en page afin de générer automatiquement
+                six variantes à partir d'une source unique. Un pipeline CI/CD
+                assure ensuite la compilation, la validation et la publication
+                des PDF à chaque nouvelle release.
+              </p>
+            </div>
+          </details>
+          <footer>
+            <a href="https://github.com/guiiireg/CV/releases/tag/v1.2.0"
+              >Voir les CV</a
+            >
+            <a href="https://github.com/guiiireg/CV">GitHub</a>
+          </footer>
+        </article>
+
+        <article id="forum">
+          <h3>Forum</h3>
+          <p>
+            Application web communautaire permettant de publier des discussions,
+            d'interagir entre membres et de classer les sujets par popularité.
+          </p>
+          <ul>
+            <li>JavaScript</li>
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>SQLite</li>
+            <li>Docker</li>
+          </ul>
+          <details class="tech-bubble">
+            <summary aria-label="Défi technique">‹</summary>
+            <div class="bubble-content">
+              <h4>Défi technique</h4>
+              <p>
+                La gestion des interactions utilisateurs et la fiabilisation du
+                système de vote ont représenté les principaux obstacles. Nous
+                avons adopté une architecture modulaire en séparant clairement
+                les routes, les services et la logique métier, tout en accordant
+                une attention particulière à la sécurité des données.
+              </p>
+            </div>
+          </details>
+          <footer>
+            <a href="https://github.com/guiiireg/forum">GitHub</a>
+          </footer>
+        </article>
+      </section>
+
+      <section id="experiences">
+        <h2>Expériences</h2>
+
+        <article id="n8n-internship">
+          <header>
+            <h3>Stagiaire en automatisation n8n</h3>
+            <p>
+              <time datetime="2025-11">Novembre 2025</time> –
+              <time datetime="2026-02">Février 2026</time>
+            </p>
+          </header>
+          <ul>
+            <li>
+              Conception et déploiement de workflows sur mesure avec n8n pour
+              automatiser les processus métiers de plusieurs clients et éliminer
+              leurs tâches répétitives.
+            </li>
+          </ul>
+        </article>
+
+        <article class="content-creation">
+          <header>
+            <h3>Créateur de contenu</h3>
+            <p>Twitch et YouTube</p>
+            <p>Depuis <time datetime="2026-02">février 2026</time></p>
+          </header>
+          <ul>
+            <li>
+              Développement en direct de sites web et de jeux vidéo sans
+              assistance de l'IA pour l'écriture du code, afin de renforcer mon
+              autonomie, ma logique et ma capacité de résolution de problèmes.
+            </li>
+          </ul>
+        </article>
+
+        <article class="devfest">
+          <header>
+            <h3>Bénévole au DevFest Nantes</h3>
+            <p>
+              <time datetime="2023-10">Octobre 2023</time>
+            </p>
+          </header>
+          <ul>
+            <li>
+              Participation à l'organisation de l'événement, immersion au cœur
+              de la communauté tech nantaise et échanges enrichissants avec des
+              professionnels du secteur.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="skills">
+        <h2>Compétences</h2>
+
+        <section id="backend">
+          <h3>Back-end</h3>
+          <ul>
+            <li>Java</li>
+            <li>Spring Boot</li>
+            <li>JavaScript</li>
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>PHP</li>
+            <li>Python</li>
+            <li>API REST</li>
+          </ul>
+        </section>
+
+        <section id="database">
+          <h3>Bases de données</h3>
+          <ul>
+            <li>SQL</li>
+            <li>PostgreSQL</li>
+            <li>SQLite</li>
+          </ul>
+        </section>
+
+        <section id="frontend">
+          <h3>Front-end</h3>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>TypeScript</li>
+            <li>Angular</li>
+          </ul>
+        </section>
+
+        <section id="devops">
+          <h3>DevOps et automatisation</h3>
+          <ul>
+            <li>Docker</li>
+            <li>GitHub Actions</li>
+            <li>CI/CD</li>
+            <li>n8n</li>
+          </ul>
+        </section>
+
+        <section id="system">
+          <h3>Programmation système</h3>
+          <ul>
+            <li>C</li>
+            <li>POSIX</li>
+            <li>GNU Make</li>
+          </ul>
+        </section>
+
+        <section id="software-engineering">
+          <h3>Qualité et architecture</h3>
+          <ul>
+            <li>POO</li>
+            <li>Architecture modulaire</li>
+            <li>Tests unitaires</li>
+            <li>Git / GitHub</li>
+          </ul>
+        </section>
       </section>
 
       <section id="contact">
