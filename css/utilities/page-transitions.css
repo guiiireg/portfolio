@@ -2,38 +2,47 @@
 @view-transition {
   navigation: none;
 }
+
 .page-curtain {
   position: fixed;
-  z-index: 100;
   inset: 0;
+  z-index: 100;
   display: grid;
   grid-template-rows: repeat(5, minmax(0, 1fr));
   overflow: hidden;
   pointer-events: none;
 }
+
 .page-curtain-band {
   display: block;
   transform: translateX(100%);
   will-change: transform;
 }
+
 .page-curtain--reveal .page-curtain-band {
   transform: translateX(0);
 }
+
 .page-curtain-band:nth-child(1) {
   background: var(--transition-forest);
 }
+
 .page-curtain-band:nth-child(2) {
   background: var(--transition-sage);
 }
+
 .page-curtain-band:nth-child(3) {
   background: var(--transition-honey);
 }
+
 .page-curtain-band:nth-child(4) {
   background: var(--transition-rose);
 }
+
 .page-curtain-band:nth-child(5) {
   background: var(--transition-mauve);
 }
+
 @media (prefers-reduced-motion: reduce), print {
   .page-curtain {
     display: none;

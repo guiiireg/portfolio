@@ -1,0 +1,64 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio professionnel de Guireg NAEL",
+  "scripts": {
+    "dev": "npm run assets:generate && vite",
+    "build": "npm run assets:generate && vite build",
+    "preview": "vite preview",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint:js": "eslint .",
+    "lint:js:fix": "eslint . --fix",
+    "lint:css": "stylelint \"css/**/*.css\"",
+    "lint:css:fix": "stylelint \"css/**/*.css\" --fix",
+    "lint:html": "html-validate index.html \"pages/**/*.html\"",
+    "lint": "npm run lint:js && npm run lint:css && npm run lint:html",
+    "lint:fix": "npm run lint:js:fix && npm run lint:css:fix",
+    "check": "npm run format:check && npm run lint && npm run build && npm run check:diagrams",
+    "prepare": "husky",
+    "lint:staged": "lint-staged",
+    "lint:commit": "commitlint",
+    "check:staged-size": "node scripts/check-staged-size.mjs",
+    "assets:diagrams": "node scripts/generate-diagrams.mjs",
+    "assets:images": "node scripts/optimize-images.mjs",
+    "assets:generate": "npm run assets:diagrams && npm run assets:images",
+    "check:diagrams": "node scripts/check-diagrams.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guiiireg/portfolio.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/guiiireg/portfolio/issues"
+  },
+  "homepage": "https://github.com/guiiireg/portfolio#readme",
+  "author": "Guireg NAEL",
+  "private": true,
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.1",
+    "html-validate": "^11.30.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.1",
+    "lucide": "^1.95.0",
+    "mermaid": "^13.0.0",
+    "parse5": "^8.1.1",
+    "prettier": "3.10.3",
+    "sharp": "^0.35.6",
+    "shiki": "^4.8.2",
+    "stylelint": "^18.2.0",
+    "stylelint-config-recess-order": "^7.10.2",
+    "stylelint-config-standard": "^41.1.0",
+    "vite": "^8.4.5"
+  },
+  "engines": {
+    "node": "^22.22.1 || >=24.0.0"
+  }
+}

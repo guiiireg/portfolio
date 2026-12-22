@@ -1,63 +1,94 @@
-# Portfolio Website
+# Portfolio de Guireg Nael
 
-A semantic HTML-based portfolio website focused on accessibility and clean code practices.
+Portfolio multipage en HTML, CSS et JavaScript, développé avec Vite.
+Il présente mon parcours et trois projets : Code Quest, Exon Bot et Resume as Code.
 
-## Features
+## Installation
 
-- **Semantic HTML5** - Uses proper markup elements (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`) for better accessibility and SEO
-- **Accessibility First** - WCAG-compliant with ARIA attributes, proper heading hierarchy, and focus management
-- **Responsive Design** - Mobile-first CSS approach
-- **SEO Optimized** - Proper metadata and structured data markup
-
-## Project Structure
-
-```
-portfolio/
-├── index.html              # Main semantic HTML structure
-├── README.md               # This file
-├── AGENTS.md               # Agent orchestration guidelines
-├── css/
-│   └── styles.css          # Main stylesheet
-├── js/
-│   └── main.js             # JavaScript functionality
-└── .gitignore              # Git ignore rules
-```
-
-## Getting Started
-
-### Installation
+Prérequis : Node.js 22.22.1 ou plus récent dans la branche 22, ou Node.js 24+,
+avec npm. Ces versions correspondent aux dépendances de qualité installées.
 
 ```bash
-# Navigate to project directory
-cd /home/guiregnael/Projets/portfolio
-
-# Serve locally (optional)
-npx http-server -p 8080
+git clone https://github.com/guiiireg/portfolio.git
+cd portfolio
+npm ci
+npm run dev
 ```
 
-### Development
+Le serveur démarre sur `http://localhost:5173`.
+`npm ci` active également Husky via le script `prepare`.
+Sur un clone existant, `npm run prepare` réactive les hooks si nécessaire.
 
-Edit the `index.html` file to update content. Modify `css/styles.css` for styling and `js/main.js` for interactivity.
+## Commandes
 
-## Semantic HTML Principles Used
+| Commande                        | Utilisation                                        |
+| ------------------------------- | -------------------------------------------------- |
+| `npm run dev`                   | Serveur Vite avec rechargement                     |
+| `npm run check`                 | Formatage, lint JavaScript/CSS/HTML et build       |
+| `npm run format`                | Formater avec Prettier                             |
+| `npm run lint`                  | Exécuter ESLint, Stylelint et HTML Validate        |
+| `npm run lint:fix`              | Corriger les erreurs JS et CSS réparables          |
+| `npm run build`                 | Générer les neuf pages dans `dist/`                |
+| `npm run preview`               | Prévisualiser le build sur `http://localhost:4173` |
+| `npm run lint:staged`           | Contrôler les fichiers indexés                     |
+| `npm run lint:commit -- --last` | Valider le dernier message de commit               |
 
-- **Landmark Elements**: `<header>`, `<main>`, `<nav>`, `<footer>` create page regions
-- **Proper Heading Hierarchy**: Single `<h1>` followed by logical `<h2>`, `<h3>` nesting
-- **Meaningful Links**: Descriptive link text, proper `href` attributes
-- **Accessible Forms**: Labeled inputs with proper fieldsets and legends
-- **Images & Figures**: Proper alt text and figure elements (add when including media)
-- **Interactive Elements**: Native `<button>` for actions instead of `div`s
+## Structure
 
-## Accessibility Checklist
+```text
+portfolio/
+├── index.html              # Accueil
+├── pages/                  # Parcours, compétences, contact et études de cas
+├── assets/images/projects/ # Illustrations locales
+├── css/main.css            # Entrée CSS et couches de cascade
+├── css/                    # Variables, reset, bases, composants et pages
+├── js/site.js              # Navigation et interactions communes
+├── js/home.js              # Introduction de l'accueil
+├── js/                     # Modules partagés et entrées par page
+├── scripts/                # Vérification de la taille des commits
+├── .husky/                 # Hooks pre-commit et commit-msg
+└── dist/                   # Production générée, actuellement versionnée
+```
 
-- [x] Document has `<!DOCTYPE html>` declaration
-- [x] Root element has `lang` attribute set
-- [x] Page regions are defined with semantic elements
-- [x] Heading hierarchy is logical and sequential
-- [x] Interactive elements use semantic controls (`<button>`, `<a>`)
-- [x] Form inputs have associated labels
-- [x] Focus states are visible for keyboard navigation
+Les détails d'architecture sont dans [css/README.md](css/README.md)
+et [js/README.md](js/README.md). Les anciens points d'entrée et leurs modules
+non référencés ont été supprimés ; les fichiers partagés encore utilisés restent.
 
-## License
+## Qualité et contributions
 
-MIT
+- EditorConfig : UTF-8, LF, deux espaces et fin de ligne finale.
+- Prettier : configuration existante dans `.prettierrc.json`.
+- ESLint : configuration plate avec contextes navigateur et Node.js.
+- Stylelint : règles standard, ordre Recess et contrôle de spécificité.
+- HTML Validate : configurations recommended, document et prettier.
+- `pre-commit` : lint-staged corrige et formate les sources indexées.
+- Ensuite, le hook impose moins de 100 lignes ajoutées et supprimées au total.
+- `commit-msg` : Commitlint impose les Conventional Commits et exclut les tirets cadratins.
+
+Exemple : `git commit -m "fix(contact): clarify email action"`.
+Les fichiers générés, les dépendances et le verrou npm ne sont pas reformatés
+par lint-staged. Le verrou `package-lock.json` reste versionné pour `npm ci`.
+Les hooks ne remplacent pas `npm run check`, à lancer avant de partager un changement.
+Après modification des sources, régénérer et committer `dist/` séparément.
+
+## Fonctionnement
+
+Les pages restent navigables sans JavaScript. Les animations respectent la
+réduction des mouvements. Le formulaire de contact attend son API ; les liens
+courriel et LinkedIn permettent déjà de prendre contact.
+
+## Interface et médias
+
+Lucide fournit les icônes et Shiki colore les commandes pendant la génération HTML.
+Les diagrammes Mermaid des trois projets sont générés en SVG ; celui de Code Quest
+reprend le diagramme d'architecture fourni. Les illustrations utilisent des variantes
+AVIF et WebP en 480, 960 et 1440 pixels. Les originaux sont conservés.
+
+- `npm run assets:diagrams` : régénérer les diagrammes et leurs sources publiques.
+- `npm run assets:images` : régénérer les images adaptatives avec Sharp.
+- `npm run assets:generate` : exécuter les deux générations.
+
+Ces générations précèdent automatiquement `dev` et `build`.
+GSAP a été évalué : les animations natives existantes suffisent aux effets actuels.
+Les choix, les chemins et les mesures de poids sont décrits dans
+[docs/interface.md](docs/interface.md).

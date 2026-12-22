@@ -4,70 +4,83 @@
   display: grid;
   gap: var(--space-4);
 }
+
 .about-card,
 .about-principles > li,
 .about-interest {
   min-inline-size: 0;
   padding: var(--space-5);
+  background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  background: var(--color-surface);
 }
+
 .about-card {
   border-block-start: 3px solid var(--color-primary);
 }
+
 .about-card + .about-card {
   border-block-start-color: var(--color-accent);
 }
+
 .about-card h3,
 .about-principles h3,
 .about-interest h3 {
   font-size: var(--text-lg);
   line-height: 1.35;
 }
+
 .about-card p,
 .about-principles p,
 .about-interest p {
-  color: var(--color-muted);
   font-size: var(--text-sm);
+  color: var(--color-muted);
 }
+
 .about-card .about-card-lead {
-  color: var(--color-primary);
   font-weight: 600;
+  color: var(--color-primary);
 }
+
 .about-card .about-card-meta {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
 }
+
 .about-principles,
 .about-interest-grid {
   padding: 0;
   list-style: none;
 }
+
 .about-principles > li + li,
 .about-interest-grid > li + li {
   margin: 0;
 }
+
 .about-card-index {
   display: block;
   margin-block-end: var(--space-4);
-  color: var(--color-accent);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
+  color: var(--color-accent);
 }
+
 .about-goals {
   padding: clamp(1.5rem, 3vw, 2rem);
+  background: var(--color-primary-soft);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  background: var(--color-primary-soft);
 }
-@media (min-width: 44rem) {
+
+@media (width >= 44rem) {
   .about-interest-grid,
   .about-education-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-@media (min-width: 80rem) {
+
+@media (width >= 80rem) {
   .about-principles {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }

@@ -1,8 +1,9 @@
 /* Palette, typographie et rythme partagés par tous les composants. */
 :root {
   color-scheme: light;
+
   --color-background: #f7f8f2;
-  --color-surface: #ffffff;
+  --color-surface: #fff;
   --color-surface-soft: #edf0e7;
   --color-text: #202b26;
   --color-muted: #59665d;
@@ -15,9 +16,9 @@
   --color-control-border: #788576;
   --color-inverse: #f7f8f2;
   --color-focus: #a54932;
-  --font-body: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  --font-display: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
-  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --font-body: "Segoe UI", "Helvetica Neue", arial, sans-serif;
+  --font-display: "Trebuchet MS", "Segoe UI", arial, sans-serif;
+  --font-mono: "SFMono-Regular", consolas, "Liberation Mono", monospace;
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
   --text-base: 1rem;

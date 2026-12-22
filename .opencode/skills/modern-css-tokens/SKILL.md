@@ -1,11 +1,13 @@
 # Modern CSS Tokens Skill
 
 ## Overview
+
 Learn to create and maintain modern CSS design systems using CSS Custom Properties (variables).
 
 ## Topics Covered
 
 ### 1. CSS Custom Properties
+
 - Defining variables with `--property-name`
 - Referencing variables: `var(--property-name)`
 - Cascade layers and specificity control
@@ -13,6 +15,7 @@ Learn to create and maintain modern CSS design systems using CSS Custom Properti
 - Initial values and defaults
 
 ### 2. Design Token Systems
+
 ```css
 /* Colors */
 :root {
@@ -38,18 +41,21 @@ Learn to create and maintain modern CSS design systems using CSS Custom Properti
 ```
 
 ### 3. Token Organization
+
 - Naming conventions (BEM-style for classes)
 - Logical groupings (colors, spacing, type)
 - Light/dark mode support
 - High contrast variants
 
 ### 4. Tool Integration
+
 - JSON token exports
 - Design system documentation
 - Automated testing of token consistency
 - Migration strategies from CSS variables
 
 ## Resources
+
 - MDN: CSS Custom Properties
 - Can I Use: CSS Variables Support
 - Web.dev: Design Systems

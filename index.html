@@ -43,7 +43,7 @@
     <!-- Icônes du site -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="stylesheet" href="css/main.css" />
-    <script src="js/home.js"></script>
+    <script type="module" blocking="render" src="js/home.js"></script>
     <script type="module" blocking="render" src="js/site.js"></script>
     <script type="module" src="js/pages/home.js"></script>
   </head>
@@ -51,26 +51,30 @@
     <a class="skip-link" href="#main-content">Aller au contenu</a>
     <details class="site-sidebar">
       <summary class="sidebar-toggle">
-        <span class="sidebar-open-label">Menu <span aria-hidden="true">☰</span></span>
-        <span class="sidebar-close-label">Fermer <span aria-hidden="true">×</span></span>
+        <span class="sidebar-open-label"
+          >Menu <span aria-hidden="true">☰</span></span
+        >
+        <span class="sidebar-close-label"
+          >Fermer <span aria-hidden="true">×</span></span
+        >
       </summary>
       <div class="sidebar-content">
-      <a class="brand" href="index.html" aria-label="Guireg NAEL : accueil">
-        <span class="brand-mark" aria-hidden="true">gn.</span>
-        <span>Guireg NAEL</span>
-      </a>
-      <nav class="site-nav" aria-label="Navigation principale">
-        <ul>
-          <li>
-            <a href="index.html" aria-current="page">Accueil</a>
-          </li>
-          <li><a href="pages/about.html">À propos</a></li>
-          <li><a href="pages/projects.html">Projets</a></li>
-          <li><a href="pages/experience.html">Expériences</a></li>
-          <li><a href="pages/skills.html">Compétences</a></li>
-          <li><a href="pages/contact.html">Contact</a></li>
-        </ul>
-      </nav>
+        <a class="brand" href="index.html" aria-label="Guireg NAEL : accueil">
+          <span class="brand-mark" aria-hidden="true">gn.</span>
+          <span>Guireg NAEL</span>
+        </a>
+        <nav class="site-nav" aria-label="Navigation principale">
+          <ul>
+            <li>
+              <a href="index.html" aria-current="page">Accueil</a>
+            </li>
+            <li><a href="pages/about.html">À propos</a></li>
+            <li><a href="pages/projects.html">Projets</a></li>
+            <li><a href="pages/experience.html">Expériences</a></li>
+            <li><a href="pages/skills.html">Compétences</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+          </ul>
+        </nav>
         <p class="sidebar-note">
           Nantes, France
           <span>Applications web &amp; automatisation</span>
@@ -82,9 +86,7 @@
       <section class="hero" aria-labelledby="positioning-heading">
         <div class="hero-copy">
           <p class="eyebrow">Développement web / Projets personnels</p>
-          <h1 id="positioning-heading" class="hero-title">
-            Guireg Nael
-          </h1>
+          <h1 id="positioning-heading" class="hero-title">Guireg Nael</h1>
           <p class="hero-subtitle">
             J'apprends en construisant<br />
             <em>des applications utiles.</em>
@@ -92,8 +94,8 @@
           <p>
             Apprendre à programmer, créer des interactions sur Discord et
             générer des documents automatiquement : mes projets partent de
-            besoins concrets. Je les développe, les teste et les améliore
-            pour comprendre ce qui se passe derrière chaque fonctionnalité.
+            besoins concrets. Je les développe, les teste et les améliore pour
+            comprendre ce qui se passe derrière chaque fonctionnalité.
           </p>
           <div class="actions">
             <a class="button" href="#projects"
@@ -112,25 +114,39 @@
           </header>
           <div class="project-lab-list">
             <details class="info-bubble" name="home-project-info">
-              <summary class="project-lab-summary" aria-controls="quick-code-quest">
+              <summary
+                class="project-lab-summary"
+                aria-controls="quick-code-quest"
+              >
                 <span class="project-lab-number" aria-hidden="true">01</span>
-                <span><strong>Code Quest</strong><small>Apprendre à coder</small></span>
+                <span
+                  ><strong>Code Quest</strong
+                  ><small>Apprendre à coder</small></span
+                >
                 <span class="bubble-indicator" aria-hidden="true">+</span>
               </summary>
               <div class="info-bubble-content" id="quick-code-quest">
                 <h3>Apprendre par la pratique</h3>
                 <p>
                   Une application Angular et Spring Boot qui associe des
-                  exercices de programmation à une progression inspirée des
-                  jeux de rôle.
+                  exercices de programmation à une progression inspirée des jeux
+                  de rôle.
                 </p>
-                <a class="text-link" href="pages/projects/code-quest.html">Explorer Code Quest <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="pages/projects/code-quest.html"
+                  >Explorer Code Quest <span aria-hidden="true">↗</span></a
+                >
               </div>
             </details>
             <details class="info-bubble" name="home-project-info">
-              <summary class="project-lab-summary" aria-controls="quick-exon-bot">
+              <summary
+                class="project-lab-summary"
+                aria-controls="quick-exon-bot"
+              >
                 <span class="project-lab-number" aria-hidden="true">02</span>
-                <span><strong>Exon Bot</strong><small>Interagir sur Discord</small></span>
+                <span
+                  ><strong>Exon Bot</strong
+                  ><small>Interagir sur Discord</small></span
+                >
                 <span class="bubble-indicator" aria-hidden="true">+</span>
               </summary>
               <div class="info-bubble-content" id="quick-exon-bot">
@@ -140,30 +156,44 @@
                   une gestion centralisée des interactions et des tests
                   automatisés.
                 </p>
-                <a class="text-link" href="pages/projects/exon-bot.html">Explorer Exon Bot <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="pages/projects/exon-bot.html"
+                  >Explorer Exon Bot <span aria-hidden="true">↗</span></a
+                >
               </div>
             </details>
             <details class="info-bubble" name="home-project-info">
-              <summary class="project-lab-summary" aria-controls="quick-cv-generator">
+              <summary
+                class="project-lab-summary"
+                aria-controls="quick-cv-generator"
+              >
                 <span class="project-lab-number" aria-hidden="true">03</span>
-                <span><strong>Resume as Code</strong><small>Automatiser les documents</small></span>
+                <span
+                  ><strong>Resume as Code</strong
+                  ><small>Automatiser les documents</small></span
+                >
                 <span class="bubble-indicator" aria-hidden="true">+</span>
               </summary>
               <div class="info-bubble-content" id="quick-cv-generator">
                 <h3>Un CV généré comme un logiciel</h3>
                 <p>
                   Des données structurées et un modèle Typst pour produire
-                  plusieurs CV en PDF, puis automatiser leur validation et
-                  leur publication.
+                  plusieurs CV en PDF, puis automatiser leur validation et leur
+                  publication.
                 </p>
-                <a class="text-link" href="pages/projects/cv-generator.html">Explorer Resume as Code <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="pages/projects/cv-generator.html"
+                  >Explorer Resume as Code <span aria-hidden="true">↗</span></a
+                >
               </div>
             </details>
           </div>
         </aside>
       </section>
 
-      <section id="projects" class="home-projects" aria-labelledby="projects-heading">
+      <section
+        id="projects"
+        class="home-projects"
+        aria-labelledby="projects-heading"
+      >
         <div class="section-heading">
           <div>
             <p class="eyebrow">Projets sélectionnés</p>
@@ -284,7 +314,10 @@
         <strong>Guireg NAEL</strong
         ><span>Développement web &amp; automatisation · Nantes</span>
       </p>
-      <a href="https://github.com/guiiireg/CV/releases/latest/download/Guireg_NAEL_CV-fullstack.pdf">Mon CV (PDF)</a>
+      <a
+        href="https://github.com/guiiireg/CV/releases/latest/download/Guireg_NAEL_CV-fullstack.pdf"
+        >Mon CV (PDF)</a
+      >
       <a href="pages/contact.html"
         >Construisons quelque chose ensemble
         <span aria-hidden="true">↗</span></a

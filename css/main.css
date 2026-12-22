@@ -1,5 +1,5 @@
 /* Point d'entrée unique. L'ordre des couches définit la cascade. */
-@layer settings, reset, base, layout, components, pages, utilities;
+@layer settings, reset, base, layout, components, pages, utilities, motion;
 
 @import url("settings/variables.css") layer(settings);
 @import url("generic/reset.css") layer(reset);
@@ -14,10 +14,11 @@
 @import url("components/buttons.css") layer(components);
 @import url("components/cards.css") layer(components);
 @import url("components/badges.css") layer(components);
+@import url("components/technical-content.css") layer(components);
+@import url("components/diagram-viewer.css") layer(components);
 @import url("components/forms.css") layer(components);
 @import url("components/skills.css") layer(components);
 @import url("components/experience.css") layer(components);
-@import url("components/code-panel.css") layer(components);
 @import url("components/name-intro.css") layer(components);
 @import url("components/project-lab.css") layer(components);
 @import url("components/info-bubbles.css") layer(components);
@@ -31,3 +32,4 @@
 @import url("pages/project.css") layer(pages);
 @import url("utilities/print.css") layer(utilities);
 @import url("utilities/page-transitions.css") layer(utilities);
+@import url("utilities/reduced-motion.css") layer(motion);

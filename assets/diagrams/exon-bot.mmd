@@ -1,0 +1,18 @@
+flowchart TB
+  accTitle: Architecture modulaire d'Exon Bot
+  accDescr: La configuration initialise le cœur du bot. Les interactions Discord sont distribuées aux commandes via un registre, puis les intégrations envoient les réponses à Discord. Les scripts enregistrent les commandes séparément.
+  user[Utilisateur Discord] --> discord[API Discord]
+  config["Configuration : variables d'environnement"] --> core
+  subgraph app[Exon Bot : Node.js]
+    integration["Integrations : client Discord.js"] --> core[Core : distribution des interactions]
+    core --> registry[Registre des commandes]
+    registry --> modules[Modules : commandes]
+    modules --> integration
+    scripts[Scripts : enregistrement des commandes]
+  end
+  discord --> integration
+  integration -->|Réponses| discord
+  scripts -->|API REST| discord
+  tools["Tools : lint, tests et détection de secrets"] -.-> app
+  classDef node fill:#171d1a,stroke:#4e937a,color:#f7f8f2
+  class user,discord,config,integration,core,registry,modules,scripts,tools node
