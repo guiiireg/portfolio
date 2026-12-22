@@ -35,8 +35,9 @@ reprend la référence fournie : Angular, sécurité, présentation, métier,
 évaluation, persistance, base de données et observabilité.
 Exon Bot et Resume as Code illustrent les responsabilités décrites dans leurs pages.
 
-`npm run assets:diagrams` produit les SVG et les sources téléchargeables dans
-`public/diagrams/`. Mermaid effectue ce rendu sous Node.js, sans navigateur.
+`npm run assets:diagrams` produit les SVG dans `assets/diagrams/generated/`.
+Les sources téléchargeables restent dans `assets/diagrams/`. Mermaid effectue
+ce rendu sous Node.js, sans navigateur.
 Les SVG contiennent un titre et une description accessibles. Chaque étude de cas
 présente un aperçu et un lien vers le SVG complet dans un nouvel onglet.
 Avec JavaScript, ce lien ouvre un lecteur dans la page à 100 % de la taille
@@ -46,8 +47,9 @@ du SVG. Les boutons permettent de zoomer de 10 % à 300 %, de revenir à
 du diagramme, les touches +, - et 0 commandent le zoom. Échap ferme le lecteur
 et le focus revient au lien d'origine. Le lien SVG reste disponible sans JavaScript.
 Les descriptions textuelles de l'architecture restent disponibles dans les pages.
-Les pages sources utilisent le chemin physique relatif vers `public/diagrams/`.
-Le plugin Vite le convertit en `/diagrams/` pour le développement et le build.
+Les pages utilisent des chemins relatifs vers ces assets. Vite conserve les
+chemins des SVG et publie les sources Mermaid au build. Aucun dossier `public`
+n’est nécessaire ; les pages HTML restent dans `pages/`, avec l’accueil à la racine.
 `npm run check:diagrams` vérifie les liens des sources et de `dist/`, ainsi que
 la lecture des SVG, sans lancer de navigateur. Il fait partie de `npm run check`.
 Les fichiers générés sont exclus du reformatage, pas leurs scripts de génération.

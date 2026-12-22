@@ -8,8 +8,6 @@ export function interfacePlugin() {
     transformIndexHtml: {
       order: "pre",
       async handler(html) {
-        // Chemins physiques dans les sources, chemins publics quand Vite sert les pages.
-        html = html.replaceAll("../../public/diagrams/", "/diagrams/");
         return highlightCode(await renderIcons(await responsiveImages(html)));
       },
     },

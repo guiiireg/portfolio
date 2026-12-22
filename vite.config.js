@@ -2,11 +2,16 @@ import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
 import { interfacePlugin } from "./scripts/interface-plugin.mjs";
+import {
+  diagramAssetFileName,
+  diagramAssetsPlugin,
+} from "./scripts/diagram-assets.mjs";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
 
 export default defineConfig({
-  plugins: [interfacePlugin()],
+  publicDir: false,
+  plugins: [interfacePlugin(), diagramAssetsPlugin()],
   server: {
     port: 5173,
     strictPort: true,
@@ -22,6 +27,7 @@ export default defineConfig({
     emptyOutDir: true,
 
     rollupOptions: {
+      output: { assetFileNames: diagramAssetFileName },
       input: {
         home: resolve(root, "index.html"),
         about: resolve(root, "pages/about.html"),

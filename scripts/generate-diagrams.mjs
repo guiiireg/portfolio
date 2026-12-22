@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 import mermaid from "mermaid";
 
 const source = new URL("../assets/diagrams/", import.meta.url);
-const output = new URL("../public/diagrams/", import.meta.url);
+const output = new URL("../assets/diagrams/generated/", import.meta.url);
 await mkdir(output, { recursive: true });
 mermaid.initialize({
   startOnLoad: false,
@@ -20,7 +20,6 @@ for (const file of (await readdir(source))
   const name = file.slice(0, -4);
   const text = await readFile(new URL(file, source), "utf8");
   const { svg, warnings } = await mermaid.render(name, text);
-  await writeFile(new URL(file, output), text);
   if (warnings?.length) throw new Error(JSON.stringify(warnings));
   // SVG généré compact : pas de reformatage manuel de cet artefact.
   const compact = svg.replace(/\r?\n\s*/g, " ");
