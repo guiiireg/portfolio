@@ -17,6 +17,12 @@ async function request(path) {
 
 export async function loadGitHubRepository(name) {
   if (!repositories.has(name)) throw new Error("Dépôt non configuré");
+  const saved =
+    snapshot.version === 1 && snapshot.owner === owner
+      ? snapshot.repositories.find((repository) => repository.name === name)
+      : undefined;
+  const savedAge = Date.now() - saved?.fetchedAt;
+  if (saved && savedAge >= 0 && savedAge < 36 * 60 * 60 * 1000) return saved;
   const key = `portfolio:github:${owner}/${name}:v1`;
   try {
     const cached = JSON.parse(sessionStorage.getItem(key));
@@ -25,10 +31,15 @@ export async function loadGitHubRepository(name) {
   } catch {
     // Le chargement direct fonctionne aussi sans stockage.
   }
-  const [repository, languages] = await Promise.all([
+  const responses = await Promise.all([
     request(name),
     request(`${name}/languages`),
-  ]);
+  ]).catch((error) => {
+    if (saved) return null;
+    throw error;
+  });
+  if (!responses) return saved;
+  const [repository, languages] = responses;
   if (
     repository.private !== false ||
     !Number.isInteger(repository.stargazers_count) ||
@@ -56,3 +67,4 @@ export async function loadGitHubRepository(name) {
   }
   return result;
 }
+import snapshot from "../../assets/data/github.json" with { type: "json" };

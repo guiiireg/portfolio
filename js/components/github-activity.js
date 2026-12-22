@@ -34,7 +34,7 @@ export function initGitHubActivity() {
         dateStyle: "short",
         timeStyle: "short",
       }).format(new Date(Math.min(...loaded.map((repo) => repo.fetchedAt))));
-      status.textContent = `Données GitHub consultées le ${refreshed}.`;
+      status.textContent = `Données GitHub mises à jour le ${refreshed}.`;
     } else {
       section.querySelector("[data-github-language-note]").textContent =
         "Synthèse des langages indisponible pour le moment.";

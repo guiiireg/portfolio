@@ -9,6 +9,14 @@ export function renderGitHubRepository(card, repository) {
   time.dateTime = repository.pushedAt;
   time.textContent = date.format(new Date(repository.pushedAt));
   activity.replaceChildren("Dernier push : ", time);
+  if (repository.latestCommit) {
+    const link = document.createElement("a");
+    const { sha, date: committedAt } = repository.latestCommit;
+    link.href = `https://github.com/guiiireg/${repository.name}/commit/${sha}`;
+    link.textContent = `Commit ${sha.slice(0, 7)}`;
+    link.title = `Dernier commit du ${date.format(new Date(committedAt))}`;
+    activity.append(" · ", link);
+  }
 }
 
 export function renderGitHubLanguages(section, repositories) {
