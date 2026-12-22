@@ -1,0 +1,10 @@
+{
+  "agents": {
+    "loadFrom": "./.opencode/agents",
+    "skills": "./.opencode/skills",
+  },
+  "settings": {
+    "name": "Portfolio Development Environment",
+    "version": "1.0.0",
+  },
+}

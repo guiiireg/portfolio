@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exon Bot - Guireg NAEL</title>
+
+    <!-- Métadonnées pour le référencement naturel -->
+    <meta
+      name="description"
+      content="Découvrez Exon Bot, un bot Discord développé avec Node.js et Discord.js, reposant sur une architecture modulaire, des tests automatisés et des mécanismes de sécurité."
+    />
+    <meta
+      name="keywords"
+      content="Exon Bot, Discord, Discord.js, Node.js, JavaScript, développement back-end, Guireg NAEL"
+    />
+    <meta name="author" content="Guireg NAEL" />
+
+    <!-- Métadonnées Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Exon Bot - Guireg NAEL" />
+    <meta
+      property="og:description"
+      content="Étude de cas d'Exon Bot : architecture logicielle, développement back-end, sécurité et qualité du code."
+    />
+    <meta property="og:site_name" content="Portfolio de Guireg NAEL" />
+    <meta property="og:locale" content="fr_FR" />
+
+    <!-- Métadonnées pour les cartes Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Exon Bot - Guireg NAEL" />
+    <meta
+      name="twitter:description"
+      content="Découvrez les fonctionnalités, les choix techniques et l'architecture logicielle d'Exon Bot."
+    />
+
+    <!-- Métadonnées complémentaires -->
+    <meta name="theme-color" content="#235d46" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-TileColor" content="#235d46" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+    <!-- Icônes du site -->
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+    <link rel="stylesheet" href="../../css/main.css" />
+    <script type="module" blocking="render" src="../../js/site.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+    <details class="site-sidebar">
+      <summary class="sidebar-toggle">
+        <span class="sidebar-open-label">Menu <span aria-hidden="true">☰</span></span>
+        <span class="sidebar-close-label">Fermer <span aria-hidden="true">×</span></span>
+      </summary>
+      <div class="sidebar-content">
+      <a
+        class="brand"
+        href="../../index.html"
+        aria-label="Guireg NAEL : accueil"
+      >
+        <span class="brand-mark" aria-hidden="true">gn.</span>
+        <span>Guireg NAEL</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="../../index.html">Accueil</a></li>
+          <li><a href="../about.html">À propos</a></li>
+          <li><a href="../projects.html">Projets</a></li>
+          <li><a href="../experience.html">Expériences</a></li>
+          <li><a href="../skills.html">Compétences</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+        <p class="sidebar-note">
+          Nantes, France
+          <span>Applications web &amp; automatisation</span>
+        </p>
+      </div>
+    </details>
+
+    <main id="main-content" class="project-page" tabindex="-1">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <ol>
+          <li><a href="../../index.html">Accueil</a></li>
+          <li><a href="../projects.html">Projets</a></li>
+          <li aria-current="page">Exon Bot</li>
+        </ol>
+      </nav>
+
+      <article
+        class="project-card project-detail"
+        aria-labelledby="exon-bot-heading"
+      >
+        <header class="case-intro">
+          <div>
+            <p class="eyebrow">Étude de cas / 02</p>
+            <h1 id="exon-bot-heading">Exon Bot</h1>
+            <p class="lead">Un bot Discord modulaire pour organiser les commandes, les interactions et la gestion des erreurs.</p>
+          <div class="project-tags">
+            <span>Développement back-end</span>
+            <span>Automatisation</span>
+            <span>API Discord</span>
+          </div>
+          </div>
+          <img
+            class="project-cover"
+            src="../../assets/images/projects/exon-bot.webp"
+            alt="Illustration d'Exon Bot : un robot entouré de bulles de discussion et de modules connectés."
+            width="1672"
+            height="941"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </header>
+        <div class="content-layout">
+          <nav class="section-nav" aria-label="Sommaire de l'étude de cas">
+            <p>Dans cette étude</p>
+            <ul role="list">
+              <li><a href="#exon-bot-overview"><span aria-hidden="true">01</span>Présentation</a></li>
+              <li><a href="#exon-bot-solution"><span aria-hidden="true">02</span>Solution</a></li>
+              <li><a href="#exon-bot-stack-heading"><span aria-hidden="true">03</span>Technologies</a></li>
+              <li><a href="#exon-bot-architecture-heading"><span aria-hidden="true">04</span>Architecture</a></li>
+              <li><a href="#exon-bot-challenges-heading"><span aria-hidden="true">05</span>Défis</a></li>
+              <li><a href="#exon-bot-results-heading"><span aria-hidden="true">06</span>Résultats</a></li>
+              <li><a href="#exon-bot-learned-heading"><span aria-hidden="true">07</span>Bilan</a></li>
+            </ul>
+          </nav>
+          <div class="content-body case-body">
+
+        <section data-reveal aria-labelledby="exon-bot-overview">
+          <h2 id="exon-bot-overview" class="project-subheading">
+            Présentation du projet
+          </h2>
+
+          <p>
+            Exon Bot est un bot Discord développé avec Node.js et Discord.js. Il
+            propose différentes commandes permettant aux utilisateurs
+            d'interagir avec un serveur Discord et d'accéder rapidement à
+            certaines informations.
+          </p>
+
+          <p>
+            Ce projet me permet d'approfondir mes compétences en développement
+            back-end, en programmation événementielle et en intégration d'API
+            externes, tout en travaillant sur la qualité et la maintenabilité du
+            code.
+          </p>
+        </section>
+
+        <section data-reveal aria-labelledby="exon-bot-problem">
+          <h2 id="exon-bot-problem" class="project-subheading">
+            La problématique
+          </h2>
+
+          <p>
+            À mesure qu'un bot Discord évolue, l'ajout de nouvelles
+            fonctionnalités peut rendre son code difficile à maintenir lorsque
+            les commandes, les interactions et la configuration ne sont pas
+            correctement séparées.
+          </p>
+
+          <p>
+            L'objectif d'Exon Bot est de concevoir une application extensible
+            dans laquelle de nouvelles commandes peuvent être intégrées sans
+            modifier le fonctionnement général du bot.
+          </p>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="exon-bot-solution"
+          class="project-solution-section"
+        >
+          <h2 id="exon-bot-solution" class="project-subheading">La solution</h2>
+
+          <p>
+            J'ai développé un bot reposant sur une organisation modulaire, un
+            registre centralisé des commandes et un système de traitement des
+            interactions provenant de Discord.
+          </p>
+
+          <ul>
+            <li>
+              Enregistrement des commandes globales ou propres à un serveur
+            </li>
+            <li>Traitement centralisé des interactions Discord</li>
+            <li>Gestion des erreurs lors de l'exécution des commandes</li>
+            <li>Utilisation des composants interactifs de Discord</li>
+            <li>
+              Chargement de la configuration depuis des variables
+              d'environnement
+            </li>
+          </ul>
+
+          <h3>Commandes disponibles</h3>
+
+          <dl>
+            <dt><code>/avatar</code></dt>
+            <dd>Afficher l'avatar d'un utilisateur Discord.</dd>
+
+            <dt><code>/ping</code></dt>
+            <dd>Vérifier que le bot répond correctement.</dd>
+
+            <dt><code>/help</code></dt>
+            <dd>Afficher dynamiquement la liste des commandes disponibles.</dd>
+
+            <dt><code>/rules</code></dt>
+            <dd>
+              Afficher le règlement du serveur depuis un fichier Markdown.
+            </dd>
+
+            <dt><code>/serverinfo</code></dt>
+            <dd>Consulter les informations du serveur Discord.</dd>
+          </dl>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="exon-bot-stack-heading"
+          class="project-stack-section"
+        >
+          <h2 id="exon-bot-stack-heading" class="project-subheading">
+            Environnement technique
+          </h2>
+
+          <dl>
+            <dt>Langage</dt>
+            <dd>JavaScript, modules ECMAScript (ESM)</dd>
+
+            <dt>Environnement d'exécution</dt>
+            <dd>Node.js</dd>
+
+            <dt>Intégration Discord</dt>
+            <dd>Discord.js 14, Discord REST API v10, Discord Gateway</dd>
+
+            <dt>Tests automatisés</dt>
+            <dd>Node.js Test Runner</dd>
+
+            <dt>Qualité du code</dt>
+            <dd>ESLint, Prettier, script de détection des secrets</dd>
+
+            <dt>Gestion des dépendances</dt>
+            <dd>npm</dd>
+
+            <dt>Gestion de versions</dt>
+            <dd>Git, GitHub</dd>
+
+            <dt>Configuration</dt>
+            <dd>Variables d'environnement, fichiers .env</dd>
+          </dl>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="exon-bot-architecture-heading"
+          class="project-stack-section"
+        >
+          <h2 id="exon-bot-architecture-heading" class="project-subheading">
+            Architecture logicielle
+          </h2>
+
+          <p>
+            Exon Bot repose sur une architecture modulaire organisée autour de
+            la séparation des responsabilités. Chaque composant possède un rôle
+            défini dans le fonctionnement de l'application.
+          </p>
+
+          <dl>
+            <dt>Core</dt>
+            <dd>
+              Initialisation de l'application, connexion du bot et distribution
+              des interactions vers les commandes correspondantes.
+            </dd>
+
+            <dt>Modules</dt>
+            <dd>
+              Définition des commandes, de leurs paramètres et de leur
+              comportement lors de l'exécution.
+            </dd>
+
+            <dt>Integrations</dt>
+            <dd>
+              Communication avec Discord, gestion des événements du client et
+              enregistrement des commandes via l'API REST.
+            </dd>
+
+            <dt>Configuration</dt>
+            <dd>
+              Lecture et validation des variables d'environnement nécessaires au
+              fonctionnement de l'application.
+            </dd>
+
+            <dt>Scripts</dt>
+            <dd>
+              Enregistrement des commandes Discord indépendamment du démarrage
+              du bot.
+            </dd>
+
+            <dt>Tools</dt>
+            <dd>
+              Outils de vérification de la qualité du code, respect des
+              conventions de développement et détection des secrets.
+            </dd>
+          </dl>
+
+          <p>
+            Le système de distribution utilise un registre de commandes indexé
+            par leur nom. Lorsqu'une interaction est reçue, le cœur de
+            l'application identifie la commande correspondante et déclenche son
+            exécution.
+          </p>
+
+          <p>
+            L'injection des dépendances entre les composants limite leur
+            couplage et facilite les tests unitaires. Cette organisation permet
+            également d'ajouter de nouvelles commandes sans modifier le système
+            de distribution des interactions.
+          </p>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="exon-bot-challenges-heading"
+          class="project-stack-section"
+        >
+          <h2 id="exon-bot-challenges-heading" class="project-subheading">
+            Défis techniques
+          </h2>
+
+          <div class="challenge-item">
+            <h3>Centralisation de la gestion des commandes</h3>
+
+            <p>
+              L'ajout de nouvelles commandes ne doit pas nécessiter de
+              modifications dans le cœur de l'application.
+            </p>
+
+            <p>
+              Un registre utilisant une structure Map permet d'associer chaque
+              nom de commande à sa fonction d'exécution. Cette approche facilite
+              l'évolution du bot et limite le couplage entre ses composants.
+            </p>
+          </div>
+
+          <div class="challenge-item">
+            <h3>Gestion des erreurs et des interactions</h3>
+
+            <p>
+              Une interaction Discord peut se trouver dans différents états
+              selon qu'une réponse a déjà été envoyée ou différée.
+            </p>
+
+            <p>
+              Le système de distribution adapte la réponse d'erreur à l'état de
+              l'interaction afin d'éviter les réponses multiples invalides et
+              d'assurer une meilleure gestion des exceptions.
+            </p>
+          </div>
+
+          <div class="challenge-item">
+            <h3>Enregistrement des commandes</h3>
+
+            <p>
+              Discord permet d'enregistrer des commandes globalement ou de les
+              limiter à un serveur spécifique.
+            </p>
+
+            <p>
+              Un script indépendant utilise la configuration de l'application
+              pour sélectionner automatiquement la route correspondante de l'API
+              REST de Discord.
+            </p>
+          </div>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="exon-bot-security-heading"
+          class="project-stack-section"
+        >
+          <h2 id="exon-bot-security-heading" class="project-subheading">
+            Sécurité
+          </h2>
+
+          <p>
+            La sécurité du bot repose notamment sur la protection des
+            informations sensibles, la validation de la configuration et la
+            limitation des permissions nécessaires à son fonctionnement.
+          </p>
+
+          <ul>
+            <li>
+              Stockage du jeton Discord dans une variable d'environnement.
+            </li>
+            <li>Validation des identifiants Discord avant leur utilisation.</li>
+            <li>Utilisation uniquement de l'intention Gateway Guilds.</li>
+            <li>
+              Échappement des données utilisateur interprétées en Markdown.
+            </li>
+            <li>
+              Désactivation des mentions automatiques dans les réponses
+              structurées.
+            </li>
+            <li>
+              Messages d'erreur génériques évitant d'exposer les détails
+              internes.
+            </li>
+          </ul>
+
+          <div class="challenge-item">
+            <h3>Détection automatisée des secrets</h3>
+
+            <p>
+              Un script personnalisé analyse les fichiers JavaScript présents
+              dans l'espace de travail et dans l'index Git afin de détecter les
+              jetons Discord potentiellement exposés.
+            </p>
+
+            <p>
+              Il vérifie également qu'aucun fichier .env n'est présent dans
+              l'index Git. Lorsqu'une anomalie est détectée, le script retourne
+              un code d'échec.
+            </p>
+
+            <p>
+              Ce mécanisme complète les bonnes pratiques de gestion des secrets
+              en réduisant le risque de publication accidentelle d'informations
+              sensibles.
+            </p>
+          </div>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="exon-bot-testing-heading"
+          class="project-stack-section"
+        >
+          <h2 id="exon-bot-testing-heading" class="project-subheading">
+            Tests et qualité du code
+          </h2>
+
+          <p>
+            Le projet intègre plusieurs outils de vérification afin de maintenir
+            un code cohérent et de détecter les erreurs avant la publication des
+            modifications.
+          </p>
+
+          <dl>
+            <dt>Node.js Test Runner</dt>
+            <dd>
+              Exécution des tests automatisés avec le moteur natif de Node.js.
+            </dd>
+
+            <dt>ESLint</dt>
+            <dd>Analyse statique du code et vérification des conventions.</dd>
+
+            <dt>Prettier</dt>
+            <dd>Vérification et harmonisation du formatage du code source.</dd>
+
+            <dt>Norminette personnalisée</dt>
+            <dd>
+              Vérification des règles ESLint et détection des secrets
+              potentiellement exposés.
+            </dd>
+          </dl>
+
+          <p>
+            La commande suivante regroupe les différentes vérifications dans un
+            seul point d'entrée.
+          </p>
+
+          <pre><code>npm run check</code></pre>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="exon-bot-results-heading"
+          class="project-stack-section"
+        >
+          <h2 id="exon-bot-results-heading" class="project-subheading">
+            Résultats et livrables
+          </h2>
+
+          <ul>
+            <li>5 commandes Discord fonctionnelles</li>
+            <li>4 composants principaux aux responsabilités distinctes</li>
+            <li>Un registre centralisé des commandes</li>
+            <li>Un système de gestion des erreurs</li>
+            <li>Un script indépendant d'enregistrement des commandes</li>
+            <li>Un outil personnalisé de détection des secrets</li>
+            <li>Un environnement de tests automatisés</li>
+            <li>
+              Une commande centralisant les vérifications de qualité du code
+            </li>
+          </ul>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="exon-bot-tradeoffs-heading"
+          class="project-stack-section"
+        >
+          <h2 id="exon-bot-tradeoffs-heading" class="project-subheading">
+            Choix techniques et limites
+          </h2>
+
+          <p>
+            L'architecture actuelle privilégie la simplicité et la
+            maintenabilité. L'utilisation de JavaScript natif et la limitation
+            des dépendances permettent de conserver un environnement de
+            développement léger.
+          </p>
+
+          <p>
+            Les commandes sont actuellement regroupées dans un seul module.
+            Cette organisation reste adaptée au nombre de fonctionnalités
+            disponibles, mais pourrait devenir difficile à maintenir si le
+            projet prend davantage d'ampleur.
+          </p>
+
+          <p>
+            L'absence de base de données simplifie le fonctionnement du bot,
+            mais limite les fonctionnalités nécessitant une persistance des
+            données ou une configuration propre à chaque serveur Discord.
+          </p>
+
+          <p>
+            Le système de journalisation repose sur les méthodes natives de
+            Node.js. Cette approche est suffisante pour les besoins actuels,
+            mais reste limitée pour la supervision et le diagnostic des erreurs
+            en production.
+          </p>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="exon-bot-future-heading"
+          class="project-stack-section"
+        >
+          <h2 id="exon-bot-future-heading" class="project-subheading">
+            Améliorations futures
+          </h2>
+
+          <ul>
+            <li>Séparation des commandes en modules indépendants</li>
+            <li>
+              Intégration d'une base de données pour la persistance des données
+            </li>
+            <li>Gestion des configurations propres à chaque serveur Discord</li>
+            <li>Extension de la couverture des tests automatisés</li>
+            <li>Mise en place d'un système de journalisation structurée</li>
+            <li>Automatisation de l'intégration et du déploiement continus</li>
+            <li>Ajout de fonctionnalités de modération et d'administration</li>
+            <li>Rédaction d'une documentation technique complète</li>
+          </ul>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="exon-bot-learned-heading"
+          class="project-stack-section"
+        >
+          <h2 id="exon-bot-learned-heading" class="project-subheading">
+            Ce que j'ai appris
+          </h2>
+
+          <p>
+            Le développement d'Exon Bot m'a permis d'approfondir mes
+            connaissances en JavaScript, en programmation asynchrone et en
+            programmation événementielle dans un environnement Node.js.
+          </p>
+
+          <p>
+            L'intégration de l'API Discord m'a également permis de mieux
+            comprendre la communication avec des services externes, la gestion
+            des interactions et le traitement des erreurs.
+          </p>
+
+          <p>
+            Ce projet a renforcé ma compréhension de la séparation des
+            responsabilités, de l'injection de dépendances et de la conception
+            d'une architecture modulaire.
+          </p>
+
+          <p>
+            Enfin, la mise en place d'outils de vérification du code et de
+            détection des secrets m'a sensibilisé à l'importance d'intégrer la
+            qualité et la sécurité tout au long du développement d'une
+            application.
+          </p>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="exon-bot-explore-heading"
+          class="project-stack-section"
+        >
+          <h2 id="exon-bot-explore-heading" class="project-subheading">
+            Explorer le projet
+          </h2>
+
+          <nav aria-label="Liens du projet Exon Bot">
+            <ul>
+              <li>
+                <a
+                  href="https://github.com/guiiireg/exon-bot"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="external-link"
+                >
+                  Code source
+                </a>
+              </li>
+
+              <li>
+                <a href="../projects.html" class="internal-link">
+                  Découvrir mes autres projets
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </section>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        <strong>Guireg NAEL</strong
+        ><span>Développement web &amp; automatisation · Nantes</span>
+      </p>
+      <a href="../../pages/contact.html"
+        >Construisons quelque chose ensemble
+        <span aria-hidden="true">↗</span></a
+      >
+    </footer>
+  </body>
+</html>

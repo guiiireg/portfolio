@@ -1,0 +1,38 @@
+.project-grid,
+.skills-grid,
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+}
+.project-grid > *,
+.skills-grid > *,
+.contact-layout > * {
+  min-inline-size: 0;
+}
+.skills-grid {
+  margin-block-start: var(--space-7);
+  align-items: start;
+}
+.contact-layout {
+  margin-block-start: var(--space-7);
+  gap: var(--space-7);
+  align-items: start;
+}
+@media (min-width: 44rem) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 80rem) {
+  .project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .contact-layout {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+}

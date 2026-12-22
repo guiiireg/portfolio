@@ -1,0 +1,40 @@
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 5px;
+}
+main:focus {
+  outline: none;
+}
+.skip-link {
+  position: absolute;
+  z-index: 10;
+  inset-block-start: var(--space-3);
+  inset-inline-start: var(--gutter);
+  transform: translateY(-200%);
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-sm);
+  color: var(--color-inverse);
+  background: var(--color-primary);
+  font-weight: 700;
+}
+.skip-link:focus {
+  transform: translateY(0);
+  color: var(--color-inverse);
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media (forced-colors: active) {
+  .button,
+  .project-card,
+  .skill-category,
+  .status {
+    border: 1px solid CanvasText;
+  }
+}

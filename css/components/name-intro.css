@@ -1,0 +1,42 @@
+/* La page reste disponible sans JavaScript et pendant une interruption. */
+html.intro-pending body {
+  visibility: hidden;
+}
+html.intro-active .hero-copy > .hero-title {
+  visibility: hidden;
+}
+.name-intro {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  overflow: hidden;
+  visibility: visible;
+  pointer-events: none;
+  background: var(--color-background);
+}
+.name-intro-title {
+  position: absolute;
+  max-inline-size: none;
+  margin: 0;
+  line-height: var(--leading-heading);
+  transform-origin: top left;
+  will-change: transform;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.intro-pending body,
+  html.intro-active .hero-copy > .hero-title {
+    visibility: visible;
+  }
+  .name-intro {
+    display: none;
+  }
+}
+@media print {
+  html.intro-pending body,
+  html.intro-active .hero-copy > .hero-title {
+    visibility: visible;
+  }
+  .name-intro {
+    display: none;
+  }
+}
