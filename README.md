@@ -92,3 +92,11 @@ Ces générations précèdent automatiquement `dev` et `build`.
 GSAP a été évalué : les animations natives existantes suffisent aux effets actuels.
 Les choix, les chemins et les mesures de poids sont décrits dans
 [docs/interface.md](docs/interface.md).
+
+## Profil GitHub
+
+L'accueil relie mon profil GitHub documenté et affiche les statistiques publiques
+de Code Quest, Exon Bot et Resume as Code : étoiles, forks, dernier push et
+répartition des langages. Les données se chargent à l'affichage du bloc et sont
+conservées quinze minutes dans l'onglet. Les liens restent disponibles en cas
+d'erreur API ou sans JavaScript. Voir [docs/github-profile.md](docs/github-profile.md).
