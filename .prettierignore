@@ -5,4 +5,4 @@ coverage/
 package-lock.json
 *.min.js
 *.min.css
-assets/diagrams/generated/
+public/diagrams/
