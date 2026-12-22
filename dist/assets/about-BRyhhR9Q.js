@@ -1,1 +1,0 @@
-import{n as e,t}from"./site-BCg5Y0rF.js";t(`.section-nav`),e(`.about-page [data-reveal]`);
