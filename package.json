@@ -9,7 +9,9 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint:js": "eslint .",
-    "lint:js:fix": "eslint . --fix"
+    "lint:js:fix": "eslint . --fix",
+    "lint:css": "stylelint \"css/**/*.css\"",
+    "lint:css:fix": "stylelint \"css/**/*.css\" --fix"
   },
   "repository": {
     "type": "git",
@@ -29,6 +31,9 @@
     "eslint-config-prettier": "^10.2.0",
     "globals": "^17.15.1",
     "prettier": "3.10.3",
+    "stylelint": "^18.2.0",
+    "stylelint-config-recess-order": "^7.10.2",
+    "stylelint-config-standard": "^41.1.0",
     "vite": "^8.4.5"
   }
 }
