@@ -1,3 +1,4 @@
+import { initDiagramViewers } from "../components/diagram-viewer.js";
 import { initCopyButtons } from "../components/copy-buttons.js";
 import { initInfoBubbles } from "../components/info-bubbles.js";
 import { initScrollReveal } from "../components/scroll-reveal.js";
@@ -8,4 +9,5 @@ export function initContentPage() {
   initSectionNavigation(".section-nav");
   initScrollReveal("[data-reveal]");
   initCopyButtons();
+  initDiagramViewers();
 }
