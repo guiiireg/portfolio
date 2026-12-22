@@ -42,8 +42,8 @@
 
     <!-- Icônes du site -->
     <link rel="icon" type="image/svg+xml" href="/assets/favicon-Cyu67Vcq.svg" />
-    <script type="module" crossorigin src="/assets/site-BeT03Py3.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/site-C5q7KIK-.css">
+    <script type="module" crossorigin src="/assets/site-BCg5Y0rF.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/site-DBSuVQJq.css">
   </head>
 
   <body>
@@ -51,10 +51,10 @@
     <details class="site-sidebar">
       <summary class="sidebar-toggle">
         <span class="sidebar-open-label"
-          >Menu <span aria-hidden="true">☰</span></span
+          >Menu <span aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></span></span
         >
         <span class="sidebar-close-label"
-          >Fermer <span aria-hidden="true">×</span></span
+          >Fermer <span aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span></span
         >
       </summary>
       <div class="sidebar-content">
@@ -110,15 +110,7 @@
               <span>API Discord</span>
             </div>
           </div>
-          <img
-            class="project-cover"
-            src="/assets/exon-bot-C7hDcL-b.webp"
-            alt="Illustration d'Exon Bot : un robot entouré de bulles de discussion et de modules connectés."
-            width="1672"
-            height="941"
-            decoding="async"
-            fetchpriority="high"
-          />
+          <picture><source type="image/avif" srcset="/assets/exon-bot-480-BPp6XzJO.avif 480w, /assets/exon-bot-960-Cag1M5cO.avif 960w, /assets/exon-bot-1440-mJ-KLtBl.avif 1440w" sizes="(min-width: 80rem) 40vw, (min-width: 64rem) 65vw, 100vw"><img class="project-cover" src="/assets/exon-bot-960-C6fsIuhg.webp" alt="Illustration d'Exon Bot : un robot entouré de bulles de discussion et de modules connectés." width="960" height="540" decoding="async" fetchpriority="high" srcset="/assets/exon-bot-480-Bmeyugfd.webp 480w, /assets/exon-bot-960-C6fsIuhg.webp 960w, /assets/exon-bot-1440-Wf-r68V1.webp 1440w" sizes="(min-width: 80rem) 40vw, (min-width: 64rem) 65vw, 100vw"></picture>
         </header>
         <div class="content-layout">
           <nav class="section-nav" aria-label="Sommaire de l'étude de cas">
@@ -297,6 +289,27 @@
               <h2 id="exon-bot-architecture-heading" class="project-subheading">
                 Architecture logicielle
               </h2>
+              <figure class="architecture-diagram">
+                <a
+                  href="/diagrams/exon-bot.svg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Agrandir le diagramme de Exon Bot dans un nouvel onglet"
+                >
+                  <img
+                    src="/diagrams/exon-bot.svg"
+                    alt="Architecture de Exon Bot : Configuration, cœur applicatif, registre de commandes et intégration Discord."
+                    width="598"
+                    height="767"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption>
+                  Cliquer sur le diagramme pour lire tous les détails.
+                  <a href="/diagrams/exon-bot.mmd" download>Source Mermaid</a>.
+                </figcaption>
+              </figure>
 
               <p>
                 Exon Bot repose sur une architecture modulaire organisée autour
@@ -517,7 +530,7 @@
                 un seul point d'entrée.
               </p>
 
-              <pre><code>npm run check</code></pre>
+              <pre class="shiki github-light" style="background-color:#fff;color:#24292e" tabindex="0" aria-label="Commande à exécuter"><code><span class="line"><span style="color:#6F42C1">npm</span><span style="color:#032F62"> run</span><span style="color:#032F62"> check</span></span></code></pre>
             </section>
 
             <section
@@ -687,7 +700,7 @@
       </p>
       <a href="../../pages/contact.html"
         >Construisons quelque chose ensemble
-        <span aria-hidden="true">↗</span></a
+        <span aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></a
       >
     </footer>
   </body>
