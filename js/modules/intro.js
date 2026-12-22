@@ -1,15 +1,18 @@
 function isPageReload() {
   try {
     const navEntries = performance.getEntriesByType("navigation");
+
     if (navEntries && navEntries.length > 0) {
       return navEntries[0].type === "reload";
     }
+
     if (window.performance && window.performance.navigation) {
       return window.performance.navigation.type === 1;
     }
-  } catch (_) {
+  } catch {
     return false;
   }
+
   return false;
 }
 

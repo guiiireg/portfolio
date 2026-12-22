@@ -7,7 +7,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "lint:js": "eslint .",
+    "lint:js:fix": "eslint . --fix"
   },
   "repository": {
     "type": "git",
@@ -22,6 +24,10 @@
   "author": "Guireg NAEL",
   "private": true,
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.1",
     "prettier": "3.10.3",
     "vite": "^8.4.5"
   }
