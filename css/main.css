@@ -17,7 +17,6 @@
 @import url("components/forms.css") layer(components);
 @import url("components/skills.css") layer(components);
 @import url("components/experience.css") layer(components);
-@import url("components/code-panel.css") layer(components);
 @import url("components/name-intro.css") layer(components);
 @import url("components/project-lab.css") layer(components);
 @import url("components/info-bubbles.css") layer(components);

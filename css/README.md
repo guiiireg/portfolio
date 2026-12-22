@@ -30,7 +30,6 @@ css/
 │   ├── forms.css
 │   ├── skills.css
 │   ├── experience.css
-│   ├── code-panel.css
 │   ├── name-intro.css
 │   ├── section-navigation.css
 │   ├── about-cards.css
