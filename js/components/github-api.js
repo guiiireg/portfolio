@@ -1,3 +1,5 @@
+import snapshot from "../../assets/data/github.json" with { type: "json" };
+
 const owner = "guiiireg";
 const repositories = new Set(["code-quest", "exon-bot", "CV"]);
 const lifetime = 15 * 60 * 1000;
@@ -67,4 +69,3 @@ export async function loadGitHubRepository(name) {
   }
   return result;
 }
-import snapshot from "../../assets/data/github.json" with { type: "json" };
