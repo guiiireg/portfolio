@@ -9,3 +9,5 @@ logs/
 *.swp
 *.swo
 .opencode/cache/
+
+.husky/_/

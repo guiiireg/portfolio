@@ -15,7 +15,11 @@
     "lint:html": "html-validate index.html \"pages/**/*.html\"",
     "lint": "npm run lint:js && npm run lint:css && npm run lint:html",
     "lint:fix": "npm run lint:js:fix && npm run lint:css:fix",
-    "check": "npm run format:check && npm run lint && npm run build"
+    "check": "npm run format:check && npm run lint && npm run build",
+    "prepare": "husky",
+    "lint:staged": "lint-staged",
+    "lint:commit": "commitlint",
+    "check:staged-size": "node scripts/check-staged-size.mjs"
   },
   "repository": {
     "type": "git",
