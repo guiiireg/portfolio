@@ -26,6 +26,7 @@ css/
 │   ├── sidebar.css
 │   ├── buttons.css
 │   ├── cards.css
+│   ├── technical-content.css
 │   ├── badges.css
 │   ├── forms.css
 │   ├── skills.css

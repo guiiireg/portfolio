@@ -76,3 +76,19 @@ Après modification des sources, régénérer et committer `dist/` séparément.
 Les pages restent navigables sans JavaScript. Les animations respectent la
 réduction des mouvements. Le formulaire de contact attend son API ; les liens
 courriel et LinkedIn permettent déjà de prendre contact.
+
+## Interface et médias
+
+Lucide fournit les icônes et Shiki colore les commandes pendant la génération HTML.
+Les diagrammes Mermaid des trois projets sont générés en SVG ; celui de Code Quest
+reprend le diagramme d'architecture fourni. Les illustrations utilisent des variantes
+AVIF et WebP en 480, 960 et 1440 pixels. Les originaux sont conservés.
+
+- `npm run assets:diagrams` : régénérer les diagrammes et leurs sources publiques.
+- `npm run assets:images` : régénérer les images adaptatives avec Sharp.
+- `npm run assets:generate` : exécuter les deux générations.
+
+Ces générations précèdent automatiquement `dev` et `build`.
+GSAP a été évalué : les animations natives existantes suffisent aux effets actuels.
+Les choix, les chemins et les mesures de poids sont décrits dans
+[docs/interface.md](docs/interface.md).
