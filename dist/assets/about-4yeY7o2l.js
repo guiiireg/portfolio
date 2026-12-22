@@ -1,1 +1,0 @@
-import{n as e,t}from"./site-CKs8mrQM.js";t(`.section-nav`),e(`.about-page [data-reveal]`);

@@ -1,0 +1,1 @@
+import{n as e,t}from"./site-DNnwJOh7.js";t(`.section-nav`),e(`.about-page [data-reveal]`);
