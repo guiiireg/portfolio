@@ -47,81 +47,13 @@ export function initSkillsCarousel(prefersReducedMotion) {
     targetScroll = clamp(index * slideStep, 0, getMaxScroll());
   };
 
-  const animate = () => {
-    const ease = isDown ? 0.22 : 0.1;
-    currentScroll += (targetScroll - currentScroll) * ease;
+  
 
-    if (Math.abs(targetScroll - currentScroll) < 0.2) {
-      currentScroll = targetScroll;
-    }
+  
 
-    skillsTrack.scrollLeft = currentScroll;
+  
 
-    if (dragCursor && !prefersReducedMotion) {
-      cursorX += (targetCursorX - cursorX) * 0.2;
-      cursorY += (targetCursorY - cursorY) * 0.2;
-      cursorScale += (targetCursorScale - cursorScale) * 0.2;
-      dragCursor.style.transform = `translate3d(${cursorX - 42}px, ${cursorY - 42}px, 0) scale(${cursorScale.toFixed(3)})`;
-    }
-
-    const stillScrolling = Math.abs(targetScroll - currentScroll) >= 0.2;
-    const stillMovingCursor =
-      cursorVisible &&
-      (Math.abs(targetCursorX - cursorX) >= 0.2 ||
-        Math.abs(targetCursorY - cursorY) >= 0.2 ||
-        Math.abs(targetCursorScale - cursorScale) >= 0.005);
-
-    if (isDown || stillScrolling || stillMovingCursor) {
-      rafId = requestAnimationFrame(animate);
-    } else {
-      rafId = null;
-    }
-  };
-
-  const startLoop = () => {
-    if (!rafId) {
-      rafId = requestAnimationFrame(animate);
-    }
-  };
-
-  skillsTrack.addEventListener("mousedown", (event) => {
-    if (event.button !== 0) return;
-    isDown = true;
-    hasDragged = false;
-    velocity = 0;
-    startX = event.clientX;
-    lastClientX = event.clientX;
-    currentScroll = skillsTrack.scrollLeft;
-    targetScroll = currentScroll;
-    startScroll = currentScroll;
-    targetCursorScale = 0.88;
-    skillsTrack.classList.add("is-dragging");
-    startLoop();
-  });
-
-  window.addEventListener("mousemove", (event) => {
-    if (dragCursor && !prefersReducedMotion) {
-      targetCursorX = event.clientX;
-      targetCursorY = event.clientY;
-      if (cursorVisible) startLoop();
-    }
-
-    if (!isDown) return;
-    const deltaFromStart = event.clientX - startX;
-    if (Math.abs(deltaFromStart) > 6) {
-      hasDragged = true;
-    }
-
-    velocity = lastClientX - event.clientX;
-    lastClientX = event.clientX;
-
-    targetScroll = clamp(
-      startScroll - deltaFromStart * 1.25,
-      0,
-      getMaxScroll(),
-    );
-    startLoop();
-  });
+  
 
   
 
