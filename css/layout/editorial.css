@@ -1,0 +1,72 @@
+.page-intro {
+  display: grid;
+  align-items: start;
+  gap: var(--space-6);
+  margin-block-end: var(--space-7);
+}
+.page-intro > div,
+.content-body {
+  min-inline-size: 0;
+}
+.page-intro h1 {
+  max-inline-size: 20ch;
+  font-size: clamp(2.5rem, 3.8vw, 4rem);
+}
+.page-intro h1 em {
+  color: var(--color-primary);
+  font-style: normal;
+}
+.page-note {
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-primary-soft);
+}
+.page-note .eyebrow {
+  margin-block-end: var(--space-3);
+}
+.page-note-title {
+  color: var(--color-primary);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 1.4;
+}
+.page-note > p:last-child {
+  margin-block-start: var(--space-3);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+.content-layout {
+  display: grid;
+  gap: var(--space-7);
+  margin-block-start: var(--space-7);
+}
+.content-body > :is(section, article) + :is(section, article) {
+  margin-block-start: var(--space-8);
+}
+.content-body :is(h2, h3) {
+  scroll-margin-block-start: var(--space-6);
+}
+.content-body > section h2 {
+  font-size: var(--text-2xl);
+}
+html:has(.section-nav) {
+  scroll-behavior: smooth;
+}
+@media (min-width: 80rem) {
+  .page-intro {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.8fr);
+    gap: var(--space-8);
+  }
+  .content-layout {
+    grid-template-columns: 10rem minmax(0, 1fr);
+    align-items: start;
+  }
+}
+@media print {
+  .content-layout,
+  .page-intro {
+    display: block;
+  }
+}

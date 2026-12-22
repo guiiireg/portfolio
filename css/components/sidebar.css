@@ -1,0 +1,96 @@
+/* Menu latéral natif : utilisable même sans JavaScript. */
+.site-sidebar {
+  position: fixed;
+  z-index: 15;
+  inset-block-start: 50%;
+  inset-inline-end: 0;
+}
+.sidebar-toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-inline-end: 0;
+  border-radius: var(--radius-md) 0 0 var(--radius-md);
+  color: var(--color-primary);
+  background: var(--color-surface);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  writing-mode: vertical-rl;
+  cursor: pointer;
+  list-style: none;
+}
+.sidebar-toggle::-webkit-details-marker {
+  display: none;
+}
+.sidebar-close-label,
+.site-sidebar[open] .sidebar-open-label {
+  display: none;
+}
+.site-sidebar[open] .sidebar-close-label {
+  display: inline;
+}
+.site-sidebar[open] {
+  inset-block: 0;
+  inline-size: min(19rem, calc(100vw - 3.5rem));
+  block-size: 100dvh;
+  background: var(--color-background);
+  border-inline-start: 1px solid var(--color-border);
+  box-shadow: var(--shadow-raised);
+}
+.site-sidebar[open] > .sidebar-toggle {
+  position: absolute;
+  inset-block-start: var(--space-4);
+  inset-inline-end: var(--space-4);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  writing-mode: horizontal-tb;
+}
+.sidebar-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-7);
+  block-size: 100dvh;
+  padding: 5rem var(--space-5) var(--space-6);
+  overflow-y: auto;
+}
+.sidebar-content > .brand {
+  padding-block-end: var(--space-6);
+  border-block-end: 1px solid var(--color-border);
+}
+.sidebar-note {
+  padding-block-start: var(--space-5);
+  border-block-start: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+.sidebar-note span {
+  display: block;
+  margin-block-start: var(--space-2);
+}
+@media (min-width: 64rem) {
+  body {
+    padding-inline-end: 17rem;
+  }
+  .site-sidebar[open] {
+    inline-size: 17rem;
+    box-shadow: none;
+  }
+  .nav-enhanced .site-sidebar > .sidebar-toggle {
+    display: none;
+  }
+  .sidebar-content {
+    padding-block-start: var(--space-6);
+  }
+}
+@media print {
+  body {
+    padding-inline-end: 0;
+  }
+  .site-sidebar {
+    display: none;
+  }
+}

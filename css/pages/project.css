@@ -1,0 +1,91 @@
+.project-detail {
+  max-inline-size: none;
+  margin-inline: 0;
+}
+.project-detail > header {
+  padding-block-end: 0;
+  border-block-end: 0;
+}
+.project-detail > header h1 {
+  max-inline-size: 20ch;
+  font-size: clamp(2.5rem, 3.8vw, 4rem);
+}
+.case-body > section {
+  margin-block-start: 0;
+}
+.case-body > section + section {
+  margin-block-start: var(--space-7);
+  padding-block-start: var(--space-7);
+  border-block-start: 1px solid var(--color-border);
+}
+.project-detail :where(p, ul, ol, dl) {
+  max-inline-size: var(--reading-width);
+}
+.project-detail h2 {
+  font-size: var(--text-2xl);
+}
+.project-detail h3 {
+  font-size: var(--text-lg);
+  line-height: 1.4;
+}
+.project-detail :where(h3, h4):not(:first-child) {
+  margin-block-start: var(--space-6);
+}
+.challenge-item + .challenge-item {
+  margin-block-start: var(--space-6);
+}
+.project-solution-section {
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-primary-soft);
+}
+.case-body > .project-solution-section + section {
+  border-block-start: 0;
+}
+.project-detail .project-solution-section h2 {
+  color: var(--color-primary);
+}
+.project-detail .external-link,
+.project-detail .internal-link {
+  display: inline-block;
+  padding-block: var(--space-2);
+}
+
+.project-cover {
+  inline-size: 100%;
+  block-size: auto;
+  margin-block-start: var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.case-intro {
+  display: grid;
+  align-items: center;
+  gap: var(--space-6);
+}
+.case-intro > div {
+  min-inline-size: 0;
+}
+.case-intro .project-cover {
+  margin-block-start: 0;
+  box-shadow: var(--shadow-card);
+}
+.project-page .breadcrumb {
+  margin-block-end: var(--space-5);
+}
+.case-body dl,
+.case-body .challenge-item {
+  max-inline-size: 100%;
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+@media (min-width: 80rem) {
+  .case-intro {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: var(--space-7);
+  }
+}

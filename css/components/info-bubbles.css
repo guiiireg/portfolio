@@ -1,0 +1,83 @@
+.info-bubble {
+  position: relative;
+  min-inline-size: 0;
+}
+.info-bubble > summary {
+  min-block-size: 4.5rem;
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-background);
+  cursor: pointer;
+  list-style: none;
+  transition: border-color var(--duration-fast), background var(--duration-fast);
+}
+.info-bubble > summary::-webkit-details-marker {
+  display: none;
+}
+.info-bubble > summary:hover,
+.info-bubble[open] > summary {
+  border-color: var(--color-control-border);
+  background: var(--color-primary-soft);
+}
+.info-bubble[open] {
+  z-index: 5;
+}
+.bubble-indicator {
+  display: grid;
+  place-items: center;
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  color: var(--color-primary);
+  background: var(--color-surface);
+  font-size: var(--text-lg);
+  line-height: 1;
+  transition: transform var(--duration-fast);
+}
+.info-bubble[open] .bubble-indicator {
+  transform: rotate(45deg);
+}
+.info-bubble-content {
+  position: relative;
+  margin-block-start: var(--space-3);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-raised);
+  animation: info-bubble-in 180ms ease-out;
+}
+.info-bubble-content::before {
+  position: absolute;
+  inset-block-start: -0.4rem;
+  inset-inline-start: var(--space-5);
+  inline-size: 0.75rem;
+  block-size: 0.75rem;
+  border-block-start: 1px solid var(--color-border);
+  border-inline-start: 1px solid var(--color-border);
+  background: var(--color-surface);
+  transform: rotate(45deg);
+  content: "";
+}
+.info-bubble-content h3 {
+  margin-block-end: var(--space-3);
+  font-size: var(--text-lg);
+}
+.info-bubble-content p {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+@keyframes info-bubble-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (min-width: 80rem) {
+  .info-bubble-content {
+    position: absolute;
+    inset-block-start: calc(100% + var(--space-3));
+    inset-inline: 0;
+    margin-block-start: 0;
+  }
+}

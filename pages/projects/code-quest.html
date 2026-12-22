@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Quest - Guireg NAEL</title>
+
+    <!-- Métadonnées pour le référencement naturel -->
+    <meta
+      name="description"
+      content="Étude de cas de Code Quest : fonctionnalités, architecture, défis techniques, résultats et perspectives de la plateforme éducative."
+    />
+    <meta
+      name="keywords"
+      content="portfolio, développeur web, Guireg NAEL, développement full-stack, développement informatique, accessibilité web"
+    />
+    <meta name="author" content="Guireg NAEL" />
+
+    <!-- Métadonnées Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Code Quest - Guireg NAEL" />
+    <meta
+      property="og:description"
+      content="Étude de cas de Code Quest : fonctionnalités, architecture, défis techniques, résultats et perspectives de la plateforme éducative."
+    />
+    <meta property="og:site_name" content="Portfolio de Guireg NAEL" />
+    <meta property="og:locale" content="fr_FR" />
+
+    <!-- Métadonnées pour les cartes Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Code Quest - Guireg NAEL" />
+    <meta
+      name="twitter:description"
+      content="Étude de cas de Code Quest : fonctionnalités, architecture, défis techniques, résultats et perspectives de la plateforme éducative."
+    />
+
+    <!-- Métadonnées complémentaires -->
+    <meta name="theme-color" content="#235d46" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-TileColor" content="#235d46" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+    <!-- Icônes du site -->
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+    <link rel="stylesheet" href="../../css/main.css" />
+    <script type="module" blocking="render" src="../../js/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+    <details class="site-sidebar">
+      <summary class="sidebar-toggle">
+        <span class="sidebar-open-label">Menu <span aria-hidden="true">☰</span></span>
+        <span class="sidebar-close-label">Fermer <span aria-hidden="true">×</span></span>
+      </summary>
+      <div class="sidebar-content">
+      <a
+        class="brand"
+        href="../../index.html"
+        aria-label="Guireg NAEL : accueil"
+      >
+        <span class="brand-mark" aria-hidden="true">gn.</span>
+        <span>Guireg NAEL</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="../../index.html">Accueil</a></li>
+          <li><a href="../../pages/about.html">À propos</a></li>
+          <li><a href="../../pages/projects.html">Projets</a></li>
+          <li><a href="../../pages/experience.html">Expériences</a></li>
+          <li><a href="../../pages/skills.html">Compétences</a></li>
+          <li><a href="../../pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+        <p class="sidebar-note">
+          Nantes, France
+          <span>Applications web &amp; automatisation</span>
+        </p>
+      </div>
+    </details>
+
+    <main id="main-content" class="project-page" tabindex="-1">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <ol>
+          <li><a href="../../index.html">Accueil</a></li>
+          <li><a href="../projects.html">Projets</a></li>
+          <li aria-current="page">Code Quest</li>
+        </ol>
+      </nav>
+
+      <article
+        class="project-card project-detail"
+        aria-labelledby="code-quest-heading"
+      >
+        <header class="case-intro">
+          <div>
+            <p class="eyebrow">Étude de cas / 01</p>
+            <h1 id="code-quest-heading">Code Quest</h1>
+            <p class="lead">Apprendre le développement à travers des quêtes, des exercices interactifs et une progression sauvegardée.</p>
+          <div class="project-tags">
+            <span>Développement full-stack</span>
+            <span>Technologies éducatives</span>
+            <span>Gamification</span>
+          </div>
+          </div>
+          <img
+            class="project-cover"
+            src="../../assets/images/projects/code-quest.webp"
+            alt="Illustration de Code Quest : un ordinateur et une carte d'aventure avec un parcours entre plusieurs îles."
+            width="1672"
+            height="941"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </header>
+        <div class="content-layout">
+          <nav class="section-nav" aria-label="Sommaire de l'étude de cas">
+            <p>Dans cette étude</p>
+            <ul role="list">
+              <li><a href="#code-quest-overview"><span aria-hidden="true">01</span>Présentation</a></li>
+              <li><a href="#code-quest-solution"><span aria-hidden="true">02</span>Solution</a></li>
+              <li><a href="#code-quest-stack-heading"><span aria-hidden="true">03</span>Technologies</a></li>
+              <li><a href="#code-quest-architecture-heading"><span aria-hidden="true">04</span>Architecture</a></li>
+              <li><a href="#code-quest-challenges-heading"><span aria-hidden="true">05</span>Défis</a></li>
+              <li><a href="#code-quest-results-heading"><span aria-hidden="true">06</span>Résultats</a></li>
+              <li><a href="#code-quest-learned-heading"><span aria-hidden="true">07</span>Bilan</a></li>
+            </ul>
+          </nav>
+          <div class="content-body case-body">
+
+        <section data-reveal aria-labelledby="code-quest-overview">
+          <h2 id="code-quest-overview" class="project-subheading">
+            Présentation du projet
+          </h2>
+          <p>
+            Code Quest est une plateforme d'apprentissage gamifiée conçue pour
+            rendre le développement web plus motivant grâce à des exercices
+            interactifs et à un système de progression inspiré des jeux de rôle
+            (RPG).
+          </p>
+          <p>
+            La plateforme permet aux apprenants d'explorer des mondes
+            thématiques, de découvrir des concepts de programmation, d'écrire du
+            code directement dans leur navigateur et de gagner des points
+            d'expérience en terminant des exercices.
+          </p>
+        </section>
+
+        <section data-reveal aria-labelledby="code-quest-problem">
+          <h2 id="code-quest-problem" class="project-subheading">
+            La problématique
+          </h2>
+          <p>
+            L'apprentissage de la programmation nécessite de comprendre de
+            nombreux concepts, de pratiquer régulièrement et de maintenir sa
+            motivation sur le long terme.
+          </p>
+          <p>
+            Code Quest propose une alternative aux plateformes d'apprentissage
+            traditionnelles en associant du contenu pédagogique structuré, des
+            exercices interactifs et un système de progression visible.
+          </p>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="code-quest-solution"
+          class="project-solution-section"
+        >
+          <h2 id="code-quest-solution" class="project-subheading">
+            La solution
+          </h2>
+          <p>
+            J'ai développé une application web full-stack qui rassemble des
+            cours théoriques, des exercices pratiques de programmation et des
+            mécanismes de gamification au sein d'un même environnement
+            d'apprentissage.
+          </p>
+          <ul>
+            <li>Trois mondes éducatifs : HTML5, accessibilité web et CSS3</li>
+            <li>Un éditeur de code Monaco intégré</li>
+            <li>Validation des solutions côté serveur</li>
+            <li>
+              Authentification des utilisateurs et gestion des autorisations par
+              rôle
+            </li>
+            <li>Cinq niveaux de progression basés sur l'expérience</li>
+            <li>
+              Sauvegarde de la progression des joueurs entre différents
+              appareils
+            </li>
+            <li>
+              Déblocage progressif des quêtes dans l'interface utilisateur
+            </li>
+            <li>Sauvegarde locale automatique des brouillons de code</li>
+            <li>
+              Tableau de bord présentant les succès et l'historique des
+              exercices terminés
+            </li>
+          </ul>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="code-quest-stack-heading"
+          class="project-stack-section"
+        >
+          <h2 id="code-quest-stack-heading" class="project-subheading">
+            Environnement technique
+          </h2>
+          <dl>
+            <dt>Développement front-end</dt>
+            <dd>Angular 19, TypeScript, Angular Signals, RxJS</dd>
+            <dt>Développement back-end</dt>
+            <dd>Java 21, Spring Boot 4.1</dd>
+            <dt>Base de données</dt>
+            <dd>PostgreSQL 16, Hibernate, Spring Data JPA</dd>
+            <dt>Sécurité</dt>
+            <dd>Spring Security, JWT, BCrypt</dd>
+            <dt>Tests automatisés</dt>
+            <dd>JUnit, Mockito, MockMvc, Jasmine</dd>
+            <dt>Infrastructure et déploiement</dt>
+            <dd>Docker, Flyway, Cloudflare Pages, Render</dd>
+            <dt>Supervision et observabilité</dt>
+            <dd>Spring Actuator, Micrometer, Prometheus</dd>
+          </dl>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="code-quest-architecture-heading"
+          class="project-stack-section"
+        >
+          <h2 id="code-quest-architecture-heading" class="project-subheading">
+            Architecture logicielle
+          </h2>
+          <p>
+            L'application repose sur une architecture client-serveur découplée,
+            organisée au sein d'un dépôt unique (monorepo).
+          </p>
+          <p>
+            Le front-end Angular communique avec une API REST développée avec
+            Spring Boot, chargée de l'authentification, de la gestion du contenu
+            pédagogique, de l'évaluation du code et de la progression des
+            joueurs.
+          </p>
+          <p>
+            PostgreSQL assure la persistance des données relationnelles, tandis
+            que Flyway permet de gérer les migrations versionnées de la base de
+            données.
+          </p>
+          <p>
+            Cette architecture sépare la présentation, la logique applicative et
+            la persistance des données, permettant au front-end et au back-end
+            d'évoluer indépendamment.
+          </p>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="code-quest-challenges-heading"
+          class="project-stack-section"
+        >
+          <h2 id="code-quest-challenges-heading" class="project-subheading">
+            Défis techniques
+          </h2>
+          <div class="challenge-item">
+            <h3>Fiabilité de la progression des joueurs</h3>
+            <p>
+              L'un des principaux défis consistait à empêcher les utilisateurs
+              de recevoir plusieurs fois des points d'expérience en terminant
+              une même quête.
+            </p>
+            <p>
+              Le système de progression, initialement stocké dans le navigateur,
+              a été transféré vers une persistance côté serveur. Une contrainte
+              d'unicité en base de données et une opération d'insertion atomique
+              empêchent l'attribution de récompenses en double, même lorsque
+              plusieurs requêtes de validation sont envoyées simultanément.
+            </p>
+          </div>
+          <div class="challenge-item">
+            <h3>Édition interactive du code</h3>
+            <p>
+              L'intégration de Monaco Editor a nécessité la gestion de son
+              initialisation, de la configuration des langages, du cycle de vie
+              des composants et de la sauvegarde locale des brouillons.
+            </p>
+            <p>
+              Une zone de texte native sert de solution de secours pour
+              permettre aux utilisateurs de continuer à écrire leur code lorsque
+              l'éditeur avancé est en cours de chargement ou indisponible.
+            </p>
+          </div>
+          <div class="challenge-item">
+            <h3>Évaluation du code</h3>
+            <p>
+              L'application valide les solutions soumises côté serveur afin de
+              ne pas dépendre uniquement des vérifications effectuées dans le
+              navigateur.
+            </p>
+            <p>
+              L'implémentation actuelle utilise des expressions régulières pour
+              vérifier la structure du code des exercices de développement web,
+              ainsi que la compilation Java pour les soumissions concernées.
+            </p>
+            <p>
+              Des limites de taille des soumissions, des contrôles du temps
+              d'évaluation et des restrictions sur les traitements simultanés
+              permettent de limiter la consommation des ressources.
+            </p>
+          </div>
+          <div class="challenge-item">
+            <h3>Optimisation des réponses de l'API</h3>
+            <p>
+              Différents objets de transfert de données (DTO) sont utilisés pour
+              le catalogue des mondes, le journal des quêtes et les pages
+              individuelles des exercices.
+            </p>
+            <p>
+              Cette approche évite de transférer inutilement du contenu
+              pédagogique lors de la consultation du catalogue et empêche
+              l'exposition des règles internes de validation dans les réponses
+              publiques de l'API.
+            </p>
+          </div>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="code-quest-results-heading"
+          class="project-stack-section"
+        >
+          <h2 id="code-quest-results-heading" class="project-subheading">
+            Résultats et livrables
+          </h2>
+          <ul>
+            <li>3 mondes éducatifs structurés</li>
+            <li>5 niveaux de progression</li>
+            <li>7 points d'accès à l'API REST</li>
+            <li>6 tables dans la base de données relationnelle</li>
+            <li>3 migrations versionnées de la base de données</li>
+            <li>Déploiement indépendant du front-end et du back-end</li>
+            <li>
+              Tests automatisés côté serveur couvrant l'authentification et la
+              soumission des exercices
+            </li>
+          </ul>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="code-quest-tradeoffs-heading"
+          class="project-stack-section"
+        >
+          <h2 id="code-quest-tradeoffs-heading" class="project-subheading">
+            Choix techniques et limites
+          </h2>
+          <p>
+            L'architecture actuelle privilégie la création d'une plateforme
+            d'apprentissage fonctionnelle tout en conservant un niveau de
+            complexité technique maîtrisable.
+          </p>
+          <p>
+            La validation par expressions régulières constitue une solution
+            légère pour les exercices d'initiation, mais ne permet pas de
+            garantir la validité sémantique du code. Une prochaine version
+            intégrera des analyseurs syntaxiques propres à chaque langage et des
+            mécanismes de validation plus complets.
+          </p>
+          <p>
+            La progression entre les quêtes est actuellement contrôlée
+            principalement par le front-end. Le transfert intégral de la
+            vérification des prérequis vers le back-end constitue une
+            amélioration importante.
+          </p>
+          <p>
+            Le système d'évaluation Java nécessite également une isolation
+            renforcée de l'exécution avant de pouvoir autoriser l'exécution
+            publique de code arbitraire dans des conditions de sécurité
+            suffisantes.
+          </p>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="code-quest-future-heading"
+          class="project-stack-section"
+        >
+          <h2 id="code-quest-future-heading" class="project-subheading">
+            Améliorations futures
+          </h2>
+          <ul>
+            <li>Moteurs de validation du code propres à chaque langage</li>
+            <li>Processus d'évaluation du code sécurisés et isolés</li>
+            <li>Vérification des prérequis des quêtes côté serveur</li>
+            <li>
+              Pipelines automatisés d'intégration et de déploiement continus
+              (CI/CD)
+            </li>
+            <li>Tests d'intégration avec PostgreSQL</li>
+            <li>
+              Ajout de nouveaux langages de programmation et mondes éducatifs
+            </li>
+            <li>
+              Retours pédagogiques plus précis et analyse de la progression des
+              apprenants
+            </li>
+          </ul>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="code-quest-learned-heading"
+          class="project-stack-section"
+        >
+          <h2 id="code-quest-learned-heading" class="project-subheading">
+            Ce que j'ai appris
+          </h2>
+          <p>
+            Ce projet m'a permis d'explorer les différentes étapes du
+            développement d'une application complète, notamment la modélisation
+            d'une base de données, la conception d'une API REST,
+            l'authentification, la gestion réactive de l'état côté client et le
+            déploiement.
+          </p>
+          <p>
+            Il m'a également permis de mieux comprendre l'importance de séparer
+            la logique métier de la présentation, de considérer le back-end
+            comme la source de vérité de l'application et d'intégrer les enjeux
+            de sécurité et de maintenabilité dès la conception.
+          </p>
+        </section>
+
+        <section data-reveal
+          aria-labelledby="code-quest-explore-heading"
+          class="project-stack-section"
+        >
+          <h2 id="code-quest-explore-heading" class="project-subheading">
+            Explorer le projet
+          </h2>
+          <nav aria-label="Liens du projet Code Quest">
+            <ul>
+              <li>
+                <a
+                  href="https://guiiireg.dev/code-quest"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="external-link"
+                  >Accéder à l'application</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com/guiiireg/code-quest-playground"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="external-link"
+                  >Code source</a
+                >
+              </li>
+              <li>
+                <a href="#code-quest-architecture-heading" class="internal-link"
+                  >Architecture technique</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </section>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        <strong>Guireg NAEL</strong
+        ><span>Développement web &amp; automatisation · Nantes</span>
+      </p>
+      <a href="../../pages/contact.html"
+        >Construisons quelque chose ensemble
+        <span aria-hidden="true">↗</span></a
+      >
+    </footer>
+  </body>
+</html>

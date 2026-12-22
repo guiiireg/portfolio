@@ -3,380 +3,211 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projets — Guireg NAEL, Étudiant Développeur</title>
-    <link rel="stylesheet" href="../css/style.css" />
-    <script type="module" src="../js/main.js"></script>
-    <script src="../js/projects-filter.js" defer></script>
+    <title>Projets - Guireg NAEL</title>
+
+    <!-- Métadonnées pour le référencement naturel -->
+    <meta
+      name="description"
+      content="Découvrez les projets de développement informatique de Guireg NAEL, dont la plateforme éducative Code Quest."
+    />
+    <meta
+      name="keywords"
+      content="portfolio, développeur web, Guireg NAEL, développement full-stack, développement informatique, accessibilité web"
+    />
+    <meta name="author" content="Guireg NAEL" />
+
+    <!-- Métadonnées Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Projets - Guireg NAEL" />
+    <meta
+      property="og:description"
+      content="Découvrez les projets de développement informatique de Guireg NAEL, dont la plateforme éducative Code Quest."
+    />
+    <meta property="og:site_name" content="Portfolio de Guireg NAEL" />
+    <meta property="og:locale" content="fr_FR" />
+
+    <!-- Métadonnées pour les cartes Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Projets - Guireg NAEL" />
+    <meta
+      name="twitter:description"
+      content="Découvrez les projets de développement informatique de Guireg NAEL, dont la plateforme éducative Code Quest."
+    />
+
+    <!-- Métadonnées complémentaires -->
+    <meta name="theme-color" content="#235d46" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-TileColor" content="#235d46" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+    <!-- Icônes du site -->
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/main.css" />
+    <script type="module" blocking="render" src="../js/site.js"></script>
   </head>
   <body>
-    <a href="#main-content">Aller au contenu principal</a>
-
-    <div class="page-curtain" id="page-curtain" aria-hidden="true"></div>
-
-    <header class="site-header">
-      <a
-        href="../index.html"
-        class="header-logo"
-        aria-label="Accueil — Guireg NAEL"
-        >✱</a
-      >
-      <a href="./contact.html" class="btn-contact-pill">Me contacter</a>
-      <button
-        type="button"
-        class="btn-menu-toggle"
-        id="menu-toggle"
-        aria-expanded="false"
-        aria-controls="main-nav"
-        aria-label="Ouvrir le menu de navigation"
-      >
-        Menu
-      </button>
-    </header>
-
-    <div class="nav-drawer-backdrop" id="nav-backdrop" aria-hidden="true"></div>
-
-    <nav id="main-nav" class="nav-drawer" aria-label="Navigation principale">
-      <header class="nav-drawer-header">
-        <a href="./contact.html" class="btn-contact-pill">Me contacter</a>
-        <button
-          type="button"
-          class="btn-menu-close"
-          id="menu-close"
-          aria-label="Fermer le menu de navigation"
-        >
-          Fermer
-        </button>
-      </header>
-
-      <ul class="nav-links">
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="./projects.html" aria-current="page">Projets</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-      </ul>
-
-      <footer class="nav-drawer-footer">
-        <a href="mailto:guiregnael.pro@gmail.com" class="drawer-email"
-          >guiregnael.pro@gmail.com</a
-        >
-        <ul class="drawer-socials">
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+    <details class="site-sidebar">
+      <summary class="sidebar-toggle">
+        <span class="sidebar-open-label">Menu <span aria-hidden="true">☰</span></span>
+        <span class="sidebar-close-label">Fermer <span aria-hidden="true">×</span></span>
+      </summary>
+      <div class="sidebar-content">
+      <a class="brand" href="../index.html" aria-label="Guireg NAEL : accueil">
+        <span class="brand-mark" aria-hidden="true">gn.</span>
+        <span>Guireg NAEL</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../pages/about.html">À propos</a></li>
           <li>
-            <a href="https://www.linkedin.com/in/guireg-nael/" rel="external"
-              >LinkedIn</a
-            >
+            <a href="../pages/projects.html" aria-current="page">Projets</a>
           </li>
-          <li>
-            <a href="https://github.com/guiiireg" rel="external">GitHub</a>
-          </li>
+          <li><a href="../pages/experience.html">Expériences</a></li>
+          <li><a href="../pages/skills.html">Compétences</a></li>
+          <li><a href="../pages/contact.html">Contact</a></li>
         </ul>
-      </footer>
-    </nav>
-
-    <main id="main-content">
-      <header class="projects-page-header">
-        <h1>Projets</h1>
-        <p class="projects-page-intro">
-          Réalisations techniques illustrant la conception logicielle,
-          l'architecture système et l'intégration web.
+      </nav>
+        <p class="sidebar-note">
+          Nantes, France
+          <span>Applications web &amp; automatisation</span>
         </p>
-      </header>
-
-      <div class="projects-layout">
-        <aside class="projects-sidebar" aria-label="Filtres par catégorie">
-          <p class="filter-label">Filtrer par catégorie</p>
-          <ul class="filter-list" id="filter-list">
-            <li>
-              <button
-                type="button"
-                class="filter-btn filter-btn--active"
-                data-filter="all"
-                aria-pressed="true"
-              >
-                Tous les projets
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="filter-btn"
-                data-filter="full-stack"
-                aria-pressed="false"
-              >
-                Full-Stack
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="filter-btn"
-                data-filter="back-end"
-                aria-pressed="false"
-              >
-                Back-end
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="filter-btn"
-                data-filter="front-end"
-                aria-pressed="false"
-              >
-                Front-end
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="filter-btn"
-                data-filter="systeme"
-                aria-pressed="false"
-              >
-                Système
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="filter-btn"
-                data-filter="automatisation"
-                aria-pressed="false"
-              >
-                Automatisation
-              </button>
-            </li>
-          </ul>
-        </aside>
-
-        <section
-          class="projects-grid"
-          id="projects-grid"
-          aria-label="Liste des projets"
-          aria-live="polite"
-        >
-          <article
-            class="project-card"
-            aria-labelledby="card-codequest-title"
-            data-categories="full-stack back-end front-end"
-          >
-            <div class="project-card-visual">
-              <img
-                src="../assets/images/code-quest.png"
-                alt="Interface sombre de CodeQuest affichant un écran d'authentification intitulé Sanctuaire de Connexion"
-                class="project-card-img"
-                loading="lazy"
-              />
-              <div class="project-card-overlay" aria-hidden="true"></div>
-            </div>
-            <div class="project-card-body">
-              <h2 class="project-card-title" id="card-codequest-title">
-                CodeQuest
-              </h2>
-              <p class="project-card-desc">
-                Plateforme gamifiée d'apprentissage du code : progression par
-                mondes et quêtes, compilation et validation en temps réel depuis
-                le navigateur.
-              </p>
-              <ul class="project-card-tags" aria-label="Technologies">
-                <li>Java</li>
-                <li>Spring Boot</li>
-                <li>Angular</li>
-                <li>TypeScript</li>
-                <li>Docker</li>
-                <li>SQL</li>
-              </ul>
-              <footer class="project-card-footer">
-                <ul class="project-card-cats" aria-label="Catégories">
-                  <li>Full-Stack</li>
-                  <li>Back-end</li>
-                  <li>Front-end</li>
-                </ul>
-                <a
-                  href="https://github.com/guiiireg/code-quest"
-                  class="project-card-link"
-                  rel="external noopener noreferrer"
-                  aria-label="Voir CodeQuest sur GitHub"
-                  >GitHub</a
-                >
-              </footer>
-            </div>
-          </article>
-
-          <article
-            class="project-card"
-            aria-labelledby="card-ecommerce-title"
-            data-categories="full-stack back-end front-end"
-          >
-            <div class="project-card-visual">
-              <img
-                src="../assets/images/php-e-commerce.png"
-                alt="Page du catalogue produits de l'application PHP E-Commerce sur fond clair"
-                class="project-card-img"
-                loading="lazy"
-              />
-              <div class="project-card-overlay" aria-hidden="true"></div>
-            </div>
-            <div class="project-card-body">
-              <h2 class="project-card-title" id="card-ecommerce-title">
-                PHP E-Commerce
-              </h2>
-              <p class="project-card-desc">
-                Boutique en ligne complète sans framework : catalogue, panier,
-                authentification et back-office administrateur en PHP natif.
-              </p>
-              <ul class="project-card-tags" aria-label="Technologies">
-                <li>PHP</li>
-                <li>SQL</li>
-                <li>HTML5</li>
-                <li>CSS3</li>
-              </ul>
-              <footer class="project-card-footer">
-                <ul class="project-card-cats" aria-label="Catégories">
-                  <li>Full-Stack</li>
-                  <li>Back-end</li>
-                </ul>
-                <a
-                  href="https://github.com/guiiireg/php-e-commerce"
-                  class="project-card-link"
-                  rel="external noopener noreferrer"
-                  aria-label="Voir PHP E-Commerce sur GitHub"
-                  >GitHub</a
-                >
-              </footer>
-            </div>
-          </article>
-
-          <article
-            class="project-card"
-            aria-labelledby="card-pongsh-title"
-            data-categories="systeme"
-          >
-            <div class="project-card-visual project-card-visual--code">
-              <div class="project-card-code-bg" aria-hidden="true">
-                <span>malloc</span><span>printf</span><span>va_list</span>
-                <span>free</span><span>strlen</span><span>memcpy</span>
-                <span>write</span><span>atoi</span><span>strdup</span>
-              </div>
-              <div class="project-card-overlay" aria-hidden="true"></div>
-            </div>
-            <div class="project-card-body">
-              <h2 class="project-card-title" id="card-pongsh-title">Pongsh</h2>
-              <p class="project-card-desc">
-                Bibliothèque standard C recréée from scratch : gestion mémoire,
-                manipulation de chaînes et implémentation complète de my_printf,
-                validée par 35+ tests unitaires.
-              </p>
-              <ul class="project-card-tags" aria-label="Technologies">
-                <li>C</li>
-                <li>Makefile</li>
-                <li>Criterion</li>
-              </ul>
-              <footer class="project-card-footer">
-                <ul class="project-card-cats" aria-label="Catégories">
-                  <li>Système</li>
-                </ul>
-                <a
-                  href="https://github.com/guiiireg/pongsh"
-                  class="project-card-link"
-                  rel="external noopener noreferrer"
-                  aria-label="Voir Pongsh sur GitHub"
-                  >GitHub</a
-                >
-              </footer>
-            </div>
-          </article>
-
-          <article
-            class="project-card"
-            aria-labelledby="card-exon-title"
-            data-categories="automatisation back-end"
-          >
-            <div class="project-card-visual project-card-visual--code">
-              <div class="project-card-code-bg" aria-hidden="true">
-                <span>discord.py</span><span>Cog</span><span>async</span>
-                <span>GitHub CI</span><span>uv</span><span>event</span>
-                <span>command</span><span>pyproject</span><span>bot</span>
-              </div>
-              <div class="project-card-overlay" aria-hidden="true"></div>
-            </div>
-            <div class="project-card-body">
-              <h2 class="project-card-title" id="card-exon-title">Exon Bot</h2>
-              <p class="project-card-desc">
-                Bot Discord modulaire en Python : architecture en Cogs
-                indépendants, gestion des dépendances avec uv et pipeline CI
-                automatisé via GitHub Actions.
-              </p>
-              <ul class="project-card-tags" aria-label="Technologies">
-                <li>Python</li>
-                <li>Discord API</li>
-                <li>uv</li>
-                <li>GitHub Actions</li>
-              </ul>
-              <footer class="project-card-footer">
-                <ul class="project-card-cats" aria-label="Catégories">
-                  <li>Automatisation</li>
-                  <li>Back-end</li>
-                </ul>
-                <a
-                  href="https://github.com/guiiireg/exon-bot"
-                  class="project-card-link"
-                  rel="external noopener noreferrer"
-                  aria-label="Voir Exon Bot sur GitHub"
-                  >GitHub</a
-                >
-              </footer>
-            </div>
-          </article>
-
-          <article
-            class="project-card"
-            aria-labelledby="card-portfolio-title"
-            data-categories="front-end"
-          >
-            <div class="project-card-visual project-card-visual--dark">
-              <div class="project-card-brand-bg" aria-hidden="true">
-                GUIREG <span>✱</span> NAEL
-              </div>
-              <div class="project-card-overlay" aria-hidden="true"></div>
-            </div>
-            <div class="project-card-body">
-              <h2 class="project-card-title" id="card-portfolio-title">
-                Portfolio
-              </h2>
-              <p class="project-card-desc">
-                Site personnel présentant mon parcours, mes compétences et mes
-                réalisations techniques. Conçu en HTML5 sémantique, CSS3 et
-                JavaScript Vanilla avec une attention particulière portée à
-                l'accessibilité.
-              </p>
-              <ul class="project-card-tags" aria-label="Technologies">
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>JavaScript</li>
-              </ul>
-              <footer class="project-card-footer">
-                <ul class="project-card-cats" aria-label="Catégories">
-                  <li>Front-end</li>
-                </ul>
-                <a
-                  href="https://github.com/guiiireg/portfolio"
-                  class="project-card-link"
-                  rel="external noopener noreferrer"
-                  aria-label="Voir Portfolio sur GitHub"
-                  >GitHub</a
-                >
-              </footer>
-            </div>
-          </article>
-
-          <p class="projects-empty" id="projects-empty" hidden>
-            Aucun projet dans cette catégorie pour le moment.
-          </p>
-        </section>
       </div>
+    </details>
+
+    <main id="main-content" class="projects-page" tabindex="-1">
+      <section id="projects" aria-labelledby="projects-heading">
+        <header class="page-intro">
+          <div>
+            <p class="eyebrow">Réalisations / 03 projets</p>
+            <h1 id="projects-heading">Des idées,<br /><em>du code, des outils.</em></h1>
+            <p class="lead">Une plateforme pour apprendre, un bot pour interagir et une chaîne pour automatiser mes documents.</p>
+          </div>
+          <aside class="page-note" aria-label="Les projets en bref">
+            <p class="eyebrow">Mon atelier</p>
+            <p class="page-note-title">Apprendre.<br />Interagir.<br />Automatiser.</p>
+            <p>Trois besoins concrets, trois approches du développement.</p>
+          </aside>
+        </header>
+        <div class="project-grid">
+          <article class="project-card" data-reveal aria-labelledby="code-quest-heading">
+            <div class="project-preview" aria-hidden="true">
+              <img
+                src="../assets/images/projects/code-quest.webp"
+                alt=""
+                width="1672"
+                height="941"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <header>
+              <h2 id="code-quest-heading"><a href="projects/code-quest.html">Code Quest</a></h2>
+              <div class="project-tags">
+                <span>Développement full-stack</span>
+                <span>Technologies éducatives</span>
+                <span>Gamification</span>
+              </div>
+            </header>
+            <p>
+              Code Quest est une plateforme d'apprentissage gamifiée conçue pour
+              rendre le développement web plus motivant grâce à des exercices
+              interactifs et à un système de progression inspiré des jeux de
+              rôle (RPG).
+            </p>
+            <p>Angular 19, Java 21, Spring Boot 4.1 et PostgreSQL 16.</p>
+            <p>
+              <a href="projects/code-quest.html"
+                >Lire l'étude de cas de Code Quest</a
+              >
+            </p>
+          </article>
+
+          <article class="project-card" data-reveal aria-labelledby="exon-bot-heading">
+            <div class="project-preview" aria-hidden="true">
+              <img
+                src="../assets/images/projects/exon-bot.webp"
+                alt=""
+                width="1672"
+                height="941"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <header>
+              <h2 id="exon-bot-heading">
+                <a href="projects/exon-bot.html">Exon Bot</a>
+              </h2>
+
+              <div class="project-tags">
+                <span>Développement back-end</span>
+                <span>Automatisation</span>
+                <span>API Discord</span>
+              </div>
+            </header>
+
+            <p>
+              Un bot Discord développé avec Node.js et Discord.js, axé sur une
+              architecture modulaire, la maintenabilité du code et les tests
+              automatisés.
+            </p>
+
+            <p>JavaScript, Node.js, Discord.js.</p>
+
+            <p>
+              <a href="projects/exon-bot.html">
+                Lire l'étude de cas d'Exon Bot
+              </a>
+            </p>
+          </article>
+
+          <article class="project-card" data-reveal aria-labelledby="cv-generator-heading">
+            <div class="project-preview" aria-hidden="true">
+              <img
+                src="../assets/images/projects/cv-generator.webp"
+                alt=""
+                width="1672"
+                height="941"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <header>
+              <h2 id="cv-generator-heading">
+                <a href="projects/cv-generator.html">Resume as Code</a>
+              </h2>
+              <div class="project-tags">
+                <span>Automatisation</span>
+                <span>DevOps</span>
+                <span>CI/CD</span>
+              </div>
+            </header>
+            <p>
+              Un système automatisé de génération, de validation et de
+              distribution de CV adaptés à différentes spécialisations du
+              développement informatique.
+            </p>
+            <p>Typst, YAML, GNU Make, Bash, Docker et GitHub Actions.</p>
+            <p>
+              <a href="projects/cv-generator.html">
+                Lire l'étude de cas du générateur de CV
+              </a>
+            </p>
+          </article>
+        </div>
+      </section>
     </main>
 
-    <footer>
-      <p>&copy; 2026 Guireg NAEL. Tous droits réservés.</p>
+    <footer class="site-footer">
+      <p>
+        <strong>Guireg NAEL</strong
+        ><span>Développement web &amp; automatisation · Nantes</span>
+      </p>
+      <a href="../pages/contact.html"
+        >Construisons quelque chose ensemble
+        <span aria-hidden="true">↗</span></a
+      >
     </footer>
   </body>
 </html>
