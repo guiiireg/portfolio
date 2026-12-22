@@ -13,6 +13,7 @@ export default (files) => {
     return (
       !/^(?:dist|node_modules|coverage|\.vercel)\//.test(path) &&
       !path.startsWith(".husky/_/") &&
+      !path.startsWith("assets/diagrams/generated/") &&
       path !== "package-lock.json"
     );
   });
