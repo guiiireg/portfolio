@@ -4,7 +4,7 @@ export default {
     {
       rules: {
         "no-em-dash": ({ raw }) => [
-          !/\u2014|&mdash;|&#0*8212;|&#x0*2014;/i.test(raw),
+          !/\u2014|&(?:mdash|#0*8212|#x0*2014);/i.test(raw),
           "Use commas, colons or parentheses instead of em dashes.",
         ],
       },
