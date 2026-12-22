@@ -123,74 +123,15 @@ export function initSkillsCarousel(prefersReducedMotion) {
     startLoop();
   });
 
-  window.addEventListener("mouseup", () => {
-    if (!isDown) return;
-    isDown = false;
-    targetCursorScale = 1;
-    skillsTrack.classList.remove("is-dragging");
-    snapToNearestSlide();
-    startLoop();
-  });
+  
 
-  skillsTrack.addEventListener("click", (event) => {
-    if (hasDragged) {
-      event.preventDefault();
-      hasDragged = false;
-    }
-  });
+  
 
-  skillsTrack.addEventListener("keydown", (event) => {
-    if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
-    event.preventDefault();
-    const slideStep = getSlideStep();
-    if (slideStep <= 0) return;
+  
 
-    const direction = event.key === "ArrowRight" ? 1 : -1;
-    const nextIndex = clamp(
-      Math.round(targetScroll / slideStep) + direction,
-      0,
-      slides.length - 1,
-    );
-    targetScroll = clamp(nextIndex * slideStep, 0, getMaxScroll());
-    startLoop();
-  });
+  
 
-  window.addEventListener(
-    "resize",
-    () => {
-      snapToNearestSlide();
-      startLoop();
-    },
-    { passive: true },
-  );
+  
 
-  if (dragCursor && !prefersReducedMotion) {
-    skillsTrack.addEventListener("mouseenter", (event) => {
-      cursorVisible = true;
-      cursorX = event.clientX;
-      cursorY = event.clientY;
-      targetCursorX = event.clientX;
-      targetCursorY = event.clientY;
-      targetCursorScale = 1;
-      dragCursor.classList.add("is-visible");
-      startLoop();
-    });
-
-    skillsTrack.addEventListener("mouseleave", () => {
-      cursorVisible = false;
-      targetCursorScale = 0.8;
-      dragCursor.classList.remove("is-visible");
-    });
-  }
-
-  window.addEventListener("pageshow", (event) => {
-    if (!event.persisted) return;
-    isDown = false;
-    hasDragged = false;
-    cursorVisible = false;
-    skillsTrack.classList.remove("is-dragging");
-    if (dragCursor) {
-      dragCursor.classList.remove("is-visible");
-    }
-  });
+  
 }
