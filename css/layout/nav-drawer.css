@@ -106,12 +106,12 @@ body.nav-open .nav-drawer {
   transform: translateX(8px);
 }
 
-.nav-links a[aria-current='page'] {
+.nav-links a[aria-current="page"] {
   color: var(--color-text-light);
 }
 
-.nav-links a[aria-current='page']::after {
-  content: '✱';
+.nav-links a[aria-current="page"]::after {
+  content: "✱";
   color: var(--color-accent-cyan);
   font-size: 0.65em;
   line-height: 1;

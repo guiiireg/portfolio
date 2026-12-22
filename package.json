@@ -14,5 +14,8 @@
   },
   "homepage": "https://github.com/guiiireg/portfolio#readme",
   "author": "Guireg NAEL",
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "vite": "^8.4.5"
+  }
 }

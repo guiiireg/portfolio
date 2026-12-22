@@ -10,7 +10,9 @@
   background: var(--color-background);
   cursor: pointer;
   list-style: none;
-  transition: border-color var(--duration-fast), background var(--duration-fast);
+  transition:
+    border-color var(--duration-fast),
+    background var(--duration-fast);
 }
 .info-bubble > summary::-webkit-details-marker {
   display: none;
@@ -70,8 +72,14 @@
   font-size: var(--text-sm);
 }
 @keyframes info-bubble-in {
-  from { opacity: 0; transform: translateY(4px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 @media (min-width: 80rem) {
   .info-bubble-content {

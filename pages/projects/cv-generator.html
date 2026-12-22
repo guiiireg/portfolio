@@ -50,40 +50,44 @@
     <a class="skip-link" href="#main-content">Aller au contenu</a>
     <details class="site-sidebar">
       <summary class="sidebar-toggle">
-        <span class="sidebar-open-label">Menu <span aria-hidden="true">☰</span></span>
-        <span class="sidebar-close-label">Fermer <span aria-hidden="true">×</span></span>
+        <span class="sidebar-open-label"
+          >Menu <span aria-hidden="true">☰</span></span
+        >
+        <span class="sidebar-close-label"
+          >Fermer <span aria-hidden="true">×</span></span
+        >
       </summary>
       <div class="sidebar-content">
-      <a
-        class="brand"
-        href="../../index.html"
-        aria-label="Guireg NAEL : accueil"
-      >
-        <span class="brand-mark" aria-hidden="true">gn.</span>
-        <span>Guireg NAEL</span>
-      </a>
-      <nav class="site-nav" aria-label="Navigation principale">
-        <ul>
-          <li>
-            <a href="../../index.html">Accueil</a>
-          </li>
-          <li>
-            <a href="../about.html">À propos</a>
-          </li>
-          <li>
-            <a href="../projects.html">Projets</a>
-          </li>
-          <li>
-            <a href="../experience.html">Expériences</a>
-          </li>
-          <li>
-            <a href="../skills.html">Compétences</a>
-          </li>
-          <li>
-            <a href="../contact.html">Contact</a>
-          </li>
-        </ul>
-      </nav>
+        <a
+          class="brand"
+          href="../../index.html"
+          aria-label="Guireg NAEL : accueil"
+        >
+          <span class="brand-mark" aria-hidden="true">gn.</span>
+          <span>Guireg NAEL</span>
+        </a>
+        <nav class="site-nav" aria-label="Navigation principale">
+          <ul>
+            <li>
+              <a href="../../index.html">Accueil</a>
+            </li>
+            <li>
+              <a href="../about.html">À propos</a>
+            </li>
+            <li>
+              <a href="../projects.html">Projets</a>
+            </li>
+            <li>
+              <a href="../experience.html">Expériences</a>
+            </li>
+            <li>
+              <a href="../skills.html">Compétences</a>
+            </li>
+            <li>
+              <a href="../contact.html">Contact</a>
+            </li>
+          </ul>
+        </nav>
         <p class="sidebar-note">
           Nantes, France
           <span>Applications web &amp; automatisation</span>
@@ -110,12 +114,15 @@
           <div>
             <p class="eyebrow">Étude de cas / 03</p>
             <h1 id="cv-generator-heading">Resume as Code</h1>
-            <p class="lead">Générer, valider et publier plusieurs versions de mon CV à partir de données structurées.</p>
-          <div class="project-tags">
-            <span>Automatisation</span>
-            <span>DevOps</span>
-            <span>CI/CD</span>
-          </div>
+            <p class="lead">
+              Générer, valider et publier plusieurs versions de mon CV à partir
+              de données structurées.
+            </p>
+            <div class="project-tags">
+              <span>Automatisation</span>
+              <span>DevOps</span>
+              <span>CI/CD</span>
+            </div>
           </div>
           <img
             class="project-cover"
@@ -131,451 +138,503 @@
           <nav class="section-nav" aria-label="Sommaire de l'étude de cas">
             <p>Dans cette étude</p>
             <ul role="list">
-              <li><a href="#cv-generator-overview"><span aria-hidden="true">01</span>Présentation</a></li>
-              <li><a href="#cv-generator-solution"><span aria-hidden="true">02</span>Solution</a></li>
-              <li><a href="#cv-generator-stack-heading"><span aria-hidden="true">03</span>Technologies</a></li>
-              <li><a href="#cv-generator-architecture-heading"><span aria-hidden="true">04</span>Architecture</a></li>
-              <li><a href="#cv-generator-challenges-heading"><span aria-hidden="true">05</span>Défis</a></li>
-              <li><a href="#cv-generator-results-heading"><span aria-hidden="true">06</span>Résultats</a></li>
-              <li><a href="#cv-generator-learned-heading"><span aria-hidden="true">07</span>Bilan</a></li>
+              <li>
+                <a href="#cv-generator-overview"
+                  ><span aria-hidden="true">01</span>Présentation</a
+                >
+              </li>
+              <li>
+                <a href="#cv-generator-solution"
+                  ><span aria-hidden="true">02</span>Solution</a
+                >
+              </li>
+              <li>
+                <a href="#cv-generator-stack-heading"
+                  ><span aria-hidden="true">03</span>Technologies</a
+                >
+              </li>
+              <li>
+                <a href="#cv-generator-architecture-heading"
+                  ><span aria-hidden="true">04</span>Architecture</a
+                >
+              </li>
+              <li>
+                <a href="#cv-generator-challenges-heading"
+                  ><span aria-hidden="true">05</span>Défis</a
+                >
+              </li>
+              <li>
+                <a href="#cv-generator-results-heading"
+                  ><span aria-hidden="true">06</span>Résultats</a
+                >
+              </li>
+              <li>
+                <a href="#cv-generator-learned-heading"
+                  ><span aria-hidden="true">07</span>Bilan</a
+                >
+              </li>
             </ul>
           </nav>
           <div class="content-body case-body">
-        <section data-reveal aria-labelledby="cv-generator-overview">
-          <h2 id="cv-generator-overview" class="project-subheading">
-            Présentation du projet
-          </h2>
-          <p>
-            Resume as Code est un projet permettant de générer automatiquement
-            plusieurs variantes de mon CV à partir d'une source de données
-            unique au format YAML.
-          </p>
-          <p>
-            Le projet applique les pratiques du développement logiciel à la
-            gestion d'un CV, notamment le contrôle de version, l'automatisation,
-            les tests et l'intégration continue.
-          </p>
-          <p>
-            Chaque variante adapte le titre, le profil, les compétences, les
-            projets et les certifications selon le domaine de développement
-            informatique ciblé.
-          </p>
-        </section>
-        <section data-reveal aria-labelledby="cv-generator-problem">
-          <h2 id="cv-generator-problem" class="project-subheading">
-            La problématique
-          </h2>
-          <p>
-            La recherche d'un stage ou d'une alternance nécessite régulièrement
-            d'adapter son CV aux compétences recherchées dans différentes offres
-            d'emploi.
-          </p>
-          <p>
-            La gestion manuelle de plusieurs versions entraîne une duplication
-            des informations et augmente le risque d'incohérences entre les
-            documents.
-          </p>
-          <p>
-            L'objectif du projet est de centraliser les données, d'automatiser
-            la génération des documents et de vérifier leur conformité avant
-            leur publication.
-          </p>
-        </section>
-        <section data-reveal
-          aria-labelledby="cv-generator-solution"
-          class="project-solution-section"
-        >
-          <h2 id="cv-generator-solution" class="project-subheading">
-            La solution
-          </h2>
-          <p>
-            J'ai développé un système reposant sur une séparation entre les
-            données du CV, son modèle de présentation, sa génération et sa
-            distribution.
-          </p>
-          <ul>
-            <li>Centralisation des données dans un fichier YAML</li>
-            <li>Génération des documents PDF avec Typst</li>
-            <li>Sélection dynamique des compétences et des projets</li>
-            <li>Automatisation des opérations avec GNU Make</li>
-            <li>Génération de versions publiques et privées</li>
-            <li>Validation automatisée des documents PDF</li>
-            <li>Publication des CV via GitHub Releases</li>
-            <li>Distribution des documents avec Docker et Nginx</li>
-          </ul>
-          <h3>Variantes disponibles</h3>
-          <ul>
-            <li>Développement full-stack</li>
-            <li>Développement back-end</li>
-            <li>Développement front-end</li>
-            <li>Développement Java</li>
-            <li>Développement PHP</li>
-            <li>Programmation système</li>
-          </ul>
-        </section>
-        <section data-reveal
-          aria-labelledby="cv-generator-stack-heading"
-          class="project-stack-section"
-        >
-          <h2 id="cv-generator-stack-heading" class="project-subheading">
-            Environnement technique
-          </h2>
-          <dl>
-            <dt>Génération de documents</dt>
-            <dd>Typst, modèle acorn-resume</dd>
-            <dt>Gestion des données</dt>
-            <dd>YAML, yq</dd>
-            <dt>Automatisation</dt>
-            <dd>GNU Make, Bash</dd>
-            <dt>Intégration et déploiement continus</dt>
-            <dd>GitHub Actions</dd>
-            <dt>Conteneurisation</dt>
-            <dd>Docker, Docker Compose, Docker Buildx</dd>
-            <dt>Serveur web</dt>
-            <dd>Nginx, Alpine Linux</dd>
-            <dt>Validation des documents</dt>
-            <dd>Poppler, pdftotext, pdfinfo, SHA-256</dd>
-            <dt>Sécurité</dt>
-            <dd>Trivy, SBOM, attestations de provenance</dd>
-            <dt>Distribution</dt>
-            <dd>GitHub Releases, GitHub Container Registry</dd>
-          </dl>
-        </section>
-        <section data-reveal
-          aria-labelledby="cv-generator-architecture-heading"
-          class="project-stack-section"
-        >
-          <h2 id="cv-generator-architecture-heading" class="project-subheading">
-            Architecture logicielle
-          </h2>
-          <p>
-            Le projet repose sur une architecture séparant le contenu du CV, sa
-            présentation, son processus de génération et son infrastructure de
-            distribution.
-          </p>
-          <dl>
-            <dt>src/</dt>
-            <dd>
-              Données YAML, modèle Typst et configuration des informations
-              propres aux versions privées.
-            </dd>
-            <dt>scripts/</dt>
-            <dd>
-              Scripts de validation des PDF, récupération des variantes et tests
-              de distribution HTTP.
-            </dd>
-            <dt>deploy/</dt>
-            <dd>
-              Configuration Docker, Docker Compose et serveur Nginx pour la
-              distribution des documents.
-            </dd>
-            <dt>.github/workflows/</dt>
-            <dd>
-              Pipelines d'intégration continue, de validation et de publication
-              des versions.
-            </dd>
-            <dt>Makefile</dt>
-            <dd>
-              Point d'entrée centralisant les opérations de génération, de
-              validation et de déploiement.
-            </dd>
-            <dt>dist/</dt>
-            <dd>
-              Répertoire contenant les documents PDF générés et le contexte de
-              construction de l'image Docker.
-            </dd>
-          </dl>
-          <p>
-            Le modèle Typst sélectionne les informations pertinentes selon la
-            variante demandée. Les compétences, les projets et les
-            certifications sont filtrés à partir des catégories définies dans
-            les données YAML.
-          </p>
-        </section>
-        <section data-reveal
-          aria-labelledby="cv-generator-challenges-heading"
-          class="project-stack-section"
-        >
-          <h2 id="cv-generator-challenges-heading" class="project-subheading">
-            Défis techniques
-          </h2>
-          <div class="challenge-item">
-            <h3>Génération de variantes à partir d'une source unique</h3>
-            <p>
-              Le modèle Typst utilise un système de catégories permettant de
-              sélectionner les informations pertinentes selon la spécialisation
-              ciblée.
-            </p>
-            <p>
-              Cette approche évite de maintenir manuellement plusieurs documents
-              indépendants et limite la duplication des données.
-            </p>
-          </div>
-          <div class="challenge-item">
-            <h3>Reproductibilité des documents</h3>
-            <p>
-              La reproductibilité permet de vérifier que deux générations
-              effectuées à partir des mêmes sources produisent des fichiers
-              identiques.
-            </p>
-            <p>
-              Le projet utilise la variable SOURCE_DATE_EPOCH et compare les
-              empreintes SHA-256 des documents après plusieurs compilations
-              successives.
-            </p>
-          </div>
-          <div class="challenge-item">
-            <h3>Distribution sur plusieurs architectures</h3>
-            <p>
-              Les images Docker sont construites pour les architectures amd64 et
-              arm64 grâce à Docker Buildx.
-            </p>
-            <p>
-              Cette approche permet de distribuer les documents sur plusieurs
-              types de machines sans modifier le système de publication.
-            </p>
-          </div>
-          <div class="challenge-item">
-            <h3>Automatisation des versions</h3>
-            <p>
-              La création d'un tag Git de version déclenche un pipeline GitHub
-              Actions chargé de valider les documents, de publier les images
-              Docker et de créer une version GitHub contenant les CV publics.
-            </p>
-          </div>
-        </section>
-        <section data-reveal
-          aria-labelledby="cv-generator-security-heading"
-          class="project-stack-section"
-        >
-          <h2 id="cv-generator-security-heading" class="project-subheading">
-            Sécurité et confidentialité
-          </h2>
-          <div class="challenge-item">
-            <h3>Séparation des données publiques et privées</h3>
-            <p>
-              Les informations privées sont conservées dans un fichier de
-              configuration local distinct des données publiques.
-            </p>
-            <p>
-              Le modèle Typst charge ces informations uniquement lorsqu'une
-              version privée du CV est explicitement demandée.
-            </p>
-          </div>
-          <div class="challenge-item">
-            <h3>Protection des documents publiés</h3>
-            <p>
-              Les scripts de validation vérifient notamment l'absence de numéro
-              de téléphone dans les versions publiques.
-            </p>
-            <p>
-              Le contexte de construction Docker contient uniquement les
-              documents publics validés et la configuration du serveur Nginx.
-            </p>
-          </div>
-          <div class="challenge-item">
-            <h3>Analyse des vulnérabilités</h3>
-            <p>
-              Trivy analyse les images Docker pendant l'intégration continue
-              afin de détecter les vulnérabilités connues.
-            </p>
-            <p>
-              Les vulnérabilités de gravité élevée ou critique détectées par
-              cette analyse bloquent le pipeline.
-            </p>
-          </div>
-          <div class="challenge-item">
-            <h3>Traçabilité des images Docker</h3>
-            <p>
-              La publication des images inclut une nomenclature des composants
-              logiciels, appelée SBOM, ainsi que des informations et
-              attestations de provenance.
-            </p>
-            <p>
-              Ces mécanismes permettent de mieux identifier les composants
-              distribués et leur origine.
-            </p>
-          </div>
-        </section>
-        <section data-reveal
-          aria-labelledby="cv-generator-testing-heading"
-          class="project-stack-section"
-        >
-          <h2 id="cv-generator-testing-heading" class="project-subheading">
-            Tests et validation
-          </h2>
-          <p>
-            Plusieurs mécanismes de validation automatisée sont intégrés au
-            projet afin de vérifier les documents générés et leur distribution.
-          </p>
-          <h3>Validation des documents PDF</h3>
-          <ul>
-            <li>Vérification du nombre de pages</li>
-            <li>Vérification de la présence de texte extractible</li>
-            <li>Contrôle de la présence des sections obligatoires</li>
-            <li>Détection des textes temporaires ou incomplets</li>
-            <li>
-              Contrôle de la présence ou de l'absence du numéro de téléphone
-            </li>
-          </ul>
-          <h3>Tests de reproductibilité</h3>
-          <p>
-            Les documents sont générés plusieurs fois et leurs empreintes
-            SHA-256 sont comparées afin de vérifier leur reproductibilité.
-          </p>
-          <pre>
+            <section data-reveal aria-labelledby="cv-generator-overview">
+              <h2 id="cv-generator-overview" class="project-subheading">
+                Présentation du projet
+              </h2>
+              <p>
+                Resume as Code est un projet permettant de générer
+                automatiquement plusieurs variantes de mon CV à partir d'une
+                source de données unique au format YAML.
+              </p>
+              <p>
+                Le projet applique les pratiques du développement logiciel à la
+                gestion d'un CV, notamment le contrôle de version,
+                l'automatisation, les tests et l'intégration continue.
+              </p>
+              <p>
+                Chaque variante adapte le titre, le profil, les compétences, les
+                projets et les certifications selon le domaine de développement
+                informatique ciblé.
+              </p>
+            </section>
+            <section data-reveal aria-labelledby="cv-generator-problem">
+              <h2 id="cv-generator-problem" class="project-subheading">
+                La problématique
+              </h2>
+              <p>
+                La recherche d'un stage ou d'une alternance nécessite
+                régulièrement d'adapter son CV aux compétences recherchées dans
+                différentes offres d'emploi.
+              </p>
+              <p>
+                La gestion manuelle de plusieurs versions entraîne une
+                duplication des informations et augmente le risque
+                d'incohérences entre les documents.
+              </p>
+              <p>
+                L'objectif du projet est de centraliser les données,
+                d'automatiser la génération des documents et de vérifier leur
+                conformité avant leur publication.
+              </p>
+            </section>
+            <section
+              data-reveal
+              aria-labelledby="cv-generator-solution"
+              class="project-solution-section"
+            >
+              <h2 id="cv-generator-solution" class="project-subheading">
+                La solution
+              </h2>
+              <p>
+                J'ai développé un système reposant sur une séparation entre les
+                données du CV, son modèle de présentation, sa génération et sa
+                distribution.
+              </p>
+              <ul>
+                <li>Centralisation des données dans un fichier YAML</li>
+                <li>Génération des documents PDF avec Typst</li>
+                <li>Sélection dynamique des compétences et des projets</li>
+                <li>Automatisation des opérations avec GNU Make</li>
+                <li>Génération de versions publiques et privées</li>
+                <li>Validation automatisée des documents PDF</li>
+                <li>Publication des CV via GitHub Releases</li>
+                <li>Distribution des documents avec Docker et Nginx</li>
+              </ul>
+              <h3>Variantes disponibles</h3>
+              <ul>
+                <li>Développement full-stack</li>
+                <li>Développement back-end</li>
+                <li>Développement front-end</li>
+                <li>Développement Java</li>
+                <li>Développement PHP</li>
+                <li>Programmation système</li>
+              </ul>
+            </section>
+            <section
+              data-reveal
+              aria-labelledby="cv-generator-stack-heading"
+              class="project-stack-section"
+            >
+              <h2 id="cv-generator-stack-heading" class="project-subheading">
+                Environnement technique
+              </h2>
+              <dl>
+                <dt>Génération de documents</dt>
+                <dd>Typst, modèle acorn-resume</dd>
+                <dt>Gestion des données</dt>
+                <dd>YAML, yq</dd>
+                <dt>Automatisation</dt>
+                <dd>GNU Make, Bash</dd>
+                <dt>Intégration et déploiement continus</dt>
+                <dd>GitHub Actions</dd>
+                <dt>Conteneurisation</dt>
+                <dd>Docker, Docker Compose, Docker Buildx</dd>
+                <dt>Serveur web</dt>
+                <dd>Nginx, Alpine Linux</dd>
+                <dt>Validation des documents</dt>
+                <dd>Poppler, pdftotext, pdfinfo, SHA-256</dd>
+                <dt>Sécurité</dt>
+                <dd>Trivy, SBOM, attestations de provenance</dd>
+                <dt>Distribution</dt>
+                <dd>GitHub Releases, GitHub Container Registry</dd>
+              </dl>
+            </section>
+            <section
+              data-reveal
+              aria-labelledby="cv-generator-architecture-heading"
+              class="project-stack-section"
+            >
+              <h2
+                id="cv-generator-architecture-heading"
+                class="project-subheading"
+              >
+                Architecture logicielle
+              </h2>
+              <p>
+                Le projet repose sur une architecture séparant le contenu du CV,
+                sa présentation, son processus de génération et son
+                infrastructure de distribution.
+              </p>
+              <dl>
+                <dt>src/</dt>
+                <dd>
+                  Données YAML, modèle Typst et configuration des informations
+                  propres aux versions privées.
+                </dd>
+                <dt>scripts/</dt>
+                <dd>
+                  Scripts de validation des PDF, récupération des variantes et
+                  tests de distribution HTTP.
+                </dd>
+                <dt>deploy/</dt>
+                <dd>
+                  Configuration Docker, Docker Compose et serveur Nginx pour la
+                  distribution des documents.
+                </dd>
+                <dt>.github/workflows/</dt>
+                <dd>
+                  Pipelines d'intégration continue, de validation et de
+                  publication des versions.
+                </dd>
+                <dt>Makefile</dt>
+                <dd>
+                  Point d'entrée centralisant les opérations de génération, de
+                  validation et de déploiement.
+                </dd>
+                <dt>dist/</dt>
+                <dd>
+                  Répertoire contenant les documents PDF générés et le contexte
+                  de construction de l'image Docker.
+                </dd>
+              </dl>
+              <p>
+                Le modèle Typst sélectionne les informations pertinentes selon
+                la variante demandée. Les compétences, les projets et les
+                certifications sont filtrés à partir des catégories définies
+                dans les données YAML.
+              </p>
+            </section>
+            <section
+              data-reveal
+              aria-labelledby="cv-generator-challenges-heading"
+              class="project-stack-section"
+            >
+              <h2
+                id="cv-generator-challenges-heading"
+                class="project-subheading"
+              >
+                Défis techniques
+              </h2>
+              <div class="challenge-item">
+                <h3>Génération de variantes à partir d'une source unique</h3>
+                <p>
+                  Le modèle Typst utilise un système de catégories permettant de
+                  sélectionner les informations pertinentes selon la
+                  spécialisation ciblée.
+                </p>
+                <p>
+                  Cette approche évite de maintenir manuellement plusieurs
+                  documents indépendants et limite la duplication des données.
+                </p>
+              </div>
+              <div class="challenge-item">
+                <h3>Reproductibilité des documents</h3>
+                <p>
+                  La reproductibilité permet de vérifier que deux générations
+                  effectuées à partir des mêmes sources produisent des fichiers
+                  identiques.
+                </p>
+                <p>
+                  Le projet utilise la variable SOURCE_DATE_EPOCH et compare les
+                  empreintes SHA-256 des documents après plusieurs compilations
+                  successives.
+                </p>
+              </div>
+              <div class="challenge-item">
+                <h3>Distribution sur plusieurs architectures</h3>
+                <p>
+                  Les images Docker sont construites pour les architectures
+                  amd64 et arm64 grâce à Docker Buildx.
+                </p>
+                <p>
+                  Cette approche permet de distribuer les documents sur
+                  plusieurs types de machines sans modifier le système de
+                  publication.
+                </p>
+              </div>
+              <div class="challenge-item">
+                <h3>Automatisation des versions</h3>
+                <p>
+                  La création d'un tag Git de version déclenche un pipeline
+                  GitHub Actions chargé de valider les documents, de publier les
+                  images Docker et de créer une version GitHub contenant les CV
+                  publics.
+                </p>
+              </div>
+            </section>
+            <section
+              data-reveal
+              aria-labelledby="cv-generator-security-heading"
+              class="project-stack-section"
+            >
+              <h2 id="cv-generator-security-heading" class="project-subheading">
+                Sécurité et confidentialité
+              </h2>
+              <div class="challenge-item">
+                <h3>Séparation des données publiques et privées</h3>
+                <p>
+                  Les informations privées sont conservées dans un fichier de
+                  configuration local distinct des données publiques.
+                </p>
+                <p>
+                  Le modèle Typst charge ces informations uniquement lorsqu'une
+                  version privée du CV est explicitement demandée.
+                </p>
+              </div>
+              <div class="challenge-item">
+                <h3>Protection des documents publiés</h3>
+                <p>
+                  Les scripts de validation vérifient notamment l'absence de
+                  numéro de téléphone dans les versions publiques.
+                </p>
+                <p>
+                  Le contexte de construction Docker contient uniquement les
+                  documents publics validés et la configuration du serveur
+                  Nginx.
+                </p>
+              </div>
+              <div class="challenge-item">
+                <h3>Analyse des vulnérabilités</h3>
+                <p>
+                  Trivy analyse les images Docker pendant l'intégration continue
+                  afin de détecter les vulnérabilités connues.
+                </p>
+                <p>
+                  Les vulnérabilités de gravité élevée ou critique détectées par
+                  cette analyse bloquent le pipeline.
+                </p>
+              </div>
+              <div class="challenge-item">
+                <h3>Traçabilité des images Docker</h3>
+                <p>
+                  La publication des images inclut une nomenclature des
+                  composants logiciels, appelée SBOM, ainsi que des informations
+                  et attestations de provenance.
+                </p>
+                <p>
+                  Ces mécanismes permettent de mieux identifier les composants
+                  distribués et leur origine.
+                </p>
+              </div>
+            </section>
+            <section
+              data-reveal
+              aria-labelledby="cv-generator-testing-heading"
+              class="project-stack-section"
+            >
+              <h2 id="cv-generator-testing-heading" class="project-subheading">
+                Tests et validation
+              </h2>
+              <p>
+                Plusieurs mécanismes de validation automatisée sont intégrés au
+                projet afin de vérifier les documents générés et leur
+                distribution.
+              </p>
+              <h3>Validation des documents PDF</h3>
+              <ul>
+                <li>Vérification du nombre de pages</li>
+                <li>Vérification de la présence de texte extractible</li>
+                <li>Contrôle de la présence des sections obligatoires</li>
+                <li>Détection des textes temporaires ou incomplets</li>
+                <li>
+                  Contrôle de la présence ou de l'absence du numéro de téléphone
+                </li>
+              </ul>
+              <h3>Tests de reproductibilité</h3>
+              <p>
+                Les documents sont générés plusieurs fois et leurs empreintes
+                SHA-256 sont comparées afin de vérifier leur reproductibilité.
+              </p>
+              <pre>
             <code>make check-reproducible</code>
           </pre>
-          <h3>Tests de distribution HTTP</h3>
-          <ul>
-            <li>Vérification de la disponibilité du serveur</li>
-            <li>Contrôle de la redirection vers le CV par défaut</li>
-            <li>Vérification du téléchargement des CV publics</li>
-            <li>Contrôle du type MIME des documents PDF</li>
-            <li>Vérification de l'inaccessibilité des documents privés</li>
-            <li>Validation des PDF téléchargés depuis le serveur</li>
-          </ul>
-          <pre>
+              <h3>Tests de distribution HTTP</h3>
+              <ul>
+                <li>Vérification de la disponibilité du serveur</li>
+                <li>Contrôle de la redirection vers le CV par défaut</li>
+                <li>Vérification du téléchargement des CV publics</li>
+                <li>Contrôle du type MIME des documents PDF</li>
+                <li>Vérification de l'inaccessibilité des documents privés</li>
+                <li>Validation des PDF téléchargés depuis le serveur</li>
+              </ul>
+              <pre>
             <code>make smoke</code>
           </pre>
-          <p>
-            Ces vérifications sont intégrées aux pipelines GitHub Actions afin
-            de détecter les régressions avant la publication de nouvelles
-            versions.
-          </p>
-        </section>
-        <section data-reveal
-          aria-labelledby="cv-generator-results-heading"
-          class="project-stack-section"
-        >
-          <h2 id="cv-generator-results-heading" class="project-subheading">
-            Résultats et livrables
-          </h2>
-          <ul>
-            <li>Une source de données YAML centralisée</li>
-            <li>Un modèle de CV Typst paramétrable</li>
-            <li>6 variantes de CV disponibles</li>
-            <li>2 modes de génération : public et privé</li>
-            <li>2 architectures Docker ciblées : amd64 et arm64</li>
-            <li>Des pipelines d'intégration et de publication automatisés</li>
-            <li>Un système de vérification de la reproductibilité</li>
-            <li>Une distribution des PDF via GitHub Releases et Nginx</li>
-          </ul>
-          <h3>Explorer les livrables</h3>
-          <nav aria-label="Liens du générateur de CV">
-            <ul>
-              <li>
-                <a
-                  href="https://github.com/guiiireg/CV"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="external-link"
-                  >Code source et documentation</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://github.com/guiiireg/CV/releases/latest"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="external-link"
-                  >Télécharger les derniers CV</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://github.com/guiiireg/CV/pkgs/container/cv"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="external-link"
-                  >Images Docker</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://github.com/guiiireg/CV/actions"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="external-link"
-                  >Pipelines d'intégration continue</a
-                >
-              </li>
-            </ul>
-          </nav>
-        </section>
-        <section data-reveal
-          aria-labelledby="cv-generator-tradeoffs-heading"
-          class="project-stack-section"
-        >
-          <h2 id="cv-generator-tradeoffs-heading" class="project-subheading">
-            Choix techniques et limites
-          </h2>
-          <p>
-            L'utilisation de Typst et de YAML permet de séparer le contenu des
-            documents de leur présentation tout en conservant un format de
-            données lisible et facilement modifiable.
-          </p>
-          <p>
-            La génération repose cependant sur un environnement comprenant
-            plusieurs dépendances, notamment Typst, GNU Make, Bash, yq et
-            Poppler.
-          </p>
-          <p>
-            Les vérifications automatisées permettent de contrôler plusieurs
-            critères favorisant la compatibilité des CV avec les logiciels de
-            recrutement. Elles ne garantissent toutefois pas leur interprétation
-            correcte par tous les systèmes ATS.
-          </p>
-          <p>
-            Les données des différentes variantes doivent également être
-            maintenues manuellement afin de garantir leur exactitude et leur
-            pertinence.
-          </p>
-          <h3>Améliorations futures</h3>
-          <ul>
-            <li>Validation de la structure des données YAML</li>
-            <li>Ajout de versions multilingues</li>
-            <li>Prise en charge de plusieurs modèles de CV</li>
-            <li>Amélioration des vérifications de compatibilité ATS</li>
-            <li>Tests de non-régression visuelle des documents PDF</li>
-            <li>
-              Développement d'une interface de configuration des variantes
-            </li>
-          </ul>
-        </section>
-        <section data-reveal
-          aria-labelledby="cv-generator-learned-heading"
-          class="project-stack-section"
-        >
-          <h2 id="cv-generator-learned-heading" class="project-subheading">
-            Ce que j'ai appris
-          </h2>
-          <p>
-            Ce projet m'a permis d'appliquer les pratiques du développement
-            logiciel à un besoin personnel concret, en automatisant la gestion
-            et la distribution de mes CV.
-          </p>
-          <p>
-            J'ai approfondi mes compétences en automatisation avec Bash et GNU
-            Make, en manipulation de données YAML et en génération de documents
-            avec Typst.
-          </p>
-          <p>
-            La mise en place des pipelines GitHub Actions m'a permis de mieux
-            comprendre les différentes étapes de l'intégration continue, de la
-            validation des livrables et de leur publication.
-          </p>
-          <p>
-            J'ai également développé mes compétences en conteneurisation, en
-            distribution d'images multi-architectures et en analyse des
-            vulnérabilités.
-          </p>
-          <p>
-            Enfin, ce projet m'a sensibilisé à l'importance de la
-            reproductibilité, de la confidentialité des données et de la
-            traçabilité des livrables logiciels.
-          </p>
-        </section>
+              <p>
+                Ces vérifications sont intégrées aux pipelines GitHub Actions
+                afin de détecter les régressions avant la publication de
+                nouvelles versions.
+              </p>
+            </section>
+            <section
+              data-reveal
+              aria-labelledby="cv-generator-results-heading"
+              class="project-stack-section"
+            >
+              <h2 id="cv-generator-results-heading" class="project-subheading">
+                Résultats et livrables
+              </h2>
+              <ul>
+                <li>Une source de données YAML centralisée</li>
+                <li>Un modèle de CV Typst paramétrable</li>
+                <li>6 variantes de CV disponibles</li>
+                <li>2 modes de génération : public et privé</li>
+                <li>2 architectures Docker ciblées : amd64 et arm64</li>
+                <li>
+                  Des pipelines d'intégration et de publication automatisés
+                </li>
+                <li>Un système de vérification de la reproductibilité</li>
+                <li>Une distribution des PDF via GitHub Releases et Nginx</li>
+              </ul>
+              <h3>Explorer les livrables</h3>
+              <nav aria-label="Liens du générateur de CV">
+                <ul>
+                  <li>
+                    <a
+                      href="https://github.com/guiiireg/CV"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="external-link"
+                      >Code source et documentation</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="https://github.com/guiiireg/CV/releases/latest"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="external-link"
+                      >Télécharger les derniers CV</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="https://github.com/guiiireg/CV/pkgs/container/cv"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="external-link"
+                      >Images Docker</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="https://github.com/guiiireg/CV/actions"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="external-link"
+                      >Pipelines d'intégration continue</a
+                    >
+                  </li>
+                </ul>
+              </nav>
+            </section>
+            <section
+              data-reveal
+              aria-labelledby="cv-generator-tradeoffs-heading"
+              class="project-stack-section"
+            >
+              <h2
+                id="cv-generator-tradeoffs-heading"
+                class="project-subheading"
+              >
+                Choix techniques et limites
+              </h2>
+              <p>
+                L'utilisation de Typst et de YAML permet de séparer le contenu
+                des documents de leur présentation tout en conservant un format
+                de données lisible et facilement modifiable.
+              </p>
+              <p>
+                La génération repose cependant sur un environnement comprenant
+                plusieurs dépendances, notamment Typst, GNU Make, Bash, yq et
+                Poppler.
+              </p>
+              <p>
+                Les vérifications automatisées permettent de contrôler plusieurs
+                critères favorisant la compatibilité des CV avec les logiciels
+                de recrutement. Elles ne garantissent toutefois pas leur
+                interprétation correcte par tous les systèmes ATS.
+              </p>
+              <p>
+                Les données des différentes variantes doivent également être
+                maintenues manuellement afin de garantir leur exactitude et leur
+                pertinence.
+              </p>
+              <h3>Améliorations futures</h3>
+              <ul>
+                <li>Validation de la structure des données YAML</li>
+                <li>Ajout de versions multilingues</li>
+                <li>Prise en charge de plusieurs modèles de CV</li>
+                <li>Amélioration des vérifications de compatibilité ATS</li>
+                <li>Tests de non-régression visuelle des documents PDF</li>
+                <li>
+                  Développement d'une interface de configuration des variantes
+                </li>
+              </ul>
+            </section>
+            <section
+              data-reveal
+              aria-labelledby="cv-generator-learned-heading"
+              class="project-stack-section"
+            >
+              <h2 id="cv-generator-learned-heading" class="project-subheading">
+                Ce que j'ai appris
+              </h2>
+              <p>
+                Ce projet m'a permis d'appliquer les pratiques du développement
+                logiciel à un besoin personnel concret, en automatisant la
+                gestion et la distribution de mes CV.
+              </p>
+              <p>
+                J'ai approfondi mes compétences en automatisation avec Bash et
+                GNU Make, en manipulation de données YAML et en génération de
+                documents avec Typst.
+              </p>
+              <p>
+                La mise en place des pipelines GitHub Actions m'a permis de
+                mieux comprendre les différentes étapes de l'intégration
+                continue, de la validation des livrables et de leur publication.
+              </p>
+              <p>
+                J'ai également développé mes compétences en conteneurisation, en
+                distribution d'images multi-architectures et en analyse des
+                vulnérabilités.
+              </p>
+              <p>
+                Enfin, ce projet m'a sensibilisé à l'importance de la
+                reproductibilité, de la confidentialité des données et de la
+                traçabilité des livrables logiciels.
+              </p>
+            </section>
           </div>
         </div>
       </article>

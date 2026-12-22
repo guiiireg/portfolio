@@ -288,7 +288,7 @@
 }
 
 .project-card-cats li + li::before {
-  content: ' · ';
+  content: " · ";
   color: var(--color-border);
 }
 
@@ -305,7 +305,7 @@
 }
 
 .project-card-link::after {
-  content: '↗';
+  content: "↗";
 }
 
 .project-card-link:hover {

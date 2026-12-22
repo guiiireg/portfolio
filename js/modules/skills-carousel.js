@@ -1,12 +1,12 @@
 const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
 
 export function initSkillsCarousel(prefersReducedMotion) {
-  const skillsTrack = document.getElementById('skills-track');
-  const dragCursor = document.getElementById('drag-cursor');
+  const skillsTrack = document.getElementById("skills-track");
+  const dragCursor = document.getElementById("drag-cursor");
 
   if (!skillsTrack) return;
 
-  const slides = Array.from(skillsTrack.querySelectorAll('.skill-slide'));
+  const slides = Array.from(skillsTrack.querySelectorAll(".skill-slide"));
   let isDown = false;
   let hasDragged = false;
   let startX = 0;
@@ -84,7 +84,7 @@ export function initSkillsCarousel(prefersReducedMotion) {
     }
   };
 
-  skillsTrack.addEventListener('mousedown', (event) => {
+  skillsTrack.addEventListener("mousedown", (event) => {
     if (event.button !== 0) return;
     isDown = true;
     hasDragged = false;
@@ -95,11 +95,11 @@ export function initSkillsCarousel(prefersReducedMotion) {
     targetScroll = currentScroll;
     startScroll = currentScroll;
     targetCursorScale = 0.88;
-    skillsTrack.classList.add('is-dragging');
+    skillsTrack.classList.add("is-dragging");
     startLoop();
   });
 
-  window.addEventListener('mousemove', (event) => {
+  window.addEventListener("mousemove", (event) => {
     if (dragCursor && !prefersReducedMotion) {
       targetCursorX = event.clientX;
       targetCursorY = event.clientY;
@@ -123,29 +123,29 @@ export function initSkillsCarousel(prefersReducedMotion) {
     startLoop();
   });
 
-  window.addEventListener('mouseup', () => {
+  window.addEventListener("mouseup", () => {
     if (!isDown) return;
     isDown = false;
     targetCursorScale = 1;
-    skillsTrack.classList.remove('is-dragging');
+    skillsTrack.classList.remove("is-dragging");
     snapToNearestSlide();
     startLoop();
   });
 
-  skillsTrack.addEventListener('click', (event) => {
+  skillsTrack.addEventListener("click", (event) => {
     if (hasDragged) {
       event.preventDefault();
       hasDragged = false;
     }
   });
 
-  skillsTrack.addEventListener('keydown', (event) => {
-    if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+  skillsTrack.addEventListener("keydown", (event) => {
+    if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
     event.preventDefault();
     const slideStep = getSlideStep();
     if (slideStep <= 0) return;
 
-    const direction = event.key === 'ArrowRight' ? 1 : -1;
+    const direction = event.key === "ArrowRight" ? 1 : -1;
     const nextIndex = clamp(
       Math.round(targetScroll / slideStep) + direction,
       0,
@@ -156,7 +156,7 @@ export function initSkillsCarousel(prefersReducedMotion) {
   });
 
   window.addEventListener(
-    'resize',
+    "resize",
     () => {
       snapToNearestSlide();
       startLoop();
@@ -165,32 +165,32 @@ export function initSkillsCarousel(prefersReducedMotion) {
   );
 
   if (dragCursor && !prefersReducedMotion) {
-    skillsTrack.addEventListener('mouseenter', (event) => {
+    skillsTrack.addEventListener("mouseenter", (event) => {
       cursorVisible = true;
       cursorX = event.clientX;
       cursorY = event.clientY;
       targetCursorX = event.clientX;
       targetCursorY = event.clientY;
       targetCursorScale = 1;
-      dragCursor.classList.add('is-visible');
+      dragCursor.classList.add("is-visible");
       startLoop();
     });
 
-    skillsTrack.addEventListener('mouseleave', () => {
+    skillsTrack.addEventListener("mouseleave", () => {
       cursorVisible = false;
       targetCursorScale = 0.8;
-      dragCursor.classList.remove('is-visible');
+      dragCursor.classList.remove("is-visible");
     });
   }
 
-  window.addEventListener('pageshow', (event) => {
+  window.addEventListener("pageshow", (event) => {
     if (!event.persisted) return;
     isDown = false;
     hasDragged = false;
     cursorVisible = false;
-    skillsTrack.classList.remove('is-dragging');
+    skillsTrack.classList.remove("is-dragging");
     if (dragCursor) {
-      dragCursor.classList.remove('is-visible');
+      dragCursor.classList.remove("is-visible");
     }
   });
 }

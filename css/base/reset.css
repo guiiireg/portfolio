@@ -19,7 +19,7 @@ body {
   overflow-x: clip;
 }
 
-a[href='#main-content'] {
+a[href="#main-content"] {
   position: absolute;
   top: -9999px;
   left: 1rem;
@@ -32,6 +32,6 @@ a[href='#main-content'] {
   border-radius: 0 0 var(--border-radius) var(--border-radius);
 }
 
-a[href='#main-content']:focus {
+a[href="#main-content"]:focus {
   top: 0;
 }

@@ -57,7 +57,6 @@
     grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
     gap: var(--space-8);
   }
-
 }
 
 html:has(.home-page) {
@@ -67,7 +66,10 @@ html:has(.home-page) {
   scroll-margin-block-start: var(--space-6);
 }
 .home-page .project-card {
-  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
 }
 @media (hover: hover) {
   .home-page .project-card:hover {
