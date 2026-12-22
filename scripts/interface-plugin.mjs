@@ -1,4 +1,5 @@
 import { renderIcons } from "./interface/icons.mjs";
+import { responsiveImages } from "./interface/images.mjs";
 import { highlightCode } from "./interface/syntax.mjs";
 
 export function interfacePlugin() {
@@ -7,7 +8,7 @@ export function interfacePlugin() {
     transformIndexHtml: {
       order: "pre",
       async handler(html) {
-        return highlightCode(await renderIcons(html));
+        return highlightCode(await renderIcons(await responsiveImages(html)));
       },
     },
   };
