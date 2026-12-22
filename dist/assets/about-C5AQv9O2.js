@@ -1,0 +1,1 @@
+import{n as e,t}from"./site-BeT03Py3.js";t(`.section-nav`),e(`.about-page [data-reveal]`);
