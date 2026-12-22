@@ -39,6 +39,12 @@ Exon Bot et Resume as Code illustrent les responsabilités décrites dans leurs 
 `public/diagrams/`. Mermaid effectue ce rendu sous Node.js, sans navigateur.
 Les SVG contiennent un titre et une description accessibles. Chaque étude de cas
 présente un aperçu et un lien vers le SVG complet dans un nouvel onglet.
+Avec JavaScript, ce lien ouvre un lecteur dans la page à 100 % de la taille
+du SVG. Les boutons permettent de zoomer de 10 % à 300 %, de revenir à
+100 % ou d'afficher la vue d'ensemble. Le déplacement utilise le glisser
+à la souris, le défilement tactile ou les flèches du clavier. Dans la zone
+du diagramme, les touches +, - et 0 commandent le zoom. Échap ferme le lecteur
+et le focus revient au lien d'origine. Le lien SVG reste disponible sans JavaScript.
 Les descriptions textuelles de l'architecture restent disponibles dans les pages.
 Les pages sources utilisent le chemin physique relatif vers `public/diagrams/`.
 Le plugin Vite le convertit en `/diagrams/` pour le développement et le build.

@@ -44,6 +44,7 @@ function createViewer() {
     image.removeAttribute("src");
   });
   window.addEventListener("pagehide", () => {
+    document.documentElement.classList.remove("diagram-viewer-open");
     if (dialog.open) dialog.close();
   });
   return (link) => {
@@ -67,6 +68,11 @@ export function initDiagramViewers() {
   if (!HTMLDialogElement.prototype.showModal) return;
   let open;
   document.querySelectorAll(".architecture-diagram > a").forEach((link) => {
+    link.setAttribute("aria-haspopup", "dialog");
+    link.setAttribute(
+      "aria-label",
+      "Ouvrir le diagramme avec les commandes de zoom",
+    );
     link.addEventListener("click", (event) => {
       if (
         event.defaultPrevented ||

@@ -78,7 +78,7 @@
 }
 
 @media print {
-  .diagram-viewer {
+  .diagram-viewer[open] {
     display: none;
   }
 }
