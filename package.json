@@ -2,7 +2,11 @@
   "name": "portfolio",
   "version": "1.0.0",
   "description": "Portfolio professionnel de Guireg NAEL",
-  "scripts": {},
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/guiiireg/portfolio.git"
