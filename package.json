@@ -1,0 +1,18 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio professionnel de Guireg NAEL",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guiiireg/portfolio.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/guiiireg/portfolio/issues"
+  },
+  "homepage": "https://github.com/guiiireg/portfolio#readme",
+  "author": "Guireg NAEL",
+  "private": true
+}
