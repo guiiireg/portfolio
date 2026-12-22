@@ -1,13 +1,15 @@
 @media print {
   :root {
-    --color-background: #ffffff;
-    --color-text: #000000;
-    --color-muted: #333333;
-    --color-primary: #000000;
+    --color-background: #fff;
+    --color-text: #000;
+    --color-muted: #333;
+    --color-primary: #000;
   }
+
   body {
     font-size: 11pt;
   }
+
   .site-header,
   .site-footer,
   .skip-link,
@@ -15,33 +17,39 @@
   .breadcrumb {
     display: none;
   }
+
   main {
     inline-size: 100%;
     padding: 0;
   }
+
   .project-grid,
   .skills-grid,
   .hero,
   .contact-layout {
     display: block;
   }
+
   .project-card,
   .skill-category,
   .experience-card {
     margin-block-end: var(--space-5);
     box-shadow: none;
   }
+
   h1,
   h2,
   h3 {
     break-after: avoid;
   }
+
   a {
     color: inherit;
   }
+
   pre {
-    white-space: pre-wrap;
     color: var(--color-text);
+    white-space: pre-wrap;
     background: var(--color-background);
   }
 }

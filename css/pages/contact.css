@@ -2,16 +2,20 @@
   color: var(--color-inverse);
   background: var(--color-primary);
 }
+
 .contact-page .contact-details h2,
 .contact-page .contact-details a {
   color: inherit;
 }
+
 .contact-details ul {
   margin-block-start: var(--space-5);
 }
+
 .contact-details li + li {
   margin-block-start: 0;
 }
+
 .contact-page .contact-details a {
   display: flex;
   align-items: center;
@@ -19,28 +23,34 @@
   padding-block: var(--space-3);
   border-block-end: 1px solid rgb(255 255 255 / 28%);
 }
+
 .contact-page .contact-details :focus-visible {
   outline-color: var(--transition-honey);
 }
+
 .contact-page .copy-contact {
   margin-block-start: var(--space-5);
-  border-color: var(--color-inverse);
   color: var(--color-inverse);
   background: transparent;
+  border-color: var(--color-inverse);
 }
+
 .contact-page .copy-contact:hover {
   color: var(--color-primary);
   background: var(--color-inverse);
 }
+
 .copy-status {
   min-block-size: 2.75rem;
   margin-block-start: var(--space-3);
   font-size: var(--text-sm);
 }
+
 .contact-page .contact-form {
   background: var(--color-surface);
 }
-@media (min-width: 80rem) {
+
+@media (width >= 80rem) {
   .contact-page .contact-layout {
     grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr);
   }

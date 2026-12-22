@@ -1,78 +1,94 @@
 .about-intro {
   display: grid;
-  align-items: start;
   gap: var(--space-7);
+  align-items: start;
 }
+
 .about-intro h1 {
   max-inline-size: 19ch;
   font-size: clamp(2.5rem, 3.8vw, 4rem);
 }
+
 .about-intro h1 em {
-  color: var(--color-primary);
   font-style: normal;
+  color: var(--color-primary);
 }
+
 .about-profile {
   padding: var(--space-6);
-  border-radius: var(--radius-lg);
   color: var(--color-inverse);
   background: var(--color-primary);
+  border-radius: var(--radius-lg);
 }
+
 .about-profile h2 {
-  color: inherit;
   font-size: var(--text-xl);
+  color: inherit;
 }
+
 .about-monogram {
   display: grid;
   place-items: center;
   inline-size: 4rem;
   block-size: 4rem;
   margin-block-end: var(--space-5);
-  border: 1px solid currentColor;
-  border-radius: 50%;
   font-family: var(--font-mono);
   font-size: var(--text-2xl);
   letter-spacing: -0.07em;
+  border: 1px solid currentcolor;
+  border-radius: 50%;
 }
+
 .about-profile-facts > div {
   padding-block: var(--space-4);
   border-block-start: 1px solid rgb(255 255 255 / 28%);
 }
+
 .about-profile-facts dt {
   margin: 0;
   font-size: var(--text-xs);
-  letter-spacing: 0.06em;
   text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
+
 .about-profile-facts dd {
-  color: inherit;
   font-size: var(--text-sm);
+  color: inherit;
 }
+
 .about-layout {
   display: grid;
   gap: var(--space-7);
   margin-block-start: var(--section-space);
 }
+
 .about-content {
   min-inline-size: 0;
 }
+
 .about-content > section + section {
   margin-block-start: var(--section-space);
 }
+
 .about-content > section {
   scroll-margin-block-start: var(--space-6);
 }
+
 .about-content h2 {
   font-size: var(--text-2xl);
   scroll-margin-block-start: var(--space-6);
 }
+
 html:has(.about-page) {
   scroll-behavior: smooth;
 }
-@media (min-width: 80rem) {
+
+@media (width >= 80rem) {
   .about-intro {
     grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
     gap: var(--space-8);
   }
+
   .about-layout {
     grid-template-columns: 10rem minmax(0, 1fr);
     align-items: start;

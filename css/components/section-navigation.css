@@ -1,14 +1,16 @@
 .section-nav {
   min-inline-size: 0;
 }
+
 .section-nav > p {
   margin-block-end: var(--space-4);
-  color: var(--color-muted);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  letter-spacing: 0.08em;
+  color: var(--color-muted);
   text-transform: uppercase;
+  letter-spacing: 0.08em;
 }
+
 .section-nav ul {
   display: flex;
   flex-wrap: wrap;
@@ -16,41 +18,48 @@
   padding: 0;
   list-style: none;
 }
+
 .section-nav li + li {
   margin: 0;
 }
+
 .section-nav a {
   display: flex;
-  align-items: baseline;
   gap: var(--space-3);
+  align-items: baseline;
   min-block-size: 2.75rem;
   padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  text-decoration: none;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
-  color: var(--color-muted);
-  font-size: var(--text-sm);
-  text-decoration: none;
 }
+
 .section-nav a span {
-  color: var(--color-accent);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
+  color: var(--color-accent);
 }
+
 .section-nav a:hover,
 .section-nav a[aria-current="location"] {
-  border-color: var(--color-control-border);
   color: var(--color-primary);
   background: var(--color-primary-soft);
+  border-color: var(--color-control-border);
 }
-@media (min-width: 80rem) {
+
+@media (width >= 80rem) {
   .section-nav {
     position: sticky;
     inset-block-start: var(--space-6);
   }
+
   .section-nav ul {
     display: grid;
   }
 }
+
 @media print {
   .section-nav {
     display: none;

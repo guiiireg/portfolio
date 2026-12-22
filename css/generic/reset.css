@@ -4,6 +4,7 @@
 *::after {
   box-sizing: border-box;
 }
+
 body,
 h1,
 h2,
@@ -16,31 +17,37 @@ dl,
 dd {
   margin: 0;
 }
+
 ul,
 ol {
   margin-block: 0;
 }
+
 img,
 svg,
 video {
   display: block;
   max-inline-size: 100%;
 }
+
 img,
 video {
   block-size: auto;
 }
+
 button,
 input,
 textarea,
 select {
   font: inherit;
 }
+
 button,
 input,
 textarea {
   max-inline-size: 100%;
 }
+
 [hidden] {
   display: none;
 }

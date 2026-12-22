@@ -1,38 +1,45 @@
 .experience-card {
   position: relative;
-  margin-block-start: var(--space-7);
   padding: var(--space-5);
+  margin-block-start: var(--space-7);
+  background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-inline-start: 3px solid var(--color-primary);
   border-radius: 0 var(--radius-md) var(--radius-md) 0;
-  background: var(--color-surface);
 }
+
 .experience-card h2 {
   font-size: var(--text-xl);
 }
+
 .experience-meta {
   margin-block-end: var(--space-5);
-  color: var(--color-muted);
   font-family: var(--font-mono);
   font-size: var(--text-sm);
+  color: var(--color-muted);
 }
+
 .experience-meta p + p {
   margin-block-start: var(--space-1);
 }
+
 .experience-card section {
   margin-block-start: var(--space-5);
 }
+
 .experience-card h3 {
   font-family: var(--font-body);
   font-size: var(--text-base);
   line-height: 1.5;
 }
+
 .experience-summary {
-  margin-block-start: var(--space-7);
   padding-block-start: var(--space-6);
+  margin-block-start: var(--space-7);
   border-block-start: 1px solid var(--color-border);
 }
-@media (min-width: 44rem) {
+
+@media (width >= 44rem) {
   .experience-card {
     padding: var(--space-6);
   }
