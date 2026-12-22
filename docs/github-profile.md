@@ -21,19 +21,21 @@ statistiques des trois projets sélectionnés et leur historique sur GitHub.
 
 ## Chargement et repli
 
-- `js/components/github-api.js` interroge directement les endpoints publics
-  `GET /repos/guiiireg/{repo}` et `GET /repos/guiiireg/{repo}/languages`.
-- Les requêtes démarrent lorsque le bloc approche de la zone visible.
-- Les résultats sont conservés dans `sessionStorage` pendant quinze minutes.
-- L'horodatage affiché correspond à la plus ancienne consultation utilisée.
-- Chaque requête expire après huit secondes. Aucun jeton ni cookie n'est envoyé.
-- Une limite API, une erreur réseau ou un stockage indisponible conserve les liens.
-- Les résultats reçus restent visibles même si un autre dépôt ne répond pas.
-  La synthèse des langages attend les trois réponses pour garder le même périmètre.
+- L'instantané quotidien `assets/data/github.json` alimente le bloc au chargement.
+- GitHub Actions le renouvelle à 08:00, heure de Paris, avec les derniers commits,
+  les langages, les étoiles, les forks et le dernier push des trois dépôts.
+- Les cartes contiennent un lien vers le dernier commit collecté.
+- Jusqu'à 36 heures après la collecte, aucun appel GitHub visiteur n'est nécessaire.
+- Au-delà, `js/components/github-api.js` utilise les endpoints publics des dépôts
+  et de leurs langages lorsque le bloc approche de la zone visible.
+- Ces réponses de secours restent dans `sessionStorage` pendant quinze minutes.
+- Chaque requête visiteur expire après huit secondes, sans jeton ni cookie.
+- Une erreur réseau conserve le dernier instantané et sa date de mise à jour.
 - Sans JavaScript, les liens vers le profil et les dépôts sont utilisables.
 
-Le chargement est limité à six requêtes par consultation sans cache, sans
-interrogation périodique en arrière-plan. Le build ne dépend pas du réseau GitHub.
+Le repli direct est limité à six requêtes sans cache, sans interrogation périodique.
+Le build ne dépend pas du réseau GitHub. La collecte quotidienne et la publication
+sont décrites dans [ci-cd.md](ci-cd.md).
 Les messages d'état utilisent une zone accessible `role="status"`.
 Les noms de langages et les statistiques sont insérés comme texte, sans HTML externe.
 

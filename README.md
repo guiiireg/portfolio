@@ -97,6 +97,19 @@ Les choix, les chemins et les mesures de poids sont décrits dans
 
 L'accueil relie mon profil GitHub documenté et affiche les statistiques publiques
 de Code Quest, Exon Bot et Resume as Code : étoiles, forks, dernier push et
-répartition des langages. Les données se chargent à l'affichage du bloc et sont
-conservées quinze minutes dans l'onglet. Les liens restent disponibles en cas
-d'erreur API ou sans JavaScript. Voir [docs/github-profile.md](docs/github-profile.md).
+répartition des langages. Un instantané versionné est renouvelé chaque jour à
+08:00, heure de Paris, par GitHub Actions. Il inclut aussi le dernier commit.
+Le navigateur utilise ce fichier, avec un repli vers l'API si la collecte date de
+plus de 36 heures. Voir [docs/github-profile.md](docs/github-profile.md).
+
+## CI/CD
+
+Le workflow valide chaque push et pull request avec Commitlint et `npm run check`.
+La tâche quotidienne collecte les données GitHub, valide le build et publie les
+fichiers mis à jour avec des commits de moins de 100 lignes modifiées.
+`npm run github:refresh` lance la collecte localement ; `npm run check:github`
+valide l'instantané enregistré.
+
+Le déploiement Vercel peut être demandé avec le secret Actions `VERCEL_DEPLOY_HOOK`.
+La planification démarre après intégration du workflow dans `main`.
+Voir [docs/ci-cd.md](docs/ci-cd.md) pour l'activation et les paramètres.
