@@ -1,5 +1,5 @@
 /* Point d'entrée unique. L'ordre des couches définit la cascade. */
-@layer settings, reset, base, layout, components, pages, utilities;
+@layer settings, reset, base, layout, components, pages, utilities, motion;
 
 @import url("settings/variables.css") layer(settings);
 @import url("generic/reset.css") layer(reset);
@@ -31,3 +31,4 @@
 @import url("pages/project.css") layer(pages);
 @import url("utilities/print.css") layer(utilities);
 @import url("utilities/page-transitions.css") layer(utilities);
+@import url("utilities/reduced-motion.css") layer(motion);

@@ -25,16 +25,6 @@ main:focus {
   transform: translateY(0);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    transition: none !important;
-    animation: none !important;
-  }
-}
-
 @media (forced-colors: active) {
   .button,
   .project-card,
