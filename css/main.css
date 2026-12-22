@@ -15,6 +15,7 @@
 @import url("components/cards.css") layer(components);
 @import url("components/badges.css") layer(components);
 @import url("components/technical-content.css") layer(components);
+@import url("components/diagram-viewer.css") layer(components);
 @import url("components/forms.css") layer(components);
 @import url("components/skills.css") layer(components);
 @import url("components/experience.css") layer(components);
