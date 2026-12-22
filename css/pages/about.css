@@ -66,12 +66,12 @@
   min-inline-size: 0;
 }
 
-.about-content > section + section {
-  margin-block-start: var(--section-space);
-}
-
 .about-content > section {
   scroll-margin-block-start: var(--space-6);
+}
+
+.about-content > section + section {
+  margin-block-start: var(--section-space);
 }
 
 .about-content h2 {

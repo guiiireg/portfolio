@@ -28,10 +28,6 @@
   transform: rotate(30deg);
 }
 
-.site-header > .btn-contact-pill {
-  margin-left: auto;
-}
-
 .btn-contact-pill {
   display: inline-flex;
   gap: 0.45rem;
@@ -46,6 +42,10 @@
   transition:
     background-color 0.2s ease,
     transform 0.2s ease;
+}
+
+.site-header > .btn-contact-pill {
+  margin-left: auto;
 }
 
 .btn-contact-pill::before {

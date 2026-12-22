@@ -255,6 +255,14 @@
     color 0.18s ease;
 }
 
+.project-card-cats li {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: var(--color-steel);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
 .project-card:hover .project-card-tags li {
   color: var(--color-navy);
   border-color: var(--color-steel);
@@ -277,14 +285,6 @@
   padding: 0;
   margin: 0;
   list-style: none;
-}
-
-.project-card-cats li {
-  font-size: 0.6875rem;
-  font-weight: 700;
-  color: var(--color-steel);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
 }
 
 .project-card-cats li + li::before {

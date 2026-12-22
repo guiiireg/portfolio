@@ -100,6 +100,13 @@ body.nav-open .nav-drawer {
     transform 0.2s ease;
 }
 
+.drawer-socials a {
+  font-weight: 500;
+  color: var(--color-text-subtle);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
 .nav-links a:is(:hover, :focus) {
   color: var(--color-accent-cyan);
   transform: translateX(8px);
@@ -143,13 +150,6 @@ body.nav-open .nav-drawer {
   padding: 0;
   margin: 0;
   list-style: none;
-}
-
-.drawer-socials a {
-  font-weight: 500;
-  color: var(--color-text-subtle);
-  text-decoration: none;
-  transition: color 0.2s ease;
 }
 
 .drawer-socials a:is(:hover, :focus) {
