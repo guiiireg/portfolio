@@ -15,7 +15,7 @@
     "lint:html": "html-validate index.html \"pages/**/*.html\"",
     "lint": "npm run lint:js && npm run lint:css && npm run lint:html",
     "lint:fix": "npm run lint:js:fix && npm run lint:css:fix",
-    "check": "npm run format:check && npm run lint && npm run build && npm run check:diagrams",
+    "check": "npm run format:check && npm run lint && npm run build && npm run check:diagrams && npm run check:github",
     "prepare": "husky",
     "lint:staged": "lint-staged",
     "lint:commit": "commitlint",
@@ -23,7 +23,9 @@
     "assets:diagrams": "node scripts/generate-diagrams.mjs",
     "assets:images": "node scripts/optimize-images.mjs",
     "assets:generate": "npm run assets:diagrams && npm run assets:images",
-    "check:diagrams": "node scripts/check-diagrams.mjs"
+    "check:diagrams": "node scripts/check-diagrams.mjs",
+    "github:refresh": "node scripts/update-github.mjs",
+    "check:github": "node scripts/check-github-snapshot.mjs"
   },
   "repository": {
     "type": "git",

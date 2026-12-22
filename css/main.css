@@ -14,6 +14,7 @@
 @import url("components/buttons.css") layer(components);
 @import url("components/cards.css") layer(components);
 @import url("components/badges.css") layer(components);
+@import url("components/github-profile.css") layer(components);
 @import url("components/technical-content.css") layer(components);
 @import url("components/diagram-viewer.css") layer(components);
 @import url("components/forms.css") layer(components);

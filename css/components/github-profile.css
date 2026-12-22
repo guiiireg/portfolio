@@ -1,0 +1,62 @@
+.github-profile {
+  padding: clamp(1rem, 3vw, 2rem);
+  background: var(--color-surface-soft);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.github-repositories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: var(--space-4);
+  margin-block: var(--space-6);
+}
+
+.github-repository,
+.github-languages {
+  min-inline-size: 0;
+  padding: var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.github-repository h3 {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  overflow-wrap: anywhere;
+}
+
+.github-repository p,
+.github-languages > p,
+.github-status {
+  margin-block-start: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+.github-languages ul {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0;
+  margin-block-start: var(--space-4);
+  list-style: none;
+}
+
+.github-languages li {
+  display: grid;
+  grid-template-columns: minmax(0, 7rem) minmax(0, 1fr) 4rem;
+  gap: var(--space-3);
+  align-items: center;
+  font-size: var(--text-sm);
+}
+
+.github-languages li > :last-child {
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}
+
+.github-languages meter {
+  inline-size: 100%;
+  accent-color: var(--color-primary);
+}
