@@ -3,7 +3,7 @@
 La page d'accueil contient une section dédiée au profil
 [guiiireg](https://github.com/guiiireg), dont le README présente les projets,
 les technologies et les moyens de contact. Le profil donne également accès
-à l'historique des contributions et aux dépôts épinglés sur GitHub.
+à l'historique des contributions et aux autres dépôts publics.
 
 ## Données affichées
 
@@ -16,8 +16,8 @@ n'est déduite des événements publics ou remplacée par une valeur fictive.
 Le panneau des langages agrège les octets retournés par l'API pour ces trois
 dépôts uniquement. Il présente les cinq langages principaux et regroupe les
 suivants sous « Autres ». Cette mesure décrit la répartition du code.
-Les contributions, séries d'activité et dépôts épinglés se consultent via
-le lien direct vers le profil, sans estimation locale de ces indicateurs.
+Le bloc retient l'option du lien vers un profil documenté, complétée par les
+statistiques des trois projets sélectionnés et leur historique sur GitHub.
 
 ## Chargement et repli
 
