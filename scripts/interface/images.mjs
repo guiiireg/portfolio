@@ -18,7 +18,7 @@ export function responsiveImages(html) {
     const path = `${directory}generated/${project}`;
     const sizes = attrs.class?.includes("project-cover")
       ? "(min-width: 80rem) 40vw, (min-width: 64rem) 65vw, 100vw"
-      : "(min-width: 64rem) 28vw, (min-width: 42rem) 46vw, 100vw";
+      : "(min-width: 80rem) 28vw, (min-width: 64rem) 36vw, (min-width: 44rem) 46vw, 100vw";
     const srcset = (format) =>
       widths.map((width) => `${path}-${width}.${format} ${width}w`).join(", ");
     const imageAttrs = {

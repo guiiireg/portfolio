@@ -79,7 +79,8 @@
   align-items: center;
 }
 
-.case-intro > div {
+.case-intro > div,
+.case-intro > picture {
   min-inline-size: 0;
 }
 
