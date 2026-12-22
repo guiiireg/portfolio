@@ -43,18 +43,18 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <!-- Icônes du site -->
     <link rel="icon" type="image/svg+xml" href="/assets/favicon-Cyu67Vcq.svg" />
-    <script type="module" crossorigin src="/assets/site-BeT03Py3.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/site-C5q7KIK-.css">
+    <script type="module" crossorigin src="/assets/site-BCg5Y0rF.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/site-DBSuVQJq.css">
   </head>
   <body>
     <a class="skip-link" href="#main-content">Aller au contenu</a>
     <details class="site-sidebar">
       <summary class="sidebar-toggle">
         <span class="sidebar-open-label"
-          >Menu <span aria-hidden="true">☰</span></span
+          >Menu <span aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></span></span
         >
         <span class="sidebar-close-label"
-          >Fermer <span aria-hidden="true">×</span></span
+          >Fermer <span aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span></span
         >
       </summary>
       <div class="sidebar-content">
@@ -124,15 +124,7 @@
               <span>CI/CD</span>
             </div>
           </div>
-          <img
-            class="project-cover"
-            src="/assets/cv-generator-DfNaP8_I.webp"
-            alt="Illustration de Resume as Code : une chaîne automatisée transforme du code en documents de CV."
-            width="1672"
-            height="941"
-            decoding="async"
-            fetchpriority="high"
-          />
+          <picture><source type="image/avif" srcset="/assets/cv-generator-480-B1wSwDsV.avif 480w, /assets/cv-generator-960-Bf3lBpNu.avif 960w, /assets/cv-generator-1440-X8jbefM0.avif 1440w" sizes="(min-width: 80rem) 40vw, (min-width: 64rem) 65vw, 100vw"><img class="project-cover" src="/assets/cv-generator-960-B1COvD7W.webp" alt="Illustration de Resume as Code : une chaîne automatisée transforme du code en documents de CV." width="960" height="540" decoding="async" fetchpriority="high" srcset="/assets/cv-generator-480-DGrWFeG4.webp 480w, /assets/cv-generator-960-B1COvD7W.webp 960w, /assets/cv-generator-1440-CUwEKckw.webp 1440w" sizes="(min-width: 80rem) 40vw, (min-width: 64rem) 65vw, 100vw"></picture>
         </header>
         <div class="content-layout">
           <nav class="section-nav" aria-label="Sommaire de l'étude de cas">
@@ -289,6 +281,30 @@
               >
                 Architecture logicielle
               </h2>
+              <figure class="architecture-diagram">
+                <a
+                  href="/diagrams/cv-generator.svg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Agrandir le diagramme de Resume as Code dans un nouvel onglet"
+                >
+                  <img
+                    src="/diagrams/cv-generator.svg"
+                    alt="Architecture de Resume as Code : Données YAML, compilation Typst, validation des PDF et distribution Docker."
+                    width="537"
+                    height="1045"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <figcaption>
+                  Cliquer sur le diagramme pour lire tous les détails.
+                  <a href="/diagrams/cv-generator.mmd" download
+                    >Source Mermaid</a
+                  >.
+                </figcaption>
+              </figure>
+
               <p>
                 Le projet repose sur une architecture séparant le contenu du CV,
                 sa présentation, son processus de génération et son
@@ -474,9 +490,7 @@
                 Les documents sont générés plusieurs fois et leurs empreintes
                 SHA-256 sont comparées afin de vérifier leur reproductibilité.
               </p>
-              <pre>
-            <code>make check-reproducible</code>
-          </pre>
+              <pre class="shiki github-light" style="background-color:#fff;color:#24292e" tabindex="0" aria-label="Commande à exécuter"><code><span class="line"><span style="color:#6F42C1">make</span><span style="color:#032F62"> check-reproducible</span></span></code></pre>
               <h3>Tests de distribution HTTP</h3>
               <ul>
                 <li>Vérification de la disponibilité du serveur</li>
@@ -486,9 +500,7 @@
                 <li>Vérification de l'inaccessibilité des documents privés</li>
                 <li>Validation des PDF téléchargés depuis le serveur</li>
               </ul>
-              <pre>
-            <code>make smoke</code>
-          </pre>
+              <pre class="shiki github-light" style="background-color:#fff;color:#24292e" tabindex="0" aria-label="Commande à exécuter"><code><span class="line"><span style="color:#6F42C1">make</span><span style="color:#032F62"> smoke</span></span></code></pre>
               <p>
                 Ces vérifications sont intégrées aux pipelines GitHub Actions
                 afin de détecter les régressions avant la publication de
@@ -646,7 +658,7 @@
       </p>
       <a href="../../pages/contact.html"
         >Construisons quelque chose ensemble
-        <span aria-hidden="true">↗</span></a
+        <span aria-hidden="true"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></a
       >
     </footer>
   </body>
