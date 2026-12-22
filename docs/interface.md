@@ -40,6 +40,10 @@ Exon Bot et Resume as Code illustrent les responsabilités décrites dans leurs 
 Les SVG contiennent un titre et une description accessibles. Chaque étude de cas
 présente un aperçu et un lien vers le SVG complet dans un nouvel onglet.
 Les descriptions textuelles de l'architecture restent disponibles dans les pages.
+Les pages sources utilisent le chemin physique relatif vers `public/diagrams/`.
+Le plugin Vite le convertit en `/diagrams/` pour le développement et le build.
+`npm run check:diagrams` vérifie les liens des sources et de `dist/`, ainsi que
+la lecture des SVG, sans lancer de navigateur. Il fait partie de `npm run check`.
 Les fichiers générés sont exclus du reformatage, pas leurs scripts de génération.
 
 ## Images
