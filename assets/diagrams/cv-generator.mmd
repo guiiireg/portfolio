@@ -1,0 +1,18 @@
+flowchart TB
+  accTitle: Chaîne de génération de Resume as Code
+  accDescr: Les données YAML et le modèle Typst génèrent des variantes de CV PDF via Make. Les validations précèdent la publication des PDF et des images Docker multi-architectures, distribuées par Nginx.
+  yaml[Données YAML] --> typst[Modèle Typst]
+  variants[Configuration des variantes publiques et privées] --> typst
+  typst --> make[GNU Make : compilation]
+  make --> pdf[Documents PDF]
+  pdf --> validation[Validation PDF et reproductibilité]
+  validation --> public[Livrables publics]
+  validation --> private[Livrables privés : accès restreint]
+  public --> releases[GitHub Releases]
+  public --> buildx[Docker Buildx : amd64 et arm64]
+  buildx --> trivy[Trivy : analyse des images]
+  trivy --> registry[GitHub Container Registry]
+  registry --> nginx[Nginx : distribution HTTP des CV publics]
+  actions[GitHub Actions] -.-> make & validation & buildx
+  classDef node fill:#171d1a,stroke:#4e937a,color:#f7f8f2
+  class yaml,typst,variants,make,pdf,validation,public,private,releases,buildx,trivy,registry,nginx,actions node
