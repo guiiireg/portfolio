@@ -14,10 +14,6 @@
     return;
   }
 
-  const animationURL = new URL(
-    "animations/name-intro.js",
-    document.currentScript.src,
-  );
   let cancelled = false;
   let finish;
   const restore = () => {
@@ -38,19 +34,20 @@
   window.addEventListener("keydown", cancel, { capture: true, once: true });
   root.classList.add("intro-pending");
 
-  document.addEventListener(
-    "DOMContentLoaded",
-    async () => {
-      try {
-        const { playNameIntro } = await import(animationURL.href);
-        if (cancelled) return;
-        const title = document.querySelector(".hero-title");
-        if (!title) return restore();
-        finish = playNameIntro(title, restore);
-      } catch {
-        restore();
-      }
-    },
-    { once: true },
-  );
+  const startIntro = async () => {
+    try {
+      const { playNameIntro } = await import("./animations/name-intro.js");
+      if (cancelled) return;
+      const title = document.querySelector(".hero-title");
+      if (!title) return restore();
+      finish = playNameIntro(title, restore);
+    } catch {
+      restore();
+    }
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", startIntro, { once: true });
+  } else {
+    startIntro();
+  }
 })();
